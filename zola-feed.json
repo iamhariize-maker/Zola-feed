@@ -1,6 +1,6 @@
 {
  "schema": "zola-feed/1",
- "updated": "2026-11-28T20:08:19Z",
+ "updated": "2026-11-29T20:34:48Z",
  "exams": [
   {
    "id": "upsc-cse-pre-2027",
@@ -91,6 +91,96 @@
   }
  ],
  "inbox": [
+  {
+   "id": "e28c9d95c45fde0e",
+   "title": "National Zoological Park organises 23rd Sunday Bird Walk to promote Citizen Science and Conservation Awareness; Records 44 Bird Species and Over 350 Birds",
+   "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2343549",
+   "published": "2026-11-29T20:34:48Z",
+   "source": "PIB",
+   "machines": [],
+   "subjects": [
+    "Environment",
+    "S&T"
+   ]
+  },
+  {
+   "id": "2f42489583f7b0d1",
+   "title": "On the Directions of Minister of Railways, Chairman & CEO, Railway Board Reviews Fog Season Preparedness of Zonal Railways and Divisions",
+   "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2343530",
+   "published": "2026-11-29T20:34:48Z",
+   "source": "PIB",
+   "machines": [],
+   "subjects": [
+    "Economy"
+   ]
+  },
+  {
+   "id": "39373f3d4244fe99",
+   "title": "CHARTERED ACCOUNTANTS ARE INDISPENSABLE PARTNERS IN FOSTERING FINANCIAL TRANSPARENCY, ACCOUNTABILITY AND PUBLIC TRUST: LOK SABHA SPEAKER",
+   "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2343516",
+   "published": "2026-11-29T20:34:48Z",
+   "source": "PIB",
+   "machines": [],
+   "subjects": [
+    "Polity"
+   ]
+  },
+  {
+   "id": "d5b0db3c3e136d79",
+   "title": "India Showcases Manufacturing Strength and Diverse Product Portfolio at 21st Lomé International Fair in Togo",
+   "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2343460",
+   "published": "2026-11-29T20:34:48Z",
+   "source": "PIB",
+   "machines": [],
+   "subjects": [
+    "Economy"
+   ]
+  },
+  {
+   "id": "e5c6e88ffab86088",
+   "title": "Prime Minister reiterates commitment to women’s empowerment, says Nari Shakti Vandan amendment is the need of the hour",
+   "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2343450",
+   "published": "2026-11-29T20:34:48Z",
+   "source": "PIB",
+   "machines": [],
+   "subjects": [
+    "Polity"
+   ]
+  },
+  {
+   "id": "0c17232f9ed72ada",
+   "title": "Indian Railways Approves Final Location Survey for Kakdwip-Gangasagar New Railway Line in West Bengal",
+   "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2343433",
+   "published": "2026-11-29T20:34:48Z",
+   "source": "PIB",
+   "machines": [],
+   "subjects": [
+    "Economy",
+    "Environment"
+   ]
+  },
+  {
+   "id": "e77d5c9dd9b5e20b",
+   "title": "Raksha Mantri addresses 15th Convocation of Defence Institute of Advanced Technology (DIAT), Pune",
+   "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2343412",
+   "published": "2026-11-29T20:34:48Z",
+   "source": "PIB",
+   "machines": [],
+   "subjects": [
+    "S&T"
+   ]
+  },
+  {
+   "id": "e9d0bae509a722d0",
+   "title": "EPFO Pavilion Wins Bronze Medal at India International Trade Fair 2026",
+   "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2343408",
+   "published": "2026-11-29T20:34:48Z",
+   "source": "PIB",
+   "machines": [],
+   "subjects": [
+    "Economy"
+   ]
+  },
   {
    "id": "01aba43bd32c78b7",
    "title": "‘From BLOOM to Voice of Nature and Drums of India’: Cultural Performances Bring 57th IFFI Closing Ceremony to Life",
@@ -1684,102 +1774,6 @@
    "machines": [],
    "subjects": [
     "S&T"
-   ]
-  },
-  {
-   "id": "d48b4500dbd98ab0",
-   "title": "APEDA Facilitates First-Ever Export of Biscuits from Varanasi to Madagascar",
-   "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2337624",
-   "published": "2026-11-17T20:57:54Z",
-   "source": "PIB",
-   "machines": [],
-   "subjects": [
-    "Economy"
-   ]
-  },
-  {
-   "id": "9e76a3098a9d8e47",
-   "title": "CAQM Revokes GRAP III in Delhi-NCR, Moves to GRAP II as AQI improves",
-   "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2337619",
-   "published": "2026-11-17T20:57:54Z",
-   "source": "PIB",
-   "machines": [],
-   "subjects": [
-    "Environment"
-   ]
-  },
-  {
-   "id": "222cfb42143bd155",
-   "title": "India to leverage Joint Crediting Mechanism with Japan to accelerate Low-carbon Transition, attract Investment and Strengthen Domestic Capabilities: Shri Bhupender Yadav at COP31 in Antalya (Türkiye)",
-   "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2337615",
-   "published": "2026-11-17T20:57:54Z",
-   "source": "PIB",
-   "machines": [],
-   "subjects": [
-    "Economy",
-    "Environment",
-    "IR"
-   ]
-  },
-  {
-   "id": "6ee95736e1754fe3",
-   "title": "Union Minister of Commerce and Industry Shri Piyush Goyal to undertake official visit to Italy from 17–18 November 2026 to strengthen bilateral economic partnership",
-   "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2337610",
-   "published": "2026-11-17T20:57:54Z",
-   "source": "PIB",
-   "machines": [],
-   "subjects": [
-    "Economy",
-    "IR"
-   ]
-  },
-  {
-   "id": "03b7cce2ccc6ddc8",
-   "title": "President of India inaugurates Golden Jubilee celebrations of ICMR–National Institute of Malaria Research",
-   "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2337603",
-   "published": "2026-11-17T20:57:54Z",
-   "source": "PIB",
-   "machines": [],
-   "subjects": [
-    "Polity",
-    "Economy",
-    "S&T"
-   ]
-  },
-  {
-   "id": "800583d5e169dc43",
-   "title": "Stage Set for ‘Samaveshi Niti Sankalp’: Ministry of Social Justice and Empowerment Ready to Welcome Delegates from States, Union Territories for Two-Day Departmental Summit",
-   "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2337571",
-   "published": "2026-11-17T20:57:54Z",
-   "source": "PIB",
-   "machines": [],
-   "subjects": [
-    "IR"
-   ]
-  },
-  {
-   "id": "441f9bd07cbdb50e",
-   "title": "ICAR and RIS Sign MoU to Strengthen Agricultural Cooperation and Knowledge Exchange Across the Global South",
-   "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2337536",
-   "published": "2026-11-17T20:57:54Z",
-   "source": "PIB",
-   "machines": [],
-   "subjects": [
-    "Economy",
-    "IR",
-    "History"
-   ]
-  },
-  {
-   "id": "4b05febabc786a66",
-   "title": "Tribal communities have been the guardians of biodiversity: Dr Jitendra Singh",
-   "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2337491",
-   "published": "2026-11-17T20:57:54Z",
-   "source": "PIB",
-   "machines": [],
-   "subjects": [
-    "Environment",
-    "History"
    ]
   }
  ],
