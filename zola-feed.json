@@ -1,6 +1,6 @@
 {
  "schema": "zola-feed/1",
- "updated": "2026-11-29T20:34:48Z",
+ "updated": "2026-11-30T08:28:23Z",
  "exams": [
   {
    "id": "upsc-cse-pre-2027",
@@ -91,6 +91,61 @@
   }
  ],
  "inbox": [
+  {
+   "id": "ca2d367a01751563",
+   "title": "Prime Minister shares an article highlighting that climate action must go hand in hand with climate justice",
+   "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2343709",
+   "published": "2026-11-30T08:28:23Z",
+   "source": "PIB",
+   "machines": [],
+   "subjects": [
+    "Environment"
+   ]
+  },
+  {
+   "id": "52f7bb32503ba576",
+   "title": "Department of Land Resources Showcases ‘Bharat Land Stack’ and Land Governance Reforms at OGC Connect iDays 2026 in Munich",
+   "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2343702",
+   "published": "2026-11-30T08:28:23Z",
+   "source": "PIB",
+   "machines": [],
+   "subjects": [
+    "Polity"
+   ]
+  },
+  {
+   "id": "a3619e6acba735f7",
+   "title": "PRESIDENT OF INDIA GRACES CONVOCATION CEREMONY OF MIZORAM UNIVERSITY AND THE CLOSING CEREMONY OF ITS SILVER JUBILEE CELEBRATIONS AT AIZAWL",
+   "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2343700",
+   "published": "2026-11-30T08:28:23Z",
+   "source": "PIB",
+   "machines": [],
+   "subjects": [
+    "Polity"
+   ]
+  },
+  {
+   "id": "e468867c3baff183",
+   "title": "Public Sector Banks (PSBs) continue to raise profitability with efficient risk management",
+   "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2343633",
+   "published": "2026-11-30T08:28:23Z",
+   "source": "PIB",
+   "machines": [],
+   "subjects": [
+    "Economy"
+   ]
+  },
+  {
+   "id": "6a5924f5fd863e03",
+   "title": "Prime Minister appeals to Members of Parliament across party lines to support greater representation for women as crucial sitting of Parliament commences",
+   "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2343628",
+   "published": "2026-11-30T08:28:23Z",
+   "source": "PIB",
+   "machines": [],
+   "subjects": [
+    "Polity"
+   ]
+  },
   {
    "id": "e28c9d95c45fde0e",
    "title": "National Zoological Park organises 23rd Sunday Bird Walk to promote Citizen Science and Conservation Awareness; Records 44 Bird Species and Over 350 Birds",
@@ -1718,62 +1773,6 @@
    "machines": [],
    "subjects": [
     "Economy"
-   ]
-  },
-  {
-   "id": "05fb08bcd7ebf640",
-   "title": "India's Wind Energy Transition",
-   "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2337735",
-   "published": "2026-11-18T07:32:39Z",
-   "source": "PIB",
-   "machines": [],
-   "subjects": [
-    "Environment"
-   ]
-  },
-  {
-   "id": "131b259a7cbada8f",
-   "title": "INDIAN NAVY MARKS 50 YEARS OF LONG-RANGE MARITIME RECONNAISSANCE",
-   "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2337736",
-   "published": "2026-11-18T07:32:39Z",
-   "source": "PIB",
-   "machines": [],
-   "subjects": [
-    "Economy"
-   ]
-  },
-  {
-   "id": "b69bdaa86bb4c518",
-   "title": "Shri Shivraj Singh Chouhan to dedicate India's First Indigenous H5N1 (Clade 2.3.2.1a) Chicken Vaccine to the Nation on 20 November",
-   "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2337716",
-   "published": "2026-11-18T07:32:39Z",
-   "source": "PIB",
-   "machines": [],
-   "subjects": [
-    "S&T"
-   ]
-  },
-  {
-   "id": "b81b96d2d77ffe26",
-   "title": "Union Agriculture Minister Shri Shivraj Singh Chouhan visits Samrala, Punjab, under ‘Khet Bachao Abhiyan’; says “farmers’ plans will be made in the fields, not sitting in offices in Delhi”",
-   "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2337667",
-   "published": "2026-11-17T20:57:54Z",
-   "source": "PIB",
-   "machines": [],
-   "subjects": [
-    "Economy",
-    "History"
-   ]
-  },
-  {
-   "id": "0712e5569381b2a0",
-   "title": "Extension of last date for submission of comments from stakeholders on the ‘Draft Telecommunication (Broadcasting & Cable) Services DRM Based Digital Addressable Systems Audit Manual, 2026’",
-   "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2337633",
-   "published": "2026-11-17T20:57:54Z",
-   "source": "PIB",
-   "machines": [],
-   "subjects": [
-    "S&T"
    ]
   }
  ],
