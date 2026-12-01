@@ -1,6 +1,6 @@
 {
  "schema": "zola-feed/1",
- "updated": "2026-11-30T08:28:23Z",
+ "updated": "2026-12-01T02:12:24Z",
  "exams": [
   {
    "id": "upsc-cse-pre-2027",
@@ -91,6 +91,105 @@
   }
  ],
  "inbox": [
+  {
+   "id": "5e12bc66504dbba0",
+   "title": "Prime Minister lauds attainment of first criticality by RAPP-8 in Rajasthan as a major milestone in India’s nuclear energy journey",
+   "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2344068",
+   "published": "2026-12-01T02:12:24Z",
+   "source": "PIB",
+   "machines": [],
+   "subjects": [
+    "S&T"
+   ]
+  },
+  {
+   "id": "2b51a1152b6d1ad4",
+   "title": "Technological superiority & adaptability, not quantity of weaponry, will define military strength: Raksha Mantri at 42nd DRDO Directors’ Conference",
+   "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2343938",
+   "published": "2026-12-01T02:12:24Z",
+   "source": "PIB",
+   "machines": [],
+   "subjects": [
+    "S&T"
+   ]
+  },
+  {
+   "id": "4da0fd5d1741c9a2",
+   "title": "Department of Commerce Concludes Special Campaign 6 with Focus on Swachhata, E-Waste Management and Administrative Efficiency",
+   "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2343925",
+   "published": "2026-12-01T02:12:24Z",
+   "source": "PIB",
+   "machines": [],
+   "subjects": [
+    "Environment"
+   ]
+  },
+  {
+   "id": "6f31eea555e240b4",
+   "title": "CyberEx-2026: Joint Cyber Exercise Commences Under the Aegis of Headquarters Integrated Defence Staff",
+   "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2343917",
+   "published": "2026-12-01T02:12:24Z",
+   "source": "PIB",
+   "machines": [],
+   "subjects": [
+    "S&T"
+   ]
+  },
+  {
+   "id": "cf0bd591265de167",
+   "title": "Sixth India Internet Governance Forum (IIGF 2026) Concludes in Chennai",
+   "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2343842",
+   "published": "2026-12-01T02:12:24Z",
+   "source": "PIB",
+   "machines": [],
+   "subjects": [
+    "Polity"
+   ]
+  },
+  {
+   "id": "f35ca9a694363de3",
+   "title": "India and Philippines explore expanded avenues for joint research, co-development & co-production of defence equipment during 6th JDCC meeting",
+   "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2343832",
+   "published": "2026-12-01T02:12:24Z",
+   "source": "PIB",
+   "machines": [],
+   "subjects": [
+    "S&T"
+   ]
+  },
+  {
+   "id": "15601301f2b70b70",
+   "title": "Prime Minister hails 7.9% GDP growth in Q2 FY 2026-27 as a testament to India’s soaring development trajectory, assures continued reform momentum",
+   "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2343834",
+   "published": "2026-12-01T02:12:24Z",
+   "source": "PIB",
+   "machines": [],
+   "subjects": [
+    "Economy"
+   ]
+  },
+  {
+   "id": "9784409ca289f146",
+   "title": "NHAI Tightens Bid Evaluation Framework for Abnormally Low Bids to Strengthen Quality of National Highway Projects",
+   "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2343802",
+   "published": "2026-12-01T02:12:24Z",
+   "source": "PIB",
+   "machines": [],
+   "subjects": [
+    "Economy"
+   ]
+  },
+  {
+   "id": "3eb9c15b3b9680db",
+   "title": "TRAI releases amendments to three regulations on interconnection matters",
+   "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2343801",
+   "published": "2026-12-01T02:12:24Z",
+   "source": "PIB",
+   "machines": [],
+   "subjects": [
+    "Polity"
+   ]
+  },
   {
    "id": "ca2d367a01751563",
    "title": "Prime Minister shares an article highlighting that climate action must go hand in hand with climate justice",
@@ -1668,107 +1767,6 @@
    "title": "Strengthening India’s Community Seed Banks (CSBs): DIVERSIFARM-India Maps 652 CSBs and Releases New Capacity-Building Manual",
    "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2338118",
    "published": "2026-11-18T20:35:07Z",
-   "source": "PIB",
-   "machines": [],
-   "subjects": [
-    "Economy"
-   ]
-  },
-  {
-   "id": "a70a9065b65a415b",
-   "title": "Vice-President Graces Silver Jubilee Celebrations and 8th Annual Convocation of Vardhman Mahavir Medical College and Safdarjung Hospital in New Delhi",
-   "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2338093",
-   "published": "2026-11-18T20:35:07Z",
-   "source": "PIB",
-   "machines": [],
-   "subjects": [
-    "Polity"
-   ]
-  },
-  {
-   "id": "39324022996e5d03",
-   "title": "Union Minister of Micro, Small and Medium Enterprises (MSME) Shri Jitan Ram Manjhi inaugurates MSME, KVIC, COIR and NSSH Pavilions at the 45th India International Trade Fair",
-   "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2338086",
-   "published": "2026-11-18T20:35:07Z",
-   "source": "PIB",
-   "machines": [],
-   "subjects": [
-    "Economy"
-   ]
-  },
-  {
-   "id": "a171c9b605ef442a",
-   "title": "Parvat Manthan Conclave 2026 concludes with recommendations to strengthen climate resilience, ecological planning and municipal finance in Himalayan cities",
-   "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2338087",
-   "published": "2026-11-18T20:35:07Z",
-   "source": "PIB",
-   "machines": [],
-   "subjects": [
-    "Environment"
-   ]
-  },
-  {
-   "id": "d9048ca351bb92ae",
-   "title": "PRESIDENT OF INDIA GRACES THE VALEDICTORY CEREMONY OF THE CENTENARY CELEBRATIONS OF SHRI RAM COLLEGE OF COMMERCE",
-   "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2338083",
-   "published": "2026-11-18T20:35:07Z",
-   "source": "PIB",
-   "machines": [],
-   "subjects": [
-    "Polity"
-   ]
-  },
-  {
-   "id": "1e3f11db3ff7f297",
-   "title": "Union Minister of Communications Shri Jyotiraditya Scindia to participate in Letter of Intent Distribution Ceremony in Bhopal for upcoming Telecom Manufacturing Zone in Gwalior",
-   "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2338073",
-   "published": "2026-11-18T20:35:07Z",
-   "source": "PIB",
-   "machines": [],
-   "subjects": [
-    "Economy",
-    "S&T"
-   ]
-  },
-  {
-   "id": "6d66032f7c6d6d48",
-   "title": "Strengthening Educational Opportunities for OBC Girls through Dedicated Hostel Infrastructure",
-   "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2338065",
-   "published": "2026-11-18T20:35:07Z",
-   "source": "PIB",
-   "machines": [],
-   "subjects": [
-    "Economy"
-   ]
-  },
-  {
-   "id": "b3f6e59c3837bbb0",
-   "title": "3rd DHR-ICMR Health Research Excellence Summit Brings Together Over 600 Scientists, Researchers and Policymakers in New Delhi",
-   "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2337773",
-   "published": "2026-11-18T07:32:39Z",
-   "source": "PIB",
-   "machines": [],
-   "subjects": [
-    "S&T",
-    "IR"
-   ]
-  },
-  {
-   "id": "0a98cf3b84b85c2a",
-   "title": "Special Campaign 6: Achievements of Department of Water Resources, River Development & Ganga Rejuvenation",
-   "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2337755",
-   "published": "2026-11-18T07:32:39Z",
-   "source": "PIB",
-   "machines": [],
-   "subjects": [
-    "Environment"
-   ]
-  },
-  {
-   "id": "4c92c68bfcfbcfe5",
-   "title": "Prime Minister shares Sanskrit Subhashitam highlighting the importance of balance in maintaining health and happiness",
-   "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2337753",
-   "published": "2026-11-18T07:32:39Z",
    "source": "PIB",
    "machines": [],
    "subjects": [
