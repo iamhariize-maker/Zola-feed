@@ -1,6 +1,6 @@
 {
  "schema": "zola-feed/1",
- "updated": "2026-12-01T02:12:24Z",
+ "updated": "2026-12-02T02:39:28Z",
  "exams": [
   {
    "id": "upsc-cse-pre-2027",
@@ -91,6 +91,97 @@
   }
  ],
  "inbox": [
+  {
+   "id": "f642b20e94b4f9a8",
+   "title": "Prime Minister hails passage of landmark Bills in Lok Sabha; calls it fulfillment of aspirations pending for 30-40 years",
+   "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2344574",
+   "published": "2026-12-02T02:39:28Z",
+   "source": "PIB",
+   "machines": [],
+   "subjects": [
+    "Polity"
+   ]
+  },
+  {
+   "id": "f37fca20f48cdbbe",
+   "title": "PRESIDENT OF INDIA GRACES THE INAUGURAL CEREMONY OF 27TH HORNBILL FESTIVAL AT KISAMA, NAGALAND",
+   "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2344557",
+   "published": "2026-12-02T02:39:28Z",
+   "source": "PIB",
+   "machines": [],
+   "subjects": [
+    "Polity",
+    "History"
+   ]
+  },
+  {
+   "id": "a28727cfaf9e26e4",
+   "title": "CAQM's 144th Enforcement Task Force Meeting reviews Compliance Status and Enforcement Actions across NCR",
+   "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2344502",
+   "published": "2026-12-02T02:39:28Z",
+   "source": "PIB",
+   "machines": [],
+   "subjects": [
+    "Environment"
+   ]
+  },
+  {
+   "id": "7e178eac4d285ff1",
+   "title": "MoU signed between CICT and Kashi Tamil Sangam to promote Tamil language learning in Varanasi",
+   "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2344484",
+   "published": "2026-12-02T02:39:28Z",
+   "source": "PIB",
+   "machines": [],
+   "subjects": [
+    "IR"
+   ]
+  },
+  {
+   "id": "6812a28f2404f424",
+   "title": "On Day 4 of Kashi Tamil Sangamam, the first batch of student delegates from Tamil Nadu visit Shri Ram Janmabhoomi Temple in Ayodhya",
+   "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2344460",
+   "published": "2026-12-02T02:39:28Z",
+   "source": "PIB",
+   "machines": [],
+   "subjects": [
+    "History"
+   ]
+  },
+  {
+   "id": "6fdbb1c440aebb9f",
+   "title": "Raksha Rajya Mantri virtually inaugurates Resilience and Innovation Centre in Gurugram to strengthen MRO ecosystem for MRSAM",
+   "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2344427",
+   "published": "2026-12-02T02:39:28Z",
+   "source": "PIB",
+   "machines": [],
+   "subjects": [
+    "S&T"
+   ]
+  },
+  {
+   "id": "359ad1312fddafc9",
+   "title": "TRAI releases “Indian Telecom Services Performance Indicator Report” for the Quarter July - September, 2026",
+   "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2344420",
+   "published": "2026-12-02T02:39:28Z",
+   "source": "PIB",
+   "machines": [],
+   "subjects": [
+    "S&T"
+   ]
+  },
+  {
+   "id": "efd9754d8d88b4cd",
+   "title": "Union Home Minister and Minister of Cooperation Shri Amit Shah participates in the discussion in Lok Sabha on the Constitution (132nd Amendment) Bill, 2026 and the Delimitation (Second) Bill, 2026",
+   "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2344379",
+   "published": "2026-12-02T02:39:28Z",
+   "source": "PIB",
+   "machines": [
+    "M05"
+   ],
+   "subjects": [
+    "Polity"
+   ]
+  },
   {
    "id": "5e12bc66504dbba0",
    "title": "Prime Minister lauds attainment of first criticality by RAPP-8 in Rajasthan as a major milestone in India’s nuclear energy journey",
@@ -1681,96 +1772,6 @@
    "machines": [],
    "subjects": [
     "IR"
-   ]
-  },
-  {
-   "id": "3c3c3577ecd0b6d2",
-   "title": "​​​​​​​Union Minister Shri Nitin Gadkari Calls for Greater Focus on Road Safety, Construction Quality and Sustainable Technologies",
-   "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2338683",
-   "published": "2026-11-19T20:40:22Z",
-   "source": "PIB",
-   "machines": [],
-   "subjects": [
-    "S&T"
-   ]
-  },
-  {
-   "id": "e5dce36ea45dec70",
-   "title": "Through the Lens: Venues and Avenues in Panaji Gear Up to Host the 57th International Film Festival of India",
-   "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2338688",
-   "published": "2026-11-19T20:40:22Z",
-   "source": "PIB",
-   "machines": [],
-   "subjects": [
-    "History"
-   ]
-  },
-  {
-   "id": "b3e97a89d8bee5e7",
-   "title": "Union Minister Shri Nitin Gadkari highlights role of app-based platforms in employment generation and inclusive mobility",
-   "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2338236",
-   "published": "2026-11-18T20:35:07Z",
-   "source": "PIB",
-   "machines": [],
-   "subjects": [
-    "Economy"
-   ]
-  },
-  {
-   "id": "be27a8cb616b394b",
-   "title": "India calls for an Open, Transparent and Equitable Second Global Stocktake under Paris Agreement; Presses for Accountability on Climate Finance and Technology Transfer, at COP31 in Antalya (Türkiye)",
-   "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2338141",
-   "published": "2026-11-18T20:35:07Z",
-   "source": "PIB",
-   "machines": [],
-   "subjects": [
-    "Environment",
-    "S&T"
-   ]
-  },
-  {
-   "id": "13ea0b4033865899",
-   "title": "LOK SABHA SPEAKER PARTICIPATES IN VISHWA SHANTI MAHAYAGYA AT HISTORIC SHRI HATKESHWAR MAHADEV TEMPLE IN VADNAGAR",
-   "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2338131",
-   "published": "2026-11-18T20:35:07Z",
-   "source": "PIB",
-   "machines": [],
-   "subjects": [
-    "Polity",
-    "History"
-   ]
-  },
-  {
-   "id": "665307cd53bb289f",
-   "title": "Vice President of India Shri C. P. Radhakrishnan Addresses 8th Convocation of VMMC & Safdarjung Hospital in the Presence of Union Health Minister Shri J.P. Nadda",
-   "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2338127",
-   "published": "2026-11-18T20:35:07Z",
-   "source": "PIB",
-   "machines": [],
-   "subjects": [
-    "Polity"
-   ]
-  },
-  {
-   "id": "e2df674c0f83ed56",
-   "title": "PM to participate in the Valedictory Session of Departmental Summit on Social Justice and Empowerment on 19 November",
-   "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2338126",
-   "published": "2026-11-18T20:35:07Z",
-   "source": "PIB",
-   "machines": [],
-   "subjects": [
-    "IR"
-   ]
-  },
-  {
-   "id": "a29c5755abd60170",
-   "title": "Strengthening India’s Community Seed Banks (CSBs): DIVERSIFARM-India Maps 652 CSBs and Releases New Capacity-Building Manual",
-   "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2338118",
-   "published": "2026-11-18T20:35:07Z",
-   "source": "PIB",
-   "machines": [],
-   "subjects": [
-    "Economy"
    ]
   }
  ],
