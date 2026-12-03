@@ -1,6 +1,6 @@
 {
  "schema": "zola-feed/1",
- "updated": "2026-12-02T02:39:28Z",
+ "updated": "2026-12-03T07:28:58Z",
  "exams": [
   {
    "id": "upsc-cse-pre-2027",
@@ -91,6 +91,128 @@
   }
  ],
  "inbox": [
+  {
+   "id": "5856ec214fb5896d",
+   "title": "PRESIDENT OF INDIA PAYS FLORAL TRIBUTES TO DR RAJENDRA PRASAD ON HIS BIRTH ANNIVERSARY",
+   "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2345053",
+   "published": "2026-12-03T07:28:58Z",
+   "source": "PIB",
+   "machines": [],
+   "subjects": [
+    "Polity"
+   ]
+  },
+  {
+   "id": "8eb6701f3e1efd15",
+   "title": "2026 Edition of Technology Dialogue concludes with key takeaways for leveraging technological convergence",
+   "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2345031",
+   "published": "2026-12-03T07:28:58Z",
+   "source": "PIB",
+   "machines": [],
+   "subjects": [
+    "S&T"
+   ]
+  },
+  {
+   "id": "8a8e7f5b32b47668",
+   "title": "Visiting US Delegation Holds Discussions with India on Bilateral Trade Agreement (BTA) in New Delhi",
+   "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2345030",
+   "published": "2026-12-03T07:28:58Z",
+   "source": "PIB",
+   "machines": [],
+   "subjects": [
+    "Economy",
+    "IR"
+   ]
+  },
+  {
+   "id": "ce2edd81f04f3931",
+   "title": "Prime Minister Shri Narendra Modi addresses Rajya Sabha during the Special sitting of Parliament",
+   "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2345001",
+   "published": "2026-12-03T07:28:58Z",
+   "source": "PIB",
+   "machines": [],
+   "subjects": [
+    "Polity"
+   ]
+  },
+  {
+   "id": "39f4a2d935fdb4de",
+   "title": "English rendering of PM's remarks in the Rajya Sabha",
+   "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2344974",
+   "published": "2026-12-03T07:28:58Z",
+   "source": "PIB",
+   "machines": [],
+   "subjects": [
+    "Polity"
+   ]
+  },
+  {
+   "id": "26662528e783ed93",
+   "title": "AI-Powered ‘Samajik Sahayak’ to Bridge Language Barriers and Simplify Access to Social Welfare Schemes for Citizens",
+   "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2344945",
+   "published": "2026-12-03T07:28:58Z",
+   "source": "PIB",
+   "machines": [],
+   "subjects": [
+    "S&T"
+   ]
+  },
+  {
+   "id": "0a89dc6838b8e496",
+   "title": "Ministry of Finance organises one-day workshop on simplification and digitalisation of the KYC processes",
+   "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2344941",
+   "published": "2026-12-03T07:28:58Z",
+   "source": "PIB",
+   "machines": [],
+   "subjects": [
+    "S&T"
+   ]
+  },
+  {
+   "id": "c3820fb49207184c",
+   "title": "Ministry of Panchayati Raj to launch Panchayat Advancement Index (PAI) 3.0 on 4th December in New Delhi",
+   "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2344928",
+   "published": "2026-12-03T07:28:58Z",
+   "source": "PIB",
+   "machines": [],
+   "subjects": [
+    "Polity"
+   ]
+  },
+  {
+   "id": "cd8c3c21d5b901f2",
+   "title": "MyGov Brings Young Space Enthusiasts Closer to India's Space Journey Through ISRO Visit",
+   "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2344917",
+   "published": "2026-12-03T07:28:58Z",
+   "source": "PIB",
+   "machines": [],
+   "subjects": [
+    "S&T"
+   ]
+  },
+  {
+   "id": "b5b5f50c9c377390",
+   "title": "Day 5 of Kashi Tamil Sangamam 5.0 - Third batch of delegates comprising media persons visits cultural landmarks in Varanasi",
+   "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2344906",
+   "published": "2026-12-03T07:28:58Z",
+   "source": "PIB",
+   "machines": [],
+   "subjects": [
+    "History"
+   ]
+  },
+  {
+   "id": "9948c14cfbcd46a0",
+   "title": "Ministry of MSME Bags Gold Medal at 45th IITF 2026",
+   "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2344876",
+   "published": "2026-12-03T07:28:58Z",
+   "source": "PIB",
+   "machines": [],
+   "subjects": [
+    "Economy"
+   ]
+  },
   {
    "id": "f642b20e94b4f9a8",
    "title": "Prime Minister hails passage of landmark Bills in Lok Sabha; calls it fulfillment of aspirations pending for 30-40 years",
@@ -1649,129 +1771,6 @@
    "machines": [],
    "subjects": [
     "History"
-   ]
-  },
-  {
-   "id": "fa1421aada0061b6",
-   "title": "Ministry of Steel to hold Open House on Steel Import Issues on 25th November",
-   "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2338875",
-   "published": "2026-11-20T07:19:59Z",
-   "source": "PIB",
-   "machines": [],
-   "subjects": [
-    "Economy"
-   ]
-  },
-  {
-   "id": "edd2f8ccbed5a935",
-   "title": "MeitY Engages with UN Special Rapporteur on Digital Accessibility and Inclusion of Persons with Disabilities",
-   "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2338864",
-   "published": "2026-11-20T07:19:59Z",
-   "source": "PIB",
-   "machines": [],
-   "subjects": [
-    "S&T"
-   ]
-  },
-  {
-   "id": "07fef3f54ff2965c",
-   "title": "CGST Faridabad detects pan masala manufacturing unit running undeclared pouch-packing machines in Rewari; four machines seized; one arrested under HSNS Cess Act, 2025",
-   "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2338858",
-   "published": "2026-11-20T07:19:59Z",
-   "source": "PIB",
-   "machines": [],
-   "subjects": [
-    "Polity",
-    "Economy"
-   ]
-  },
-  {
-   "id": "63bf811dbaaf3299",
-   "title": "Ministry of Jal Shakti launches ‘Swachh Shauchalay – Garimamay Bhavishya’ (SSGB) campaign on World Toilet Day 2026",
-   "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2338851",
-   "published": "2026-11-20T07:19:59Z",
-   "source": "PIB",
-   "machines": [],
-   "subjects": [
-    "Environment"
-   ]
-  },
-  {
-   "id": "c8186c5d1fb26764",
-   "title": "Sarbananda Sonowal Condemns Attacks on Commercial Vessels, Orders Tighter Maritime Security for Indian Seafarers Sailing High-risk Waters",
-   "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2338802",
-   "published": "2026-11-19T20:40:22Z",
-   "source": "PIB",
-   "machines": [],
-   "subjects": [
-    "Economy"
-   ]
-  },
-  {
-   "id": "ecaf6845749a81a4",
-   "title": "India’s Scale, Talent and Manufacturing Strength Complement US Capital, Technology and Innovation: Union Minister of Commerce and Industry Shri Piyush Goyal",
-   "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2338783",
-   "published": "2026-11-19T20:40:22Z",
-   "source": "PIB",
-   "machines": [],
-   "subjects": [
-    "Economy",
-    "S&T"
-   ]
-  },
-  {
-   "id": "950c9bf2fd17cda6",
-   "title": "India and Indonesia Review Trade and Economic Cooperation at 2nd Working Group on Trade and Investment Meeting in New Delhi",
-   "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2338780",
-   "published": "2026-11-19T20:40:22Z",
-   "source": "PIB",
-   "machines": [],
-   "subjects": [
-    "Economy"
-   ]
-  },
-  {
-   "id": "f69c02440f729b6e",
-   "title": "PM chairs valedictory session of Departmental Summit on Social Justice and Empowerment",
-   "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2338781",
-   "published": "2026-11-19T20:40:22Z",
-   "source": "PIB",
-   "machines": [],
-   "subjects": [
-    "IR"
-   ]
-  },
-  {
-   "id": "2aefbd5b65b76330",
-   "title": "Union Minister of Commerce and Industry Shri Piyush Goyal Calls on FICCI to Evolve into a Global Chamber and Strengthen India’s Global Economic Engagement",
-   "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2338778",
-   "published": "2026-11-19T20:40:22Z",
-   "source": "PIB",
-   "machines": [],
-   "subjects": [
-    "Economy"
-   ]
-  },
-  {
-   "id": "a8a56e84e6c0cdbd",
-   "title": "32nd Meeting of Central Supervisory Board Reviews Implementation of PC&PNDT Act, 1994",
-   "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2338726",
-   "published": "2026-11-19T20:40:22Z",
-   "source": "PIB",
-   "machines": [],
-   "subjects": [
-    "Polity"
-   ]
-  },
-  {
-   "id": "bc107d9d31172662",
-   "title": "Raksha Mantri and Japan’s Minister of Defense hold bilateral talks in Tokyo",
-   "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2338701",
-   "published": "2026-11-19T20:40:22Z",
-   "source": "PIB",
-   "machines": [],
-   "subjects": [
-    "IR"
    ]
   }
  ],
