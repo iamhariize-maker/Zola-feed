@@ -1,6 +1,6 @@
 {
  "schema": "zola-feed/1",
- "updated": "2026-12-04T07:57:42Z",
+ "updated": "2026-12-04T20:53:20Z",
  "exams": [
   {
    "id": "upsc-cse-pre-2027",
@@ -91,6 +91,110 @@
   }
  ],
  "inbox": [
+  {
+   "id": "2c5f7f9f5e86bb24",
+   "title": "CSIR-NIScPR Organised National Workshop on Technology Readiness Assessment and Capacity Building",
+   "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2345892",
+   "published": "2026-12-04T20:53:20Z",
+   "source": "PIB",
+   "machines": [],
+   "subjects": [
+    "S&T"
+   ]
+  },
+  {
+   "id": "8f9ce78c93592bc6",
+   "title": "Prime Minister offers prayers at Tirumala temple",
+   "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2345891",
+   "published": "2026-12-04T20:53:20Z",
+   "source": "PIB",
+   "machines": [],
+   "subjects": [
+    "History"
+   ]
+  },
+  {
+   "id": "92c3e33ad0bc7f62",
+   "title": "NUCLEAR SCIENCE FOR AGRICULTURAL PROSPERITY: 7 NEW ADVANCED CROP VARIETIES NOTIFIED, TAKING BARC'S CONTRIBUTION TO 79 VARIETIES",
+   "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2345879",
+   "published": "2026-12-04T20:53:20Z",
+   "source": "PIB",
+   "machines": [],
+   "subjects": [
+    "Economy",
+    "S&T",
+    "History"
+   ]
+  },
+  {
+   "id": "b4ade5b8da31b867",
+   "title": "Panchayat Advancement Index (PAI) 3.0 launched; to drive Evidence-Based Rural Development",
+   "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2345856",
+   "published": "2026-12-04T20:53:20Z",
+   "source": "PIB",
+   "machines": [],
+   "subjects": [
+    "Polity"
+   ]
+  },
+  {
+   "id": "6550aff735a17a29",
+   "title": "Union Minister Smt. Raksha Khadse Highlights Growing Potential of eSports and Emerging Career Opportunities for Youth at Hornbill eSports Festival Season 3 in Nagaland",
+   "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2345839",
+   "published": "2026-12-04T20:53:20Z",
+   "source": "PIB",
+   "machines": [],
+   "subjects": [
+    "History"
+   ]
+  },
+  {
+   "id": "afd1294e09b46b34",
+   "title": "Government Integrates Senior Citizens Welfare Portal with SAMAVESH to Strengthen Digital Access to Elderly Welfare Services",
+   "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2345800",
+   "published": "2026-12-04T20:53:20Z",
+   "source": "PIB",
+   "machines": [],
+   "subjects": [
+    "S&T"
+   ]
+  },
+  {
+   "id": "7ca4fc402caf7941",
+   "title": "Raksha Mantri invites senior leadership of friendly countries and global industry representatives to participate in Aero India 2027; calls for co-creation, co-production and resilient partnerships for a secure & peaceful world",
+   "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2345802",
+   "published": "2026-12-04T20:53:20Z",
+   "source": "PIB",
+   "machines": [],
+   "subjects": [
+    "Economy"
+   ]
+  },
+  {
+   "id": "8b01bfeea122c32f",
+   "title": "Ministry of Steel Organises Seminar on “Digitalization in Steel Sector” to Strengthen Startup-CPSE Collaboration",
+   "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2345683",
+   "published": "2026-12-04T20:53:20Z",
+   "source": "PIB",
+   "machines": [],
+   "subjects": [
+    "Economy",
+    "S&T"
+   ]
+  },
+  {
+   "id": "c4ea9ce0d9013a71",
+   "title": "India no longer an 'Assembling Nation'; Emerging as a Global Manufacturing Hub Driven by Indigenous Technologies and Innovation: Dr. Jitendra Singh at CII Advanced Manufacturing Summit 2026",
+   "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2345679",
+   "published": "2026-12-04T20:53:20Z",
+   "source": "PIB",
+   "machines": [],
+   "subjects": [
+    "Economy",
+    "S&T",
+    "IR"
+   ]
+  },
   {
    "id": "44c9ec987ac0f799",
    "title": "PRESIDENT OF INDIA PAYS FLORAL TRIBUTES TO SHRI R. VENKATARAMAN ON HIS BIRTH ANNIVERSARY",
@@ -1662,112 +1766,6 @@
    "machines": [],
    "subjects": [
     "Economy"
-   ]
-  },
-  {
-   "id": "dcdcdaee539330fd",
-   "title": "“Thousands of Years of Lived Experiences Nourished by the Ganga”: Bharat Bala and A.R. Rahman Reunite for Banaras at IFFI 2026",
-   "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2340032",
-   "published": "2026-11-22T19:43:41Z",
-   "source": "PIB",
-   "machines": [],
-   "subjects": [
-    "Environment"
-   ]
-  },
-  {
-   "id": "7496ff11879244d2",
-   "title": "BRICS Film Festival Roundtable Explores Opportunities in Co-production, Distribution and Technology Exchange at 57th IFFI",
-   "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2340021",
-   "published": "2026-11-22T19:43:41Z",
-   "source": "PIB",
-   "machines": [],
-   "subjects": [
-    "S&T",
-    "IR",
-    "History"
-   ]
-  },
-  {
-   "id": "d6583ea87fe0945d",
-   "title": "First SCO Civilisational Dialogue Forum Concludes in New Delhi, Reaffirming Shared Heritage and Strengthening Cultural Cooperation Among Member Nations",
-   "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2339975",
-   "published": "2026-11-22T19:43:41Z",
-   "source": "PIB",
-   "machines": [],
-   "subjects": [
-    "IR",
-    "History"
-   ]
-  },
-  {
-   "id": "513c3ecd0b01c08f",
-   "title": "Who Says Only Boys Can Roar Like Tigers? Baghuni Tells the Story of a Young Girl Challenging Gender Barriers in Traditional Tiger Dance",
-   "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2339972",
-   "published": "2026-11-22T19:43:41Z",
-   "source": "PIB",
-   "machines": [],
-   "subjects": [
-    "Environment"
-   ]
-  },
-  {
-   "id": "b99c66a9278f81a7",
-   "title": "Union Home and Cooperation Minister Shri Amit Shah unveils ‘Arunachal Pradesh Cooperative Vision 2047’ and launches various development projects in Itanagar",
-   "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2339970",
-   "published": "2026-11-22T19:43:41Z",
-   "source": "PIB",
-   "machines": [
-    "M23"
-   ],
-   "subjects": [
-    "Economy"
-   ]
-  },
-  {
-   "id": "8795714594bfc56c",
-   "title": "Union Minister Shri Gajendra Singh Shekhawat: “Shared Cultural Heritage a Strong Bridge Connecting SCO Nations”",
-   "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2339742",
-   "published": "2026-11-21T19:18:49Z",
-   "source": "PIB",
-   "machines": [],
-   "subjects": [
-    "IR",
-    "History"
-   ]
-  },
-  {
-   "id": "205c3291c611844c",
-   "title": "BHASHINI Concludes Participation at Global Digital Health Summit 2026, Highlights Role of Multilingual AI in Building Inclusive and Empathetic Healthcare",
-   "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2339665",
-   "published": "2026-11-21T19:18:49Z",
-   "source": "PIB",
-   "machines": [],
-   "subjects": [
-    "S&T",
-    "IR"
-   ]
-  },
-  {
-   "id": "5d287de5f13f7a9b",
-   "title": "Vice-President graces 42nd Annual Day celebrations of Nellai Nadar Matriculation Higher Secondary School in Chennai",
-   "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2339654",
-   "published": "2026-11-21T19:18:49Z",
-   "source": "PIB",
-   "machines": [],
-   "subjects": [
-    "Polity"
-   ]
-  },
-  {
-   "id": "0c5f6c3fc589034f",
-   "title": "Union Home Minister and Minister of Cooperation Shri Amit Shah congratulates NCB and US DEA on the exemplary success of Operation Monsoon Thunder, jointly launched to scuttle cross-border drug trafficking",
-   "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2339601",
-   "published": "2026-11-21T19:18:49Z",
-   "source": "PIB",
-   "machines": [],
-   "subjects": [
-    "Environment"
    ]
   }
  ],
