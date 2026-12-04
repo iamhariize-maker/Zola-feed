@@ -1,6 +1,6 @@
 {
  "schema": "zola-feed/1",
- "updated": "2026-12-03T07:28:58Z",
+ "updated": "2026-12-04T07:57:42Z",
  "exams": [
   {
    "id": "upsc-cse-pre-2027",
@@ -91,6 +91,139 @@
   }
  ],
  "inbox": [
+  {
+   "id": "44c9ec987ac0f799",
+   "title": "PRESIDENT OF INDIA PAYS FLORAL TRIBUTES TO SHRI R. VENKATARAMAN ON HIS BIRTH ANNIVERSARY",
+   "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2345543",
+   "published": "2026-12-04T07:57:42Z",
+   "source": "PIB",
+   "machines": [],
+   "subjects": [
+    "Polity"
+   ]
+  },
+  {
+   "id": "ae03cd947f040837",
+   "title": "India’s Clean Energy Manufacturing: Strengthening the Domestic Supply Chain",
+   "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2345540",
+   "published": "2026-12-04T07:57:42Z",
+   "source": "PIB",
+   "machines": [],
+   "subjects": [
+    "Economy"
+   ]
+  },
+  {
+   "id": "476949a04ee4b3c8",
+   "title": "Union Environment Minister highlights India's Four-Year Journey of Project Cheetah on International Cheetah Day",
+   "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2345500",
+   "published": "2026-12-04T07:57:42Z",
+   "source": "PIB",
+   "machines": [],
+   "subjects": [
+    "Environment"
+   ]
+  },
+  {
+   "id": "ed9ad6f4ad0a0a26",
+   "title": "India Joins Multinational UNESCO Inscription on Henna, Taking Total Number of India’s Inscribed Intangible Cultural Heritage Elements to 17",
+   "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2345493",
+   "published": "2026-12-04T07:57:42Z",
+   "source": "PIB",
+   "machines": [],
+   "subjects": [
+    "History"
+   ]
+  },
+  {
+   "id": "5ccb19eb0182b4cf",
+   "title": "Prime Minister welcomes passage of bills related to women’s reservation in Rajya Sabha as a milestone towards a Viksit Bharat",
+   "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2345443",
+   "published": "2026-12-04T07:57:42Z",
+   "source": "PIB",
+   "machines": [],
+   "subjects": [
+    "Polity"
+   ]
+  },
+  {
+   "id": "cdfaecf9dd31165b",
+   "title": "National Inclusive Theatre Festival 2026 celebrates creativity, diversity and inclusion through the power of theatre",
+   "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2345414",
+   "published": "2026-12-04T07:57:42Z",
+   "source": "PIB",
+   "machines": [],
+   "subjects": [
+    "History"
+   ]
+  },
+  {
+   "id": "c1f281c00ddffa1d",
+   "title": "CSIR-CRRI Hosts One-Day Workshop in Amaravati on Road Infrastructure Development, Sustainable Technologies, and Road Safety",
+   "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2345398",
+   "published": "2026-12-04T07:57:42Z",
+   "source": "PIB",
+   "machines": [],
+   "subjects": [
+    "Economy",
+    "S&T"
+   ]
+  },
+  {
+   "id": "ef75d3270756e7c6",
+   "title": "“Parliamentary passage of landmark Women’s Reservation Bill marks Historic Milestone for India:” Sarbananda Sonowal",
+   "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2345375",
+   "published": "2026-12-04T07:57:42Z",
+   "source": "PIB",
+   "machines": [],
+   "subjects": [
+    "Polity"
+   ]
+  },
+  {
+   "id": "6df22a1adfd6f879",
+   "title": "India Targets $1 Trillion in Exports in Current Financial Year: Union Minister of Commerce and Industry Shri Piyush Goyal",
+   "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2345368",
+   "published": "2026-12-04T07:57:42Z",
+   "source": "PIB",
+   "machines": [],
+   "subjects": [
+    "Economy"
+   ]
+  },
+  {
+   "id": "245c72ff735dd534",
+   "title": "Day 6 of Kashi Tamil Sangamam 5.0: Third batch of delegates, comprising Writers and Media Professionals from Tamil Nadu, visits historic and cultural sites in Varanasi and attends academic session at BHU",
+   "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2345356",
+   "published": "2026-12-04T07:57:42Z",
+   "source": "PIB",
+   "machines": [],
+   "subjects": [
+    "History"
+   ]
+  },
+  {
+   "id": "244e821d27261892",
+   "title": "MINISTRY OF CULTURE SIGNS MEMORANDUM OF UNDERSTANDING WITH SPOTIFY TO SUPPORT CLASSICAL AND FOLK ARTISTS",
+   "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2345329",
+   "published": "2026-12-04T07:57:42Z",
+   "source": "PIB",
+   "machines": [],
+   "subjects": [
+    "History"
+   ]
+  },
+  {
+   "id": "f9f395db97ffc948",
+   "title": "LOK SABHA RECORDS 180% PRODUCTIVITY DURING SECOND PART OF EIGHTH SESSION OF 18TH LOK SABHA: LOK SABHA SPEAKER",
+   "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2345322",
+   "published": "2026-12-04T07:57:42Z",
+   "source": "PIB",
+   "machines": [],
+   "subjects": [
+    "Polity"
+   ]
+  },
   {
    "id": "5856ec214fb5896d",
    "title": "PRESIDENT OF INDIA PAYS FLORAL TRIBUTES TO DR RAJENDRA PRASAD ON HIS BIRTH ANNIVERSARY",
@@ -1635,142 +1768,6 @@
    "machines": [],
    "subjects": [
     "Environment"
-   ]
-  },
-  {
-   "id": "42ef7bfeb3065a09",
-   "title": "India’s Expanding Regional Exports",
-   "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2339440",
-   "published": "2026-11-21T07:13:14Z",
-   "source": "PIB",
-   "machines": [],
-   "subjects": [
-    "Economy"
-   ]
-  },
-  {
-   "id": "ee0d7af41b482b7d",
-   "title": "GeM Signs MoU with TICCI to Expand Public Procurement Opportunities for Tribal Entrepreneurs",
-   "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2339431",
-   "published": "2026-11-21T07:13:14Z",
-   "source": "PIB",
-   "machines": [
-    "M16"
-   ],
-   "subjects": [
-    "IR",
-    "History"
-   ]
-  },
-  {
-   "id": "13d34ee62d04c7c2",
-   "title": "India Crosses Historic Milestone of 1 Crore HPV Vaccine Doses Administered in Less Than Nine Months, Marking Major Progress in Cervical Cancer Prevention",
-   "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2339423",
-   "published": "2026-11-21T07:13:14Z",
-   "source": "PIB",
-   "machines": [],
-   "subjects": [
-    "S&T"
-   ]
-  },
-  {
-   "id": "59d9be36f69d894f",
-   "title": "Air Cargo Import, Delhi Customs foils smuggling attempt of cocaine worth Rs. 5 crore (approx.) at Air Cargo Complex, New Delhi",
-   "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2339395",
-   "published": "2026-11-20T20:24:24Z",
-   "source": "PIB",
-   "machines": [],
-   "subjects": [
-    "Economy"
-   ]
-  },
-  {
-   "id": "bb93daca04460131",
-   "title": "Prime Minister Shri Narendra Modi inaugurates First SCO Civilisational Dialogue Forum",
-   "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2339362",
-   "published": "2026-11-20T20:24:24Z",
-   "source": "PIB",
-   "machines": [],
-   "subjects": [
-    "IR"
-   ]
-  },
-  {
-   "id": "cc234ebefc9dc373",
-   "title": "MINISTER OF FOREIGN AFFAIRS OF BULGARIA CALLS ON THE PRESIDENT",
-   "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2339358",
-   "published": "2026-11-20T20:24:24Z",
-   "source": "PIB",
-   "machines": [],
-   "subjects": [
-    "IR"
-   ]
-  },
-  {
-   "id": "522a91c2fad31f9f",
-   "title": "National Zoological Park, New Delhi to Remain Closed for Visitors on 21st and 22nd November 2026 in View of the First SCO Civilizational Dialogue Forum",
-   "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2339306",
-   "published": "2026-11-20T20:24:24Z",
-   "source": "PIB",
-   "machines": [],
-   "subjects": [
-    "IR"
-   ]
-  },
-  {
-   "id": "40d3ba09dd4c2610",
-   "title": "English rendering of PM's address at the inauguration of First Shanghai Cooperation Organisation (SCO) Civilisational Dialogue Forum in Delhi",
-   "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2339303",
-   "published": "2026-11-20T20:24:24Z",
-   "source": "PIB",
-   "machines": [],
-   "subjects": [
-    "IR"
-   ]
-  },
-  {
-   "id": "27e8bf7609882c92",
-   "title": "9th Naturopathy Day Celebrated with Eco-Friendly and Plastic-Free Arrangements at Nagamangala",
-   "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2339240",
-   "published": "2026-11-20T20:24:24Z",
-   "source": "PIB",
-   "machines": [],
-   "subjects": [
-    "Environment"
-   ]
-  },
-  {
-   "id": "8684e02044cb0724",
-   "title": "Shri Chirag Paswan Calls on Beverage Industry to Make India a Global Hub for Manufacturing, Innovation and Exports",
-   "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2339211",
-   "published": "2026-11-20T20:24:24Z",
-   "source": "PIB",
-   "machines": [],
-   "subjects": [
-    "Economy",
-    "S&T"
-   ]
-  },
-  {
-   "id": "369458dd734be883",
-   "title": "From Indian Fields to Global Markets: Agri-Exports Gather Pace",
-   "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2338907",
-   "published": "2026-11-20T07:19:59Z",
-   "source": "PIB",
-   "machines": [],
-   "subjects": [
-    "Economy"
-   ]
-  },
-  {
-   "id": "2caa442af49241c7",
-   "title": "TRIFED Organises Aadi Mahotsav 2026 at Dilli Haat, INA, to Promote Tribal Entrepreneurship and Indigenous Products",
-   "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2338882",
-   "published": "2026-11-20T07:19:59Z",
-   "source": "PIB",
-   "machines": [],
-   "subjects": [
-    "History"
    ]
   }
  ],
