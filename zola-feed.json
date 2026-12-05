@@ -1,6 +1,6 @@
 {
  "schema": "zola-feed/1",
- "updated": "2026-12-04T20:53:20Z",
+ "updated": "2026-12-05T07:52:01Z",
  "exams": [
   {
    "id": "upsc-cse-pre-2027",
@@ -91,6 +91,63 @@
   }
  ],
  "inbox": [
+  {
+   "id": "b6e8ca2b6ee3838f",
+   "title": "Indian Railways Records 140.63 MT Freight Loading in November 2026, Up 3.63% Over November 2025",
+   "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2345945",
+   "published": "2026-12-05T07:52:01Z",
+   "source": "PIB",
+   "machines": [],
+   "subjects": [
+    "Economy"
+   ]
+  },
+  {
+   "id": "82efd147d9e2f638",
+   "title": "Shram Samvad: District Level Capacity-Building Session on Labour Codes & Pradhan Mantri Viksit Bharat Rozgar Yojana in Pune",
+   "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2345941",
+   "published": "2026-12-05T07:52:01Z",
+   "source": "PIB",
+   "machines": [],
+   "subjects": [
+    "Economy"
+   ]
+  },
+  {
+   "id": "c50d1b043bbf049e",
+   "title": "INDIAN AIR FORCE CONDUCTS EIGHT INDUSTRY OUTREACH EVENT AT LUCKNOW",
+   "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2345940",
+   "published": "2026-12-05T07:52:01Z",
+   "source": "PIB",
+   "machines": [],
+   "subjects": [
+    "Economy"
+   ]
+  },
+  {
+   "id": "4333043743168fb0",
+   "title": "MNRE Celebrates Third Edition of Annual Cultural Festival ‘Navonmesh 2026’",
+   "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2345918",
+   "published": "2026-12-05T07:52:01Z",
+   "source": "PIB",
+   "machines": [],
+   "subjects": [
+    "History"
+   ]
+  },
+  {
+   "id": "ade50d4e0d991cd2",
+   "title": "AgriStack - Building Digital Public Infrastructure for Indian Agriculture",
+   "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2345904",
+   "published": "2026-12-05T07:52:01Z",
+   "source": "PIB",
+   "machines": [],
+   "subjects": [
+    "Economy",
+    "S&T",
+    "History"
+   ]
+  },
   {
    "id": "2c5f7f9f5e86bb24",
    "title": "CSIR-NIScPR Organised National Workshop on Technology Readiness Assessment and Capacity Building",
@@ -1706,62 +1763,6 @@
    "title": "Ayush Pavilion Emerges as a Major Attraction at India International Trade Fair 2026",
    "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2340242",
    "published": "2026-11-23T07:42:57Z",
-   "source": "PIB",
-   "machines": [],
-   "subjects": [
-    "Economy"
-   ]
-  },
-  {
-   "id": "1cc3fab901c11d0c",
-   "title": "LOK SABHA SPEAKER CALLS FOR A PEOPLE’S MOVEMENT TO MAKE YAMUNA CLEAN AND ENSURE ITS UNINTERRUPTED FLOW",
-   "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2340136",
-   "published": "2026-11-22T19:43:41Z",
-   "source": "PIB",
-   "machines": [],
-   "subjects": [
-    "Polity"
-   ]
-  },
-  {
-   "id": "681daebd57eeff60",
-   "title": "Union Minister of Commerce and Industry Shri Piyush Goyal Chairs Interaction with Tea Industry Stakeholders at Kurseong, Darjeeling",
-   "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2340116",
-   "published": "2026-11-22T19:43:41Z",
-   "source": "PIB",
-   "machines": [],
-   "subjects": [
-    "Economy"
-   ]
-  },
-  {
-   "id": "b3098efd48bcaa4c",
-   "title": "National Zoological Park organizes 22nd Sunday Bird Walk to Promote Citizen Science and Conservation Awareness; Records 45 Bird Species",
-   "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2340112",
-   "published": "2026-11-22T19:43:41Z",
-   "source": "PIB",
-   "machines": [],
-   "subjects": [
-    "Environment",
-    "S&T"
-   ]
-  },
-  {
-   "id": "3e8898cc0b46ae0b",
-   "title": "Ramayana: Rise of a Legend (Part 1) Opens ‘Films from BRICS’ at 57th IFFI",
-   "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2340044",
-   "published": "2026-11-22T19:43:41Z",
-   "source": "PIB",
-   "machines": [],
-   "subjects": [
-    "IR"
-   ]
-  },
-  {
-   "id": "b60de82b410f8fb7",
-   "title": "Film Industry Veterans Discuss the Role of Film Schools at 57th IFFI",
-   "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2340040",
-   "published": "2026-11-22T19:43:41Z",
    "source": "PIB",
    "machines": [],
    "subjects": [
