@@ -1,6 +1,6 @@
 {
  "schema": "zola-feed/1",
- "updated": "2026-12-05T07:52:01Z",
+ "updated": "2026-12-05T20:32:30Z",
  "exams": [
   {
    "id": "upsc-cse-pre-2027",
@@ -91,6 +91,118 @@
   }
  ],
  "inbox": [
+  {
+   "id": "ab1b9c07ec2e3c89",
+   "title": "Ministry of Petroleum and Natural Gas celebrates India’s landmark progress in uplifting nearly 50 crore people out of poverty and the recent advancement in women empowerment",
+   "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2346081",
+   "published": "2026-12-05T20:32:30Z",
+   "source": "PIB",
+   "machines": [],
+   "subjects": [
+    "Economy"
+   ]
+  },
+  {
+   "id": "21306de3b25cc50d",
+   "title": "Day 8 of Kashi Tamil Sangamam 5.0: 4th batch of delegates from Tamil Nadu, representing agriculture and allied sectors, visits several cultural landmarks in Varanasi",
+   "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2346071",
+   "published": "2026-12-05T20:32:30Z",
+   "source": "PIB",
+   "machines": [],
+   "subjects": [
+    "Economy",
+    "History"
+   ]
+  },
+  {
+   "id": "10ff18f982f0cdf0",
+   "title": "Union Minister of State Smt. Raksha Khadse Underscores Importance of Promoting Emerging Sports at Hornbill Grand Slam Pickleball Championship in Kohima",
+   "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2346067",
+   "published": "2026-12-05T20:32:30Z",
+   "source": "PIB",
+   "machines": [],
+   "subjects": [
+    "Economy"
+   ]
+  },
+  {
+   "id": "3461d3e9ca71159f",
+   "title": "GLOBAL PEACE IS POSSIBLE ONLY THROUGH A CHANGE IN THE THOUGHTS AND CONDUCT OF EVERY INDIVIDUAL: LOK SABHA SPEAKER",
+   "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2346048",
+   "published": "2026-12-05T20:32:30Z",
+   "source": "PIB",
+   "machines": [],
+   "subjects": [
+    "Polity"
+   ]
+  },
+  {
+   "id": "fab43c396f24684c",
+   "title": "Union Agriculture Minister Shri Shivraj Singh Chouhan launches initiative to develop One Lakh ‘Soil Health Entrepreneurs’ on World Soil Day 2026 in Vidisha",
+   "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2346017",
+   "published": "2026-12-05T20:32:30Z",
+   "source": "PIB",
+   "machines": [],
+   "subjects": [
+    "Economy",
+    "History"
+   ]
+  },
+  {
+   "id": "14accffe01ac4466",
+   "title": "Dr Jitendra Singh launches 23, in addition to earlier 23, Undergraduate 'Quantum' teaching laboratories in institutions across India;",
+   "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2346002",
+   "published": "2026-12-05T20:32:30Z",
+   "source": "PIB",
+   "machines": [],
+   "subjects": [
+    "S&T"
+   ]
+  },
+  {
+   "id": "23eff0b0ed9cb6bc",
+   "title": "Prime Minister Shri Narendra Modi addresses a gathering during inauguration of Welspun's home textile unit in Kutch, Gujarat",
+   "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2345962",
+   "published": "2026-12-05T20:32:30Z",
+   "source": "PIB",
+   "machines": [],
+   "subjects": [
+    "History"
+   ]
+  },
+  {
+   "id": "2333deb7c1bcf997",
+   "title": "Vice-President graces 74th Annual Convocation of Panjab University; calls upon graduates to contribute to Viksit Bharat",
+   "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2345957",
+   "published": "2026-12-05T20:32:30Z",
+   "source": "PIB",
+   "machines": [],
+   "subjects": [
+    "Polity"
+   ]
+  },
+  {
+   "id": "46be54d12eb655c4",
+   "title": "Ministry of Labour & Employment to Celebrate Contribution of Key Stakeholders in India’s Historic Milestone of Uplifting 50 Crore Citizens Out of Poverty",
+   "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2345958",
+   "published": "2026-12-05T20:32:30Z",
+   "source": "PIB",
+   "machines": [],
+   "subjects": [
+    "Economy"
+   ]
+  },
+  {
+   "id": "cc0923c374b67ea3",
+   "title": "English rendering of PM’s address at the inauguration of Welspun's home textile unit in Kutch, Gujarat via video conferencing",
+   "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2345956",
+   "published": "2026-12-05T20:32:30Z",
+   "source": "PIB",
+   "machines": [],
+   "subjects": [
+    "History"
+   ]
+  },
   {
    "id": "b6e8ca2b6ee3838f",
    "title": "Indian Railways Records 140.63 MT Freight Loading in November 2026, Up 3.63% Over November 2025",
@@ -1655,118 +1767,6 @@
    "machines": [],
    "subjects": [
     "History"
-   ]
-  },
-  {
-   "id": "142deac2c61d14ff",
-   "title": "PRIME MINISTER OF NEPAL CALLS ON THE PRESIDENT OF INDIA",
-   "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2340498",
-   "published": "2026-11-23T23:56:10Z",
-   "source": "PIB",
-   "machines": [],
-   "subjects": [
-    "Polity",
-    "IR"
-   ]
-  },
-  {
-   "id": "3624e418f818878d",
-   "title": "Ministry of Coal amends Mineral Concession Rules, 1960 and extends accreditation period of Accredited Prospecting Agencies and Mining Plan Preparing Agencies from three to five years",
-   "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2340491",
-   "published": "2026-11-23T23:56:10Z",
-   "source": "PIB",
-   "machines": [],
-   "subjects": [
-    "Economy"
-   ]
-  },
-  {
-   "id": "9357bba3e5471cff",
-   "title": "Ministry of Coal issues Guidelines for preparation of Mining Plan and Mine Closure Plan for Coal and Lignite Mines, 2026",
-   "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2340492",
-   "published": "2026-11-23T23:56:10Z",
-   "source": "PIB",
-   "machines": [],
-   "subjects": [
-    "Economy"
-   ]
-  },
-  {
-   "id": "9223fc4a7ec47e1d",
-   "title": "Prime Minister Shri Narendra Modi Lauds India’s Achievement of Administering Over 1 Crore HPV Vaccine Doses in Less Than Nine Months",
-   "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2340488",
-   "published": "2026-11-23T23:56:10Z",
-   "source": "PIB",
-   "machines": [],
-   "subjects": [
-    "S&T"
-   ]
-  },
-  {
-   "id": "53b34696bf55acde",
-   "title": "PRESIDENT OF INDIA’S MESSAGE ON THE EVE OF ‘MARTYRDOM DAY’ OF GURU TEGH BAHADUR JI",
-   "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2340482",
-   "published": "2026-11-23T23:56:10Z",
-   "source": "PIB",
-   "machines": [],
-   "subjects": [
-    "Polity"
-   ]
-  },
-  {
-   "id": "da0f696880c6c8b0",
-   "title": "Tamil movie ‘Koodu’ Explores Environmental Conservation and Community Responsibility at 57th IFFI",
-   "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2340487",
-   "published": "2026-11-23T23:56:10Z",
-   "source": "PIB",
-   "machines": [],
-   "subjects": [
-    "Environment"
-   ]
-  },
-  {
-   "id": "7a53924d4c384f3b",
-   "title": "Union Environment Minister chairs 92nd Meeting of the Standing Committee of the National Board for Wildlife",
-   "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2340255",
-   "published": "2026-11-23T07:42:57Z",
-   "source": "PIB",
-   "machines": [],
-   "subjects": [
-    "Environment"
-   ]
-  },
-  {
-   "id": "e63d071ee807b979",
-   "title": "Gyan Bharatam Session at the 1st SCO Civilization Dialogue Forum Reconnects the Manuscript Heritage; Language, Script and Manuscript Traditions",
-   "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2340254",
-   "published": "2026-11-23T07:42:57Z",
-   "source": "PIB",
-   "machines": [],
-   "subjects": [
-    "IR",
-    "History"
-   ]
-  },
-  {
-   "id": "23cf62dbbf482c81",
-   "title": "MY Bharat to organise Yuva Samvad on Constitution Day; Programme to cover over 600 districts across 30+ States/UTs under the theme ‘Viksit Bharat@2047’",
-   "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2340251",
-   "published": "2026-11-23T07:42:57Z",
-   "source": "PIB",
-   "machines": [],
-   "subjects": [
-    "Polity"
-   ]
-  },
-  {
-   "id": "049baf918c47b306",
-   "title": "Ayush Pavilion Emerges as a Major Attraction at India International Trade Fair 2026",
-   "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2340242",
-   "published": "2026-11-23T07:42:57Z",
-   "source": "PIB",
-   "machines": [],
-   "subjects": [
-    "Economy"
    ]
   }
  ],
