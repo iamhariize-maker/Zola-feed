@@ -1,6 +1,6 @@
 {
  "schema": "zola-feed/1",
- "updated": "2026-12-06T07:38:24Z",
+ "updated": "2026-12-06T20:34:49Z",
  "exams": [
   {
    "id": "upsc-cse-pre-2027",
@@ -91,6 +91,74 @@
   }
  ],
  "inbox": [
+  {
+   "id": "6ba1280b79052c86",
+   "title": "Prime Minister offers prayers at Arulmigu Subramaniyaswamy Temple, Thirupparankundram; hails the eternal flame of Bhakti and India’s civilisational glory",
+   "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2346352",
+   "published": "2026-12-06T20:34:49Z",
+   "source": "PIB",
+   "machines": [],
+   "subjects": [
+    "History"
+   ]
+  },
+  {
+   "id": "2d9392b0a6a36a81",
+   "title": "Day 9 of Kashi Tamil Sangamam 5.0: Batch 4 delegates comprising farmers and agriculture students visit spiritual sites in Prayagraj",
+   "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2346293",
+   "published": "2026-12-06T20:34:49Z",
+   "source": "PIB",
+   "machines": [],
+   "subjects": [
+    "Economy",
+    "History"
+   ]
+  },
+  {
+   "id": "92ac7d221a0e7662",
+   "title": "Union Minister of Textiles Shri Giriraj Singh visits Bharat Tex 2027 Pavilion at International Textile Machinery Exhibition (ITME) 2026",
+   "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2346260",
+   "published": "2026-12-06T20:34:49Z",
+   "source": "PIB",
+   "machines": [],
+   "subjects": [
+    "History"
+   ]
+  },
+  {
+   "id": "948dfc9b44019ea8",
+   "title": "CHARACTER BUILDING IS FOUNDATION OF NATION BUILDING: LOK SABHA SPEAKER",
+   "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2346243",
+   "published": "2026-12-06T20:34:49Z",
+   "source": "PIB",
+   "machines": [],
+   "subjects": [
+    "Polity"
+   ]
+  },
+  {
+   "id": "ca4fe888f0d9c027",
+   "title": "From Industrial Waste to World-Class Infrastructure: CSIR-CRRI Honoured with ET Infra Leadership Award 2026",
+   "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2346204",
+   "published": "2026-12-06T20:34:49Z",
+   "source": "PIB",
+   "machines": [],
+   "subjects": [
+    "Economy",
+    "Environment"
+   ]
+  },
+  {
+   "id": "b3d9f5f15bb765c8",
+   "title": "Central Bureau of Narcotics (CBN) Rajasthan Unit seizes 1.5 kg hydroponic weed (ganja) and 50 LSD blots in two separate operations involving international parcels received from Thailand and France",
+   "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2346203",
+   "published": "2026-12-06T20:34:49Z",
+   "source": "PIB",
+   "machines": [],
+   "subjects": [
+    "IR"
+   ]
+  },
   {
    "id": "122fb5113b678b30",
    "title": "President, Vice President and Lok Sabha Speaker pay floral tributes to Babasaheb Dr. B. R. Ambedkar on his 71st Mahaparinirvan Diwas.",
@@ -1698,74 +1766,6 @@
    "machines": [],
    "subjects": [
     "S&T"
-   ]
-  },
-  {
-   "id": "dc3e57495f809994",
-   "title": "Union Minister Shri Jyotiraditya M. Scindia Chairs Telecom Startups and MSME Conclave 2026; Calls for Strengthening Indigenous Telecom Innovation and Entrepreneurship",
-   "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2340846",
-   "published": "2026-11-24T22:28:47Z",
-   "source": "PIB",
-   "machines": [],
-   "subjects": [
-    "Economy",
-    "S&T"
-   ]
-  },
-  {
-   "id": "5ee5249fd56e532a",
-   "title": "National Milk Day 2026 to Be Celebrated in Patna, Bihar, with Launch of Key Initiatives and Dedication of Major Dairy and Livestock Infrastructure Projects",
-   "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2340789",
-   "published": "2026-11-24T09:57:11Z",
-   "source": "PIB",
-   "machines": [],
-   "subjects": [
-    "Economy"
-   ]
-  },
-  {
-   "id": "df10826f25ee6cf4",
-   "title": "Vice President Shri C. P. Radhakrishnan Visits Gurudwara Rakab Ganj Sahib on Parkash Purab of Shri Guru Nanak Dev Ji",
-   "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2340728",
-   "published": "2026-11-24T09:57:11Z",
-   "source": "PIB",
-   "machines": [],
-   "subjects": [
-    "Polity"
-   ]
-  },
-  {
-   "id": "23544a26897ccc7c",
-   "title": "Prime Minister shares Sanskrit Subhashitam invoking Goddess Ganga",
-   "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2340708",
-   "published": "2026-11-24T09:57:11Z",
-   "source": "PIB",
-   "machines": [],
-   "subjects": [
-    "Environment"
-   ]
-  },
-  {
-   "id": "798960cc06072d41",
-   "title": "List of Outcomes: State visit of the Prime Minister of Nepal to India",
-   "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2340650",
-   "published": "2026-11-23T23:56:10Z",
-   "source": "PIB",
-   "machines": [],
-   "subjects": [
-    "IR"
-   ]
-  },
-  {
-   "id": "ce03f21fde7166a8",
-   "title": "Joint workshop of the Ministries of Agriculture and Rural Development, on their role in eradication of poverty, concludes in Delhi under the chairmanship of Union Minister Shri Shivraj Singh Chouhan",
-   "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2340632",
-   "published": "2026-11-23T23:56:10Z",
-   "source": "PIB",
-   "machines": [],
-   "subjects": [
-    "Economy",
-    "History"
    ]
   }
  ],
