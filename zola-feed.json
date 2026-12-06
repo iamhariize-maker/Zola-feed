@@ -1,6 +1,6 @@
 {
  "schema": "zola-feed/1",
- "updated": "2026-12-05T20:32:30Z",
+ "updated": "2026-12-06T07:38:24Z",
  "exams": [
   {
    "id": "upsc-cse-pre-2027",
@@ -91,6 +91,39 @@
   }
  ],
  "inbox": [
+  {
+   "id": "122fb5113b678b30",
+   "title": "President, Vice President and Lok Sabha Speaker pay floral tributes to Babasaheb Dr. B. R. Ambedkar on his 71st Mahaparinirvan Diwas.",
+   "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2346180",
+   "published": "2026-12-06T07:38:24Z",
+   "source": "PIB",
+   "machines": [],
+   "subjects": [
+    "Polity"
+   ]
+  },
+  {
+   "id": "02e67c5c53eaf92b",
+   "title": "APEDA Facilitates First-Ever Export of Organic Certified Chamomile Dried Flowers from Chhattisgarh to Germany",
+   "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2346167",
+   "published": "2026-12-06T07:38:24Z",
+   "source": "PIB",
+   "machines": [],
+   "subjects": [
+    "Economy"
+   ]
+  },
+  {
+   "id": "07a8ad1143d30b9a",
+   "title": "PRESIDENT, VICE PRESIDENT AND LOK SABHA SPEAKER PAY FLORAL TRIBUTES TO BABASAHEB DR. B. R. AMBEDKAR ON HIS 71ST MAHAPARINIRVAN DIWAS",
+   "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2346153",
+   "published": "2026-12-06T07:38:24Z",
+   "source": "PIB",
+   "machines": [],
+   "subjects": [
+    "Polity"
+   ]
+  },
   {
    "id": "ab1b9c07ec2e3c89",
    "title": "Ministry of Petroleum and Natural Gas celebrates India’s landmark progress in uplifting nearly 50 crore people out of poverty and the recent advancement in women empowerment",
@@ -1732,40 +1765,6 @@
    "machines": [],
    "subjects": [
     "Economy",
-    "History"
-   ]
-  },
-  {
-   "id": "20c267bea828e757",
-   "title": "Joint workshop of the Ministries of Agriculture and Rural Development, on their role in eradication of poverty, concludes in Delhi under the chairmanship of Union Minister Shri Shivraj Singh Chouhan",
-   "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2340628",
-   "published": "2026-11-23T23:56:10Z",
-   "source": "PIB",
-   "machines": [],
-   "subjects": [
-    "Economy",
-    "History"
-   ]
-  },
-  {
-   "id": "2c67e3b5ed1f0577",
-   "title": "‘Pagla Ghora’ and ‘Ohh My Dog’ Explore the Profound Dimensions of Human Conscience and Unconditional Love at 57th IFFI",
-   "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2340581",
-   "published": "2026-11-23T23:56:10Z",
-   "source": "PIB",
-   "machines": [],
-   "subjects": [
-    "S&T"
-   ]
-  },
-  {
-   "id": "f0b62aa474719b89",
-   "title": "Reimagining the Superhero: Ayan Mukerji and Basil Joseph Converse on Crafting Culturally Rooted Worlds",
-   "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2340511",
-   "published": "2026-11-23T23:56:10Z",
-   "source": "PIB",
-   "machines": [],
-   "subjects": [
     "History"
    ]
   }
