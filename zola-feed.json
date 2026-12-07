@@ -1,6 +1,6 @@
 {
  "schema": "zola-feed/1",
- "updated": "2026-12-06T20:34:49Z",
+ "updated": "2026-12-07T08:19:31Z",
  "exams": [
   {
    "id": "upsc-cse-pre-2027",
@@ -91,6 +91,40 @@
   }
  ],
  "inbox": [
+  {
+   "id": "23ef3e76b18f339b",
+   "title": "Raksha Mantri inaugurates Missile Technology Start-up Village ‘SRIJAN’ in Hyderabad to promote indigenous innovation and industry participation in defence research & manufacturing",
+   "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2346487",
+   "published": "2026-12-07T08:19:31Z",
+   "source": "PIB",
+   "machines": [],
+   "subjects": [
+    "Economy",
+    "S&T"
+   ]
+  },
+  {
+   "id": "e8e2a6e936430be8",
+   "title": "National Handicrafts Awards: Recognising excellence and celebrating India’s rich Craft Heritage",
+   "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2346426",
+   "published": "2026-12-07T08:19:31Z",
+   "source": "PIB",
+   "machines": [],
+   "subjects": [
+    "History"
+   ]
+  },
+  {
+   "id": "db3e4e647986f769",
+   "title": "Prime Minister recalls recitation of Thiruppugazh by Diya during his visit to Arulmigu Subramaniyaswamy Temple; conveys best wishes for her future endeavours",
+   "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2346424",
+   "published": "2026-12-07T08:19:31Z",
+   "source": "PIB",
+   "machines": [],
+   "subjects": [
+    "History"
+   ]
+  },
   {
    "id": "6ba1280b79052c86",
    "title": "Prime Minister offers prayers at Arulmigu Subramaniyaswamy Temple, Thirupparankundram; hails the eternal flame of Bhakti and India’s civilisational glory",
@@ -1733,39 +1767,6 @@
    "machines": [],
    "subjects": [
     "Polity"
-   ]
-  },
-  {
-   "id": "76f649193448d435",
-   "title": "Prime Minister receives a telephone call from the Chancellor of the Federal Republic of Germany",
-   "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2340862",
-   "published": "2026-11-24T22:28:47Z",
-   "source": "PIB",
-   "machines": [],
-   "subjects": [
-    "Polity"
-   ]
-  },
-  {
-   "id": "00615d78a159f749",
-   "title": "Vice-President Calls for Stronger Global Academic Partnerships to Address Emerging Economic and Social Challenges",
-   "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2340857",
-   "published": "2026-11-24T22:28:47Z",
-   "source": "PIB",
-   "machines": [],
-   "subjects": [
-    "Polity"
-   ]
-  },
-  {
-   "id": "51c442d6c24bc082",
-   "title": "India’s Space Economy Set for a Massive Leap to USD 40–45 billion as Private Sector Rewrites Growth Story: Dr. Jitendra Singh",
-   "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2340845",
-   "published": "2026-11-24T22:28:47Z",
-   "source": "PIB",
-   "machines": [],
-   "subjects": [
-    "S&T"
    ]
   }
  ],
