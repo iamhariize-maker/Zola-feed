@@ -1,6 +1,6 @@
 {
  "schema": "zola-feed/1",
- "updated": "2026-12-08T02:03:37Z",
+ "updated": "2026-12-08T18:32:57Z",
  "exams": [
   {
    "id": "upsc-cse-pre-2027",
@@ -91,6 +91,75 @@
   }
  ],
  "inbox": [
+  {
+   "id": "83cfb9ea5e0aacd3",
+   "title": "INDIA AND UNITED KINGDOM MUST DEEPEN PARLIAMENTARY ENGAGEMENT TO GIVE FRESH IMPETUS TO THEIR HISTORIC TIES: LOK SABHA SPEAKER",
+   "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2347279",
+   "published": "2026-12-08T18:32:57Z",
+   "source": "PIB",
+   "machines": [],
+   "subjects": [
+    "Polity"
+   ]
+  },
+  {
+   "id": "96473d5515308af1",
+   "title": "SARAS Shakti Food Festival 2026 Concludes at Sunder Nursery, New Delhi, Celebrating Rural Women's Entrepreneurship and India's Rich Culinary Heritage",
+   "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2347244",
+   "published": "2026-12-08T18:32:57Z",
+   "source": "PIB",
+   "machines": [],
+   "subjects": [
+    "History"
+   ]
+  },
+  {
+   "id": "d737667acf9fd999",
+   "title": "Union Home Minister and Minister of Cooperation Shri Amit Shah to grace Bhoomipujan Ceremony of Asia’s First Telecom Manufacturing Zone in Gwalior on 24 December 2026",
+   "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2347225",
+   "published": "2026-12-08T18:32:57Z",
+   "source": "PIB",
+   "machines": [],
+   "subjects": [
+    "Economy",
+    "S&T"
+   ]
+  },
+  {
+   "id": "e973dfbe594743d9",
+   "title": "DRI seizes 1.834 kg foreign-origin smuggled gold worth Rs. 2.32 crore; two arrested",
+   "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2347196",
+   "published": "2026-12-08T18:32:57Z",
+   "source": "PIB",
+   "machines": [],
+   "subjects": [
+    "Economy",
+    "IR"
+   ]
+  },
+  {
+   "id": "11ba9b7bef85713f",
+   "title": "National Industrial Corridor Development Corporation Limited and Government of Telangana Sign MoU to Strengthen Logistics Integration and Efficiency",
+   "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2347170",
+   "published": "2026-12-08T18:32:57Z",
+   "source": "PIB",
+   "machines": [],
+   "subjects": [
+    "Economy",
+    "IR"
+   ]
+  },
+  {
+   "id": "e993ab2126e80a20",
+   "title": "Four Mines Auctioned on Second Day of 16th Round of Commercial Coal Mine Auction",
+   "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2347167",
+   "published": "2026-12-08T18:32:57Z",
+   "source": "PIB",
+   "machines": [],
+   "subjects": [
+    "Economy"
+   ]
+  },
   {
    "id": "80b44fec912e1a1f",
    "title": "Commerce and Industry Minister Shri Piyush Goyal Urges IIFT Graduates to Leverage Global Trade Expertise to Strengthen India's Trade Engagement",
@@ -1698,73 +1767,6 @@
    "machines": [],
    "subjects": [
     "History"
-   ]
-  },
-  {
-   "id": "dcf845e711d64ff7",
-   "title": "Union Education Minister, Shri Pralhad Joshi chairs the Meeting of the Parliamentary Consultative Committee on Internationalisation of Indian Education",
-   "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2341525",
-   "published": "2026-11-25T21:43:52Z",
-   "source": "PIB",
-   "machines": [],
-   "subjects": [
-    "Polity"
-   ]
-  },
-  {
-   "id": "9e8b652853eb0a81",
-   "title": "The Ministry of Women and Child Development launched #NumberSaveKiya? Campaign, released Advisory on 16 Days of activism against gender based violence & signed an inter-ministerial MoU for strengthening services for Women Safety at Nayi Chetna 5.0",
-   "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2341503",
-   "published": "2026-11-25T21:43:52Z",
-   "source": "PIB",
-   "machines": [],
-   "subjects": [
-    "IR"
-   ]
-  },
-  {
-   "id": "f622bd57fb71c320",
-   "title": "Union Minister Dr. Jitendra Singh Addresses HealthX Elevate 2026, Highlights India’s Growing Healthcare Innovation Ecosystem",
-   "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2341477",
-   "published": "2026-11-25T21:43:52Z",
-   "source": "PIB",
-   "machines": [],
-   "subjects": [
-    "S&T"
-   ]
-  },
-  {
-   "id": "1949d5a6c13e194e",
-   "title": "Union Minister Dr. Virendra Kumar, along with Shri B L Verma Launches ‘SAMAVESH’ and New e-Anudaan Portal to Strengthen Digital Governance and Inclusive Welfare Delivery",
-   "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2341474",
-   "published": "2026-11-25T21:43:52Z",
-   "source": "PIB",
-   "machines": [],
-   "subjects": [
-    "Polity",
-    "S&T"
-   ]
-  },
-  {
-   "id": "7bda07c608c6ee0c",
-   "title": "DPIIT Concludes Special Campaign 6 with Significant Achievements in Swachhata and Reduction of Pendency",
-   "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2341111",
-   "published": "2026-11-25T08:39:32Z",
-   "source": "PIB",
-   "machines": [],
-   "subjects": [
-    "Environment"
-   ]
-  },
-  {
-   "id": "821fc23a7a72f0a3",
-   "title": "Prime Minister shares an article highlighting India’s journey towards Viksit Bharat 2047 shaped by sustained reforms and investment",
-   "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2341108",
-   "published": "2026-11-25T08:39:32Z",
-   "source": "PIB",
-   "machines": [],
-   "subjects": [
-    "Economy"
    ]
   }
  ],
