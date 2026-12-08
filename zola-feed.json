@@ -1,6 +1,6 @@
 {
  "schema": "zola-feed/1",
- "updated": "2026-12-07T08:19:31Z",
+ "updated": "2026-12-08T02:03:37Z",
  "exams": [
   {
    "id": "upsc-cse-pre-2027",
@@ -91,6 +91,61 @@
   }
  ],
  "inbox": [
+  {
+   "id": "80b44fec912e1a1f",
+   "title": "Commerce and Industry Minister Shri Piyush Goyal Urges IIFT Graduates to Leverage Global Trade Expertise to Strengthen India's Trade Engagement",
+   "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2346799",
+   "published": "2026-12-08T02:03:37Z",
+   "source": "PIB",
+   "machines": [],
+   "subjects": [
+    "Economy"
+   ]
+  },
+  {
+   "id": "058978fa02e0c38f",
+   "title": "Ministry of Labour & Employment celebrates India’s historic achievement of uplifting nearly 50 crore citizens out of poverty",
+   "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2346789",
+   "published": "2026-12-08T02:03:37Z",
+   "source": "PIB",
+   "machines": [],
+   "subjects": [
+    "Economy"
+   ]
+  },
+  {
+   "id": "2101446ca2e51caa",
+   "title": "Seven Mines Auctioned on Day 1 of 16th Round of Commercial Coal Mine Auction",
+   "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2346758",
+   "published": "2026-12-08T02:03:37Z",
+   "source": "PIB",
+   "machines": [],
+   "subjects": [
+    "Economy"
+   ]
+  },
+  {
+   "id": "f23ca973745f9f5f",
+   "title": "CSIR-CRRI signs MoUs with GVMC and VMRDA to bring national road science to Visakhapatnam",
+   "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2346746",
+   "published": "2026-12-08T02:03:37Z",
+   "source": "PIB",
+   "machines": [],
+   "subjects": [
+    "S&T"
+   ]
+  },
+  {
+   "id": "edea308d8c526526",
+   "title": "Vice-President Releases ‘Dhamma-Chakra Ki Virasat’, a Compilation of Parliamentary Speeches by Shri Jagdambika Pal",
+   "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2346715",
+   "published": "2026-12-08T02:03:37Z",
+   "source": "PIB",
+   "machines": [],
+   "subjects": [
+    "Polity"
+   ]
+  },
   {
    "id": "23ef3e76b18f339b",
    "title": "Raksha Mantri inaugurates Missile Technology Start-up Village ‘SRIJAN’ in Hyderabad to promote indigenous innovation and industry participation in defence research & manufacturing",
@@ -1710,63 +1765,6 @@
    "machines": [],
    "subjects": [
     "Economy"
-   ]
-  },
-  {
-   "id": "53eea71adce74c72",
-   "title": "Prime Minister shares an article highlighting the growing role of India’s civilisational heritage in shaping global cultural discourse",
-   "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2341109",
-   "published": "2026-11-25T08:39:32Z",
-   "source": "PIB",
-   "machines": [],
-   "subjects": [
-    "History"
-   ]
-  },
-  {
-   "id": "47a5fceca694ef7e",
-   "title": "Union Agriculture Minister Shri Shivraj Singh Chouhan visits farms in Punjab to improve soil health and increase farmers' income",
-   "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2341083",
-   "published": "2026-11-25T08:39:32Z",
-   "source": "PIB",
-   "machines": [],
-   "subjects": [
-    "Economy",
-    "History"
-   ]
-  },
-  {
-   "id": "efd91d9ca6586e25",
-   "title": "Elephants in the Fog Explores the Paradox of Social Acceptance and Exclusion: Director Abinash Bikram Shah",
-   "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2340957",
-   "published": "2026-11-24T22:28:47Z",
-   "source": "PIB",
-   "machines": [],
-   "subjects": [
-    "Environment"
-   ]
-  },
-  {
-   "id": "c6f651d2e65cafa6",
-   "title": "PRESIDENT OF INDIA GRACES BALI JATRA FESTIVAL 2026 AT KATAKA",
-   "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2340948",
-   "published": "2026-11-24T22:28:47Z",
-   "source": "PIB",
-   "machines": [],
-   "subjects": [
-    "Polity",
-    "History"
-   ]
-  },
-  {
-   "id": "de20d3bff908f569",
-   "title": "Dr. Ambedkar Foundation to Organise Constitution Day Celebration on 26 November Thursday",
-   "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2340938",
-   "published": "2026-11-24T22:28:47Z",
-   "source": "PIB",
-   "machines": [],
-   "subjects": [
-    "Polity"
    ]
   }
  ],
