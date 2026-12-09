@@ -1,6 +1,6 @@
 {
  "schema": "zola-feed/1",
- "updated": "2026-12-08T18:32:57Z",
+ "updated": "2026-12-09T11:29:11Z",
  "exams": [
   {
    "id": "upsc-cse-pre-2027",
@@ -91,6 +91,186 @@
   }
  ],
  "inbox": [
+  {
+   "id": "cd4db0fdd871201d",
+   "title": "CSIR-NIScPR signed MoUs with North East Centre for Technology Application and Reach, Assam Science Technology and Environment Council and Tezpur University to strengthen Science Communication and Policy Research initiatives in Northeast India",
+   "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2347513",
+   "published": "2026-12-09T11:29:11Z",
+   "source": "PIB",
+   "machines": [],
+   "subjects": [
+    "Environment",
+    "S&T"
+   ]
+  },
+  {
+   "id": "a58474a9a92d32f6",
+   "title": "Lokpal of India commemorates International Anti-Corruption Day through engagement with youth",
+   "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2347509",
+   "published": "2026-12-09T11:29:11Z",
+   "source": "PIB",
+   "machines": [],
+   "subjects": [
+    "Polity"
+   ]
+  },
+  {
+   "id": "1826b498703de129",
+   "title": "Union Cabinet approves the continuation of Central Sector Schemes of the Ministry of DoNER during the 16th FC Cycle (FY 2026-27 to FY 2030-31)",
+   "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2347512",
+   "published": "2026-12-09T11:29:11Z",
+   "source": "PIB",
+   "machines": [],
+   "subjects": [
+    "Polity"
+   ]
+  },
+  {
+   "id": "e8439ffa573d3550",
+   "title": "Ancient flower fossil from Gujarat amber reveals new clues to evolution of flowering plants",
+   "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2347506",
+   "published": "2026-12-09T11:29:11Z",
+   "source": "PIB",
+   "machines": [],
+   "subjects": [
+    "History"
+   ]
+  },
+  {
+   "id": "c94dc92382d5604c",
+   "title": "Union Minister for Law and Justice Shri Arjun Ram Meghwal addresses the 13th Meeting of SCO Ministers of Justice via Video Conferencing",
+   "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2347475",
+   "published": "2026-12-09T11:29:11Z",
+   "source": "PIB",
+   "machines": [],
+   "subjects": [
+    "IR"
+   ]
+  },
+  {
+   "id": "c34c9af3f48bdedc",
+   "title": "Cabinet approves Minimum Support Price (MSP) for Copra for 2027 Season",
+   "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2347450",
+   "published": "2026-12-09T11:29:11Z",
+   "source": "PIB",
+   "machines": [
+    "M16"
+   ],
+   "subjects": [
+    "Polity",
+    "Economy"
+   ]
+  },
+  {
+   "id": "19a6e5c01a3822a1",
+   "title": "Cabinet approves Minimum Support Price (MSP) for Copra for 2027 Season",
+   "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2347448",
+   "published": "2026-12-09T11:29:11Z",
+   "source": "PIB",
+   "machines": [
+    "M16"
+   ],
+   "subjects": [
+    "Polity",
+    "Economy"
+   ]
+  },
+  {
+   "id": "fc6f3f94d1d6ad27",
+   "title": "Cabinet approves one multitracking project covering 03 Districts across the States of West Bengal and Jharkhand, increasing the existing network of Indian Railways by about 59 Kms",
+   "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2347444",
+   "published": "2026-12-09T11:29:11Z",
+   "source": "PIB",
+   "machines": [],
+   "subjects": [
+    "Polity",
+    "Economy"
+   ]
+  },
+  {
+   "id": "b77c0e3cd614b3de",
+   "title": "Cabinet approves one multitracking project covering 03 Districts across the States of West Bengal and Jharkhand, increasing the existing network of Indian Railways by about 59 Kms",
+   "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2347441",
+   "published": "2026-12-09T11:29:11Z",
+   "source": "PIB",
+   "machines": [],
+   "subjects": [
+    "Polity",
+    "Economy"
+   ]
+  },
+  {
+   "id": "6b3e82015161193a",
+   "title": "Cabinet approves National Policy for Heritage Public-Private Partnerships to transform India's heritage landscape",
+   "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2347436",
+   "published": "2026-12-09T11:29:11Z",
+   "source": "PIB",
+   "machines": [],
+   "subjects": [
+    "Polity",
+    "History"
+   ]
+  },
+  {
+   "id": "9fdcb37a4f2c5caa",
+   "title": "Cabinet approves National Policy for Heritage Public-Private Partnerships to transform India's heritage landscape",
+   "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2347434",
+   "published": "2026-12-09T11:29:11Z",
+   "source": "PIB",
+   "machines": [],
+   "subjects": [
+    "Polity",
+    "History"
+   ]
+  },
+  {
+   "id": "2663abacab65b615",
+   "title": "Cabinet approves Sagarmala 2.0 with a total outlay of Rs.8,872 crore for the period of 10 years (FY 2026-27 to FY 2035-36)",
+   "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2347432",
+   "published": "2026-12-09T11:29:11Z",
+   "source": "PIB",
+   "machines": [],
+   "subjects": [
+    "Polity"
+   ]
+  },
+  {
+   "id": "61b36a2f13e8d770",
+   "title": "Cabinet approves Sagarmala 2.0 with a total outlay of Rs.8,872 crore for the period of 10 years (FY 2026-27 to FY 2035-36)",
+   "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2347430",
+   "published": "2026-12-09T11:29:11Z",
+   "source": "PIB",
+   "machines": [],
+   "subjects": [
+    "Polity"
+   ]
+  },
+  {
+   "id": "e9c448cb80a79fae",
+   "title": "Cabinet approves continuation of the Central Sector Schemes of the Ministry of Development of North Eastern Region (MDoNER) during the 16th Finance Commission Cycle (FY 2026-27 to FY 2030-31)",
+   "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2347426",
+   "published": "2026-12-09T11:29:11Z",
+   "source": "PIB",
+   "machines": [
+    "M17"
+   ],
+   "subjects": [
+    "Polity"
+   ]
+  },
+  {
+   "id": "4fe0260b22d23bd4",
+   "title": "Cabinet approves continuation of the Central Sector Schemes of the Ministry of Development of North Eastern Region (MDoNER) during the 16th Finance Commission Cycle (FY 2026-27 to FY 2030-31)",
+   "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2347422",
+   "published": "2026-12-09T11:29:11Z",
+   "source": "PIB",
+   "machines": [
+    "M17"
+   ],
+   "subjects": [
+    "Polity"
+   ]
+  },
   {
    "id": "83cfb9ea5e0aacd3",
    "title": "INDIA AND UNITED KINGDOM MUST DEEPEN PARLIAMENTARY ENGAGEMENT TO GIVE FRESH IMPETUS TO THEIR HISTORIC TIES: LOK SABHA SPEAKER",
@@ -1596,177 +1776,6 @@
    "machines": [],
    "subjects": [
     "Economy"
-   ]
-  },
-  {
-   "id": "545926280d1a1d2b",
-   "title": "Constitution Day 2026 Celebrated Across the Country with Enthusiasm and Wide Public Participation",
-   "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2342098",
-   "published": "2026-11-26T21:36:40Z",
-   "source": "PIB",
-   "machines": [],
-   "subjects": [
-    "Polity"
-   ]
-  },
-  {
-   "id": "9772e9cd5e7ccf6c",
-   "title": "Union Agriculture Minister Shri Shivraj Singh Chouhan releases final production estimates of major agricultural crops for 2025-26 and first advance estimates for the 2026-27 kharif season",
-   "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2342093",
-   "published": "2026-11-26T21:36:40Z",
-   "source": "PIB",
-   "machines": [],
-   "subjects": [
-    "Economy",
-    "History"
-   ]
-  },
-  {
-   "id": "2d994e4b9b656df6",
-   "title": "LOK SABHA SPEAKER PAYS TRIBUTES TO SHRI RABI RAY",
-   "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2341812",
-   "published": "2026-11-26T08:24:19Z",
-   "source": "PIB",
-   "machines": [],
-   "subjects": [
-    "Polity"
-   ]
-  },
-  {
-   "id": "2e6843010f7fb163",
-   "title": "Digital India BHASHINI Division and Department of Social Justice and Empowerment Exchange MoU to Strengthen Multilingual Access to Government Schemes and Services",
-   "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2341811",
-   "published": "2026-11-26T08:24:19Z",
-   "source": "PIB",
-   "machines": [],
-   "subjects": [
-    "S&T",
-    "IR"
-   ]
-  },
-  {
-   "id": "853d631d364fd36a",
-   "title": "High Standards of National Highways Facilitate Landing of Army Aircraft",
-   "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2341794",
-   "published": "2026-11-26T08:24:19Z",
-   "source": "PIB",
-   "machines": [],
-   "subjects": [
-    "Economy"
-   ]
-  },
-  {
-   "id": "4f84f14df94352bc",
-   "title": "DRI seizes over 19 kg elephant ivory in West Champaran, Bihar, near Indo-Nepal Border in a joint operation with Bihar State Police; four persons apprehended",
-   "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2341791",
-   "published": "2026-11-26T08:24:19Z",
-   "source": "PIB",
-   "machines": [],
-   "subjects": [
-    "Environment",
-    "IR"
-   ]
-  },
-  {
-   "id": "5048b960339569a7",
-   "title": "Prime Minister shares an OpEd highlighting the uniqueness of India’s Constitution and efforts towards boosting social and economic justice",
-   "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2341792",
-   "published": "2026-11-26T08:24:19Z",
-   "source": "PIB",
-   "machines": [],
-   "subjects": [
-    "Polity"
-   ]
-  },
-  {
-   "id": "09ff81c4e89a3c49",
-   "title": "Telecom Regulatory Authority of India releases findings of Independent Drive Test conducted across city route of Una, Mandi, Joginder Nagar and highway route of Una to Mandi and Mandi to Una under HP LSA, during the month of September 2026",
-   "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2341750",
-   "published": "2026-11-26T08:24:19Z",
-   "source": "PIB",
-   "machines": [],
-   "subjects": [
-    "Economy",
-    "S&T"
-   ]
-  },
-  {
-   "id": "b5a0fe9ae8907400",
-   "title": "IFFI Campus Offers an Experience Beyond Cinema, Celebrating India’s Creative and Cultural Diversity",
-   "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2341736",
-   "published": "2026-11-26T08:24:19Z",
-   "source": "PIB",
-   "machines": [],
-   "subjects": [
-    "History"
-   ]
-  },
-  {
-   "id": "7e02328426977143",
-   "title": "The Union Health Ministry observes Constitution Day with collective reading of the Preamble, reaffirms allegiance and commitment to the Constitution",
-   "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2341733",
-   "published": "2026-11-26T08:24:19Z",
-   "source": "PIB",
-   "machines": [],
-   "subjects": [
-    "Polity"
-   ]
-  },
-  {
-   "id": "277a4fa420e1ec9f",
-   "title": "India AI Mission-supported Chariot-1 Foundation Models Launched, Strengthening India's Indigenous AI Capabilities",
-   "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2341725",
-   "published": "2026-11-26T08:24:19Z",
-   "source": "PIB",
-   "machines": [],
-   "subjects": [
-    "S&T"
-   ]
-  },
-  {
-   "id": "04ae23637f2a29cb",
-   "title": "Prime Minister pays homage to Babasaheb Dr BR Ambedkar and other luminaries on Constitution Day",
-   "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2341703",
-   "published": "2026-11-26T08:24:19Z",
-   "source": "PIB",
-   "machines": [],
-   "subjects": [
-    "Polity"
-   ]
-  },
-  {
-   "id": "41d970716a0818de",
-   "title": "Union Minister Shri Shivraj Singh Chouhan Holds High-Level Meeting with Madhya Pradesh CM Dr. Mohan Yadav on Agricultural and Rural Development Proposals Centre Approves ₹643.14 Crore for Construction of 223 Bridges in Madhya Pradesh",
-   "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2341697",
-   "published": "2026-11-25T21:43:52Z",
-   "source": "PIB",
-   "machines": [],
-   "subjects": [
-    "Economy",
-    "History"
-   ]
-  },
-  {
-   "id": "eca8f6888fa8dadb",
-   "title": "Union Minister Shri Shivraj Singh Chouhan Holds High-Level Meeting with Madhya Pradesh CM Dr. Mohan Yadav on Agricultural and Rural Development Proposals Centre Approves ₹643.14 Crore for Construction of 223 Bridges in Madhya Pradesh",
-   "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2341696",
-   "published": "2026-11-25T21:43:52Z",
-   "source": "PIB",
-   "machines": [],
-   "subjects": [
-    "Economy",
-    "History"
-   ]
-  },
-  {
-   "id": "2d47b7189f36b462",
-   "title": "Celebrating the Joy of Cinema: IFFI Parade Brings Goa’s Cultural Extravaganza to the Streets",
-   "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2341617",
-   "published": "2026-11-25T21:43:52Z",
-   "source": "PIB",
-   "machines": [],
-   "subjects": [
-    "History"
    ]
   }
  ],
