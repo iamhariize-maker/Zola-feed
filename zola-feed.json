@@ -1,6 +1,6 @@
 {
  "schema": "zola-feed/1",
- "updated": "2026-12-09T11:29:11Z",
+ "updated": "2026-12-10T03:08:08Z",
  "exams": [
   {
    "id": "upsc-cse-pre-2027",
@@ -91,6 +91,120 @@
   }
  ],
  "inbox": [
+  {
+   "id": "d23d0c68497a440d",
+   "title": "LOK SABHA SPEAKER CALLS FOR COLLECTIVE EFFORTS TO BRING HEALTHCARE AND DIGNITY TO THE MOST DEPRIVED",
+   "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2347742",
+   "published": "2026-12-10T03:08:08Z",
+   "source": "PIB",
+   "machines": [],
+   "subjects": [
+    "Polity"
+   ]
+  },
+  {
+   "id": "c29ecf9ff6d1ff7c",
+   "title": "Day 12 of Kashi Tamil Sangamam 5.0: 6th batch of delegates, comprising women from Tamil Nadu, visits historic and cultural sites in Varanasi",
+   "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2347720",
+   "published": "2026-12-10T03:08:08Z",
+   "source": "PIB",
+   "machines": [],
+   "subjects": [
+    "History"
+   ]
+  },
+  {
+   "id": "91040b9119f9a5d2",
+   "title": "Department of Telecommunications to Celebrate Telecommunications’ Contribution to India’s Historic Milestone of Lifting Nearly 50 Crore Citizens Out of Poverty; Union Minister of Communications Shri Jyotiraditya M. Scindia to host a special programme at his residence",
+   "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2347706",
+   "published": "2026-12-10T03:08:08Z",
+   "source": "PIB",
+   "machines": [],
+   "subjects": [
+    "S&T"
+   ]
+  },
+  {
+   "id": "56ad3b443e6aab0a",
+   "title": "Union Minister of Textiles Shri Giriraj Singh graces Navkalpana – National Designers’ Conclave 2026",
+   "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2347703",
+   "published": "2026-12-10T03:08:08Z",
+   "source": "PIB",
+   "machines": [],
+   "subjects": [
+    "History"
+   ]
+  },
+  {
+   "id": "95b64bce66aae18b",
+   "title": "National Policy for Heritage Public-Private Partnerships",
+   "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2347694",
+   "published": "2026-12-10T03:08:08Z",
+   "source": "PIB",
+   "machines": [],
+   "subjects": [
+    "History"
+   ]
+  },
+  {
+   "id": "a6a6fc5c92bfd9a8",
+   "title": "Cabinet approves India-Myanmar Coastal Shipping Agreement to Strengthen Maritime Connectivity & Trade",
+   "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2347690",
+   "published": "2026-12-10T03:08:08Z",
+   "source": "PIB",
+   "machines": [],
+   "subjects": [
+    "Polity",
+    "Economy",
+    "IR"
+   ]
+  },
+  {
+   "id": "834ac309d8cf6e1b",
+   "title": "Technology Advisory Group deliberates on strengthening India’s Neurotechnology ecosystem",
+   "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2347687",
+   "published": "2026-12-10T03:08:08Z",
+   "source": "PIB",
+   "machines": [],
+   "subjects": [
+    "S&T"
+   ]
+  },
+  {
+   "id": "3597a0dce293274b",
+   "title": "Union Minister Shri Shivraj Singh Chouhan Meets Delegation of Arecanut Farmers from Karnataka; Directs Officials to Curb Illegal Smuggling and Protect Farmers' Interests",
+   "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2347670",
+   "published": "2026-12-10T03:08:08Z",
+   "source": "PIB",
+   "machines": [],
+   "subjects": [
+    "Economy"
+   ]
+  },
+  {
+   "id": "8f60b1e53b8240d6",
+   "title": "National Rainfed Area Authority (NRAA) and Department of Agriculture & Farmers’ Empowerment, Government of Odisha, Hold Joint Meeting for Finalisation of National Technical Guidelines (NTG) for Science-Led Watershed Planning and Management and Collaboration on Watershed Works in Odisha",
+   "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2347672",
+   "published": "2026-12-10T03:08:08Z",
+   "source": "PIB",
+   "machines": [],
+   "subjects": [
+    "Economy",
+    "S&T",
+    "History"
+   ]
+  },
+  {
+   "id": "580ed411fcd77171",
+   "title": "Minimum Support Price for Copra 2027",
+   "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2347655",
+   "published": "2026-12-10T03:08:08Z",
+   "source": "PIB",
+   "machines": [
+    "M16"
+   ],
+   "subjects": []
+  },
   {
    "id": "cd4db0fdd871201d",
    "title": "CSIR-NIScPR signed MoUs with North East Centre for Technology Application and Reach, Assam Science Technology and Environment Council and Tezpur University to strengthen Science Communication and Policy Research initiatives in Northeast India",
@@ -1666,116 +1780,6 @@
    "machines": [],
    "subjects": [
     "Polity"
-   ]
-  },
-  {
-   "id": "23f943efca5dce4d",
-   "title": "Humane Character of the Story and Alignment with Gandhian Ideals Foremost Consideration for Evaluation: ICFT-UNESCO Gandhi Medal Jury Member Manouj Kadaamh",
-   "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2342206",
-   "published": "2026-11-26T21:36:40Z",
-   "source": "PIB",
-   "machines": [],
-   "subjects": [
-    "History"
-   ]
-  },
-  {
-   "id": "111fb47afa38a77c",
-   "title": "PRESIDENT OF INDIA GRACES THE CONSTITUTION DAY CELEBRATIONS ORGANISED BY THE SUPREME COURT OF INDIA",
-   "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2342198",
-   "published": "2026-11-26T21:36:40Z",
-   "source": "PIB",
-   "machines": [],
-   "subjects": [
-    "Polity"
-   ]
-  },
-  {
-   "id": "7a11940640a463db",
-   "title": "Union Minister of Finance & Corporate Affairs Smt. Nirmala Sitharaman concludes extensive pre-budget consultations for Union Budget 2027-28",
-   "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2342200",
-   "published": "2026-11-26T21:36:40Z",
-   "source": "PIB",
-   "machines": [],
-   "subjects": [
-    "Economy"
-   ]
-  },
-  {
-   "id": "577e409ec011dd5a",
-   "title": "Office of PSA in collaboration with MEA, IISc, ORF and GIS to organise 3rd edition of Technology Dialogue focusing on Charting Technological Convergence from 30 November to 2 December 2026",
-   "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2342192",
-   "published": "2026-11-26T21:36:40Z",
-   "source": "PIB",
-   "machines": [],
-   "subjects": [
-    "S&T"
-   ]
-  },
-  {
-   "id": "7e93b80ef81c838e",
-   "title": "Is Your Smartphone Controlling You? Tamil Thriller SCROLL Sparks a Digital Wake-Up Call at IFFI 2026",
-   "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2342194",
-   "published": "2026-11-26T21:36:40Z",
-   "source": "PIB",
-   "machines": [],
-   "subjects": [
-    "S&T"
-   ]
-  },
-  {
-   "id": "aef0c39d19a22efb",
-   "title": "Three Antiquities Repatriated from USA and Netherlands Handed Over to Tamil Nadu Police by ASI",
-   "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2342181",
-   "published": "2026-11-26T21:36:40Z",
-   "source": "PIB",
-   "machines": [],
-   "subjects": [
-    "IR"
-   ]
-  },
-  {
-   "id": "5d635f27a975119d",
-   "title": "PRESIDENT OF INDIA TO VISIT KERALAM, MIZORAM AND NAGALAND FROM NOVEMBER 27 TO DECEMBER 2",
-   "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2342175",
-   "published": "2026-11-26T21:36:40Z",
-   "source": "PIB",
-   "machines": [],
-   "subjects": [
-    "Polity"
-   ]
-  },
-  {
-   "id": "442f9c2a10210c6c",
-   "title": "Public Sector Banks (PSBs) grow stronger with prudent banking practices and strong underwriting capabilities",
-   "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2342160",
-   "published": "2026-11-26T21:36:40Z",
-   "source": "PIB",
-   "machines": [],
-   "subjects": [
-    "Economy"
-   ]
-  },
-  {
-   "id": "02bfcbe58ae36cdb",
-   "title": "Ministry of Panchayati Raj observes Constitution Day; Panchayats and Rural Local Bodies across the country participate in Mass Readings of the Preamble in Local Languages",
-   "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2342156",
-   "published": "2026-11-26T21:36:40Z",
-   "source": "PIB",
-   "machines": [],
-   "subjects": [
-    "Polity"
-   ]
-  },
-  {
-   "id": "afde7216746ba9a2",
-   "title": "Union Minister Nitin Gadkari Announces National Highway Projects Worth ₹75,000 Crore for West Bengal",
-   "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2342122",
-   "published": "2026-11-26T21:36:40Z",
-   "source": "PIB",
-   "machines": [],
-   "subjects": [
-    "Economy"
    ]
   }
  ],
