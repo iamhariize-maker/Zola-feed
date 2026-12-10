@@ -1,6 +1,6 @@
 {
  "schema": "zola-feed/1",
- "updated": "2026-12-10T03:08:08Z",
+ "updated": "2026-12-10T22:51:02Z",
  "exams": [
   {
    "id": "upsc-cse-pre-2027",
@@ -91,6 +91,96 @@
   }
  ],
  "inbox": [
+  {
+   "id": "ee3572373cf1d170",
+   "title": "India-Czech Republic Joint Statement",
+   "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2348114",
+   "published": "2026-12-10T22:51:02Z",
+   "source": "PIB",
+   "machines": [],
+   "subjects": [
+    "IR"
+   ]
+  },
+  {
+   "id": "52af4cee2f5117b6",
+   "title": "Development Commissioner (Handicrafts), Ministry of Textiles, presents ‘Craftkatha 2.0’ in collaboration with AIACA",
+   "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2348090",
+   "published": "2026-12-10T22:51:02Z",
+   "source": "PIB",
+   "machines": [],
+   "subjects": [
+    "History"
+   ]
+  },
+  {
+   "id": "6de16feac44c6e13",
+   "title": "Union Minister Jyotiraditya M. Scindia Chairs Parliamentary Consultative Committee Meeting on Schemes of NEC (SoNEC)",
+   "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2347984",
+   "published": "2026-12-10T22:51:02Z",
+   "source": "PIB",
+   "machines": [],
+   "subjects": [
+    "Polity"
+   ]
+  },
+  {
+   "id": "ea68e0050b9ac8e2",
+   "title": "General Elections to Legislative Assemblies 2027: ECI begins Poll-Preparedness Review with Manipur",
+   "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2347982",
+   "published": "2026-12-10T22:51:02Z",
+   "source": "PIB",
+   "machines": [],
+   "subjects": [
+    "Polity"
+   ]
+  },
+  {
+   "id": "a449766081b52b28",
+   "title": "India and UK convene 14th Economic and Financial Dialogue (EFD) at New Delhi today",
+   "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2347914",
+   "published": "2026-12-10T22:51:02Z",
+   "source": "PIB",
+   "machines": [],
+   "subjects": [
+    "IR"
+   ]
+  },
+  {
+   "id": "388d62302cadf37f",
+   "title": "NHRC, India organises a National Conference on ‘Inheriting the Climate: Child Rights, Intergenerational Equity and Climate Justice in India’",
+   "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2347908",
+   "published": "2026-12-10T22:51:02Z",
+   "source": "PIB",
+   "machines": [],
+   "subjects": [
+    "Environment"
+   ]
+  },
+  {
+   "id": "6f94a0997d2fe9d3",
+   "title": "NITI Aayog Launches Tenth Edition of “Trade Watch Quarterly”",
+   "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2347893",
+   "published": "2026-12-10T22:51:02Z",
+   "source": "PIB",
+   "machines": [],
+   "subjects": [
+    "Economy"
+   ]
+  },
+  {
+   "id": "34be4c478b2a6bc0",
+   "title": "Ministry of Panchayati Raj Holds Second Regional Workshop in Kolkata to Facilitate Effective Implementation of 16th Finance Commission Recommendations for Rural Local Bodies",
+   "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2347886",
+   "published": "2026-12-10T22:51:02Z",
+   "source": "PIB",
+   "machines": [
+    "M17"
+   ],
+   "subjects": [
+    "Polity"
+   ]
+  },
   {
    "id": "d23d0c68497a440d",
    "title": "LOK SABHA SPEAKER CALLS FOR COLLECTIVE EFFORTS TO BRING HEALTHCARE AND DIGNITY TO THE MOST DEPRIVED",
@@ -1692,94 +1782,6 @@
    "machines": [],
    "subjects": [
     "Economy"
-   ]
-  },
-  {
-   "id": "da0178fc5328dbd1",
-   "title": "Second Regional Conference on Jal Jeevan Mission 2.0 concludes at Agra, Emphasising Sustainability, Community Ownership and Gram Panchayat-led Water Governance",
-   "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2342708",
-   "published": "2026-11-27T21:20:26Z",
-   "source": "PIB",
-   "machines": [],
-   "subjects": [
-    "Polity"
-   ]
-  },
-  {
-   "id": "16d423b91a640a3d",
-   "title": "Vice-President inaugurates New Super Specialty Block of Holy Family Hospital in New Delhi",
-   "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2342469",
-   "published": "2026-11-27T08:38:24Z",
-   "source": "PIB",
-   "machines": [],
-   "subjects": [
-    "Polity"
-   ]
-  },
-  {
-   "id": "c2314b244263999d",
-   "title": "Vice-President Shri C. P. Radhakrishnan to inaugurate the fifth edition of Kashi Tamil Sangamam 5.0",
-   "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2342468",
-   "published": "2026-11-27T08:38:24Z",
-   "source": "PIB",
-   "machines": [],
-   "subjects": [
-    "Polity"
-   ]
-  },
-  {
-   "id": "94e892e153194177",
-   "title": "LOK SABHA SPEAKER PAYS TRIBUTES TO SHRI G. V. MAVALANKAR ON HIS BIRTH ANNIVERSARY",
-   "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2342461",
-   "published": "2026-11-27T08:38:24Z",
-   "source": "PIB",
-   "machines": [],
-   "subjects": [
-    "Polity"
-   ]
-  },
-  {
-   "id": "36040f721db515e8",
-   "title": "CCI approves proposed combination involving Samara Alternate Investment Fund – Scheme I LVF, Samara Alternate Investment Fund III India, Calyx Container Terminals, and Associated Road Carriers",
-   "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2342455",
-   "published": "2026-11-27T08:38:24Z",
-   "source": "PIB",
-   "machines": [],
-   "subjects": [
-    "Economy"
-   ]
-  },
-  {
-   "id": "20a54a6aa4e20ae4",
-   "title": "India’s Growth Story Remains Strong, Resilient and Trustworthy Amid Global Uncertainties: Union Minister of Commerce and Industry Shri Piyush Goyal",
-   "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2342421",
-   "published": "2026-11-27T08:38:24Z",
-   "source": "PIB",
-   "machines": [],
-   "subjects": [
-    "Economy"
-   ]
-  },
-  {
-   "id": "3457125950f0e228",
-   "title": "STPI Inaugurates its 75th Centre in Bareilly to Strengthen Uttar Pradesh’s IT/ITeS and Startup Ecosystem",
-   "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2342386",
-   "published": "2026-11-27T08:38:24Z",
-   "source": "PIB",
-   "machines": [],
-   "subjects": [
-    "Economy"
-   ]
-  },
-  {
-   "id": "29c683796c8e706d",
-   "title": "Dr. Ambedkar Foundation Celebrates Constitution Day 2026; Reaffirms Commitment to Constitutional Values, Social Justice and Inclusive Democracy",
-   "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2342209",
-   "published": "2026-11-26T21:36:40Z",
-   "source": "PIB",
-   "machines": [],
-   "subjects": [
-    "Polity"
    ]
   }
  ],
