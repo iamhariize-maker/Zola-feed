@@ -1,6 +1,6 @@
 {
  "schema": "zola-feed/1",
- "updated": "2026-12-10T22:51:02Z",
+ "updated": "2026-12-11T15:11:34Z",
  "exams": [
   {
    "id": "upsc-cse-pre-2027",
@@ -91,6 +91,85 @@
   }
  ],
  "inbox": [
+  {
+   "id": "3702a3f57a49e67f",
+   "title": "Union Home Minister and Minister of Cooperation Shri Amit Shah says, drug cartels have no space to hide now",
+   "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2348566",
+   "published": "2026-12-11T15:11:34Z",
+   "source": "PIB",
+   "machines": [],
+   "subjects": [
+    "S&T"
+   ]
+  },
+  {
+   "id": "3fa53a8f12e83e21",
+   "title": "CAQM reviews Winter Action Plan implementation in Ghaziabad and Hapur; Calls for Measurable Progress in Pollution Control",
+   "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2348556",
+   "published": "2026-12-11T15:11:34Z",
+   "source": "PIB",
+   "machines": [],
+   "subjects": [
+    "Environment"
+   ]
+  },
+  {
+   "id": "d422fb9ed2c43e09",
+   "title": "INDIAN ARMY SHOWCASES SOLDIER-DRIVEN INNOVATIONS AT ‘INNO-YODDHA 2026-27’",
+   "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2348524",
+   "published": "2026-12-11T15:11:34Z",
+   "source": "PIB",
+   "machines": [],
+   "subjects": [
+    "S&T"
+   ]
+  },
+  {
+   "id": "15ba11d70bbf9f4d",
+   "title": "India and Saudi Arabia Hold Bilateral Meeting to Strengthen Cooperation in Haj Management",
+   "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2348493",
+   "published": "2026-12-11T15:11:34Z",
+   "source": "PIB",
+   "machines": [],
+   "subjects": [
+    "IR"
+   ]
+  },
+  {
+   "id": "80004c5b560fd915",
+   "title": "Vice-President felicitates Dr. Gunaseelan Rajan for landmark contribution to oral and maxillofacial surgery",
+   "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2348464",
+   "published": "2026-12-11T15:11:34Z",
+   "source": "PIB",
+   "machines": [],
+   "subjects": [
+    "Polity"
+   ]
+  },
+  {
+   "id": "b4b82bd993c79a12",
+   "title": "President of India Smt. Droupadi Murmu Confers Shilp Guru and National Handicrafts Awards for the year 2025",
+   "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2348461",
+   "published": "2026-12-11T15:11:34Z",
+   "source": "PIB",
+   "machines": [],
+   "subjects": [
+    "Polity",
+    "History"
+   ]
+  },
+  {
+   "id": "61c06c660627db71",
+   "title": "Department of Administrative Reforms and Public Grievances (DARPG) organises 23rd National e-Governance Webinar on Government Process Re-engineering for Digital Transformation",
+   "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2348424",
+   "published": "2026-12-11T15:11:34Z",
+   "source": "PIB",
+   "machines": [],
+   "subjects": [
+    "Polity",
+    "S&T"
+   ]
+  },
   {
    "id": "ee3572373cf1d170",
    "title": "India-Czech Republic Joint Statement",
@@ -1705,83 +1784,6 @@
    "machines": [],
    "subjects": [
     "Polity"
-   ]
-  },
-  {
-   "id": "f071b9b41abf7ec3",
-   "title": "Commerce Ministry Organises Series of Workshops on Opportunities Arising from Free Trade Agreements (FTAs)",
-   "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2342953",
-   "published": "2026-11-28T07:53:27Z",
-   "source": "PIB",
-   "machines": [],
-   "subjects": [
-    "Economy"
-   ]
-  },
-  {
-   "id": "bda6724083995296",
-   "title": "India to Host ITU Plenipotentiary Conference 2030; Union Minister Shri Jyotiraditya M. Scindia Invites Global Telecommunications Community to India",
-   "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2342914",
-   "published": "2026-11-27T21:20:26Z",
-   "source": "PIB",
-   "machines": [],
-   "subjects": [
-    "S&T"
-   ]
-  },
-  {
-   "id": "26bef2d1228e24e9",
-   "title": "Secretary, DoLR Reviews Implementation of WDC-PMKSY 2.0 and World Bank-Assisted REWARD Programme in Odisha",
-   "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2342830",
-   "published": "2026-11-27T21:20:26Z",
-   "source": "PIB",
-   "machines": [],
-   "subjects": [
-    "Economy"
-   ]
-  },
-  {
-   "id": "84309ffc3bad5abc",
-   "title": "Prime Minister meets Foreign Ministers and Heads of Delegation of IORA Member-States in New Delhi",
-   "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2342790",
-   "published": "2026-11-27T21:20:26Z",
-   "source": "PIB",
-   "machines": [],
-   "subjects": [
-    "IR"
-   ]
-  },
-  {
-   "id": "27b51c606f60cb72",
-   "title": "At 57th IFFI, a Story of How the Entire Crew of ‘The River Train’ Stepped into a Child’s World",
-   "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2342773",
-   "published": "2026-11-27T21:20:26Z",
-   "source": "PIB",
-   "machines": [],
-   "subjects": [
-    "Environment"
-   ]
-  },
-  {
-   "id": "535edf054e1c7bc5",
-   "title": "‘I Came as a Jury Member, but Became a Student of Cinema’: Aanand L Rai on the Golden Peacock Jury Experience at 57th IFFI",
-   "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2342762",
-   "published": "2026-11-27T21:20:26Z",
-   "source": "PIB",
-   "machines": [],
-   "subjects": [
-    "Economy"
-   ]
-  },
-  {
-   "id": "ec0c6da57e62b7c4",
-   "title": "Central Board of Indirect Taxes and Customs (CBIC) wins Bronze Medal for display at India International Trade Fair (IITF) 2026",
-   "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2342747",
-   "published": "2026-11-27T21:20:26Z",
-   "source": "PIB",
-   "machines": [],
-   "subjects": [
-    "Economy"
    ]
   }
  ],
