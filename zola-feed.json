@@ -1,6 +1,6 @@
 {
  "schema": "zola-feed/1",
- "updated": "2026-12-11T15:11:34Z",
+ "updated": "2026-12-12T09:38:23Z",
  "exams": [
   {
    "id": "upsc-cse-pre-2027",
@@ -91,6 +91,63 @@
   }
  ],
  "inbox": [
+  {
+   "id": "6a6f4fefb3147659",
+   "title": "India hands over Five Elite Mithun Bulls to Bhutan to strengthen scientific breeding and livestock development",
+   "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2348685",
+   "published": "2026-12-12T09:38:23Z",
+   "source": "PIB",
+   "machines": [],
+   "subjects": [
+    "IR"
+   ]
+  },
+  {
+   "id": "13a844cdc3964727",
+   "title": "DRI seizes nearly 10 kg foreign-origin gold in capsules and gold bars forms in two separate cases at Chennai airport; 13 held",
+   "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2348643",
+   "published": "2026-12-12T09:38:23Z",
+   "source": "PIB",
+   "machines": [],
+   "subjects": [
+    "Economy",
+    "IR"
+   ]
+  },
+  {
+   "id": "fde868e730cf081b",
+   "title": "DRI seizes 4.95 kg 24-carat gold in eight capsules and two additional wax pouches at Mumbai",
+   "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2348644",
+   "published": "2026-12-12T09:38:23Z",
+   "source": "PIB",
+   "machines": [],
+   "subjects": [
+    "Economy"
+   ]
+  },
+  {
+   "id": "05824d2a0187b916",
+   "title": "DRI seizes 48 foreign-origin gold bars of 5.6 kg at IGI Airport; two arrested",
+   "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2348640",
+   "published": "2026-12-12T09:38:23Z",
+   "source": "PIB",
+   "machines": [],
+   "subjects": [
+    "Economy",
+    "IR"
+   ]
+  },
+  {
+   "id": "14eac0cb740d92c4",
+   "title": "DRI seizes 3.5 kg gold in wax form at Mumbai; four arrested",
+   "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2348641",
+   "published": "2026-12-12T09:38:23Z",
+   "source": "PIB",
+   "machines": [],
+   "subjects": [
+    "Economy"
+   ]
+  },
   {
    "id": "3702a3f57a49e67f",
    "title": "Union Home Minister and Minister of Cooperation Shri Amit Shah says, drug cartels have no space to hide now",
@@ -1729,61 +1786,6 @@
    "machines": [],
    "subjects": [
     "Economy"
-   ]
-  },
-  {
-   "id": "8448b5ff94d2f9eb",
-   "title": "HON’BLE PRESIDENT OF INDIA SMT DROUPADI MURMU REVIEWS PASSING OUT PARADE OF AUTUMN TERM 2026 AT INDIAN NAVAL ACADEMY, EZHIMALA",
-   "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2343193",
-   "published": "2026-11-28T20:08:19Z",
-   "source": "PIB",
-   "machines": [],
-   "subjects": [
-    "Polity"
-   ]
-  },
-  {
-   "id": "1e62f3f835b14e64",
-   "title": "Vice-President inaugurates the fifth edition of Kashi Tamil Sangamam in Varanasi",
-   "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2343142",
-   "published": "2026-11-28T20:08:19Z",
-   "source": "PIB",
-   "machines": [],
-   "subjects": [
-    "Polity"
-   ]
-  },
-  {
-   "id": "085bac28a4b870c8",
-   "title": "IICA, Directorate General of Resettlement conclude 6th Batch of Directors’ Certification in Corporate Governance for Def. Officers",
-   "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2342987",
-   "published": "2026-11-28T07:53:27Z",
-   "source": "PIB",
-   "machines": [],
-   "subjects": [
-    "Polity"
-   ]
-  },
-  {
-   "id": "c5711e0df2908b64",
-   "title": "Chief Labour Commissioner (Central) engages with National Highways Authority of India to strengthen implementation of Labour Codes and enhance stakeholder consultation",
-   "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2342985",
-   "published": "2026-11-28T07:53:27Z",
-   "source": "PIB",
-   "machines": [],
-   "subjects": [
-    "Economy"
-   ]
-  },
-  {
-   "id": "b8959216c6dd675b",
-   "title": "PRESIDENT OF INDIA REVIEWS THE PASSING OUT PARADE OF AUTUMN TERM 2026 AT THE INDIAN NAVAL ACADEMY, EZHIMALA",
-   "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2342970",
-   "published": "2026-11-28T07:53:27Z",
-   "source": "PIB",
-   "machines": [],
-   "subjects": [
-    "Polity"
    ]
   }
  ],
