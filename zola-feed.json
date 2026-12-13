@@ -1,6 +1,6 @@
 {
  "schema": "zola-feed/1",
- "updated": "2026-12-12T09:38:23Z",
+ "updated": "2026-12-13T04:30:41Z",
  "exams": [
   {
    "id": "upsc-cse-pre-2027",
@@ -91,6 +91,110 @@
   }
  ],
  "inbox": [
+  {
+   "id": "9c4421d4ad31c8e0",
+   "title": "Prime Minister meets with the Governor General of Canada",
+   "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2348958",
+   "published": "2026-12-13T04:30:41Z",
+   "source": "PIB",
+   "machines": [],
+   "subjects": [
+    "Polity"
+   ]
+  },
+  {
+   "id": "3b329185e349b0b9",
+   "title": "Joint Statement on the conclusion of negotiations for the Canada-India Comprehensive Economic Partnership Agreement",
+   "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2348952",
+   "published": "2026-12-13T04:30:41Z",
+   "source": "PIB",
+   "machines": [],
+   "subjects": [
+    "IR"
+   ]
+  },
+  {
+   "id": "fd0d5b74f589765b",
+   "title": "Vice-President participates in concluding ceremony of 350th Shaheedi Year of Sri Guru Tegh Bahadur Sahib Ji at Red Fort, pays homage to the great Guru",
+   "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2348934",
+   "published": "2026-12-13T04:30:41Z",
+   "source": "PIB",
+   "machines": [],
+   "subjects": [
+    "Polity"
+   ]
+  },
+  {
+   "id": "0a2c0d84d1785bd1",
+   "title": "DRI busts major rackets involving smuggling of prohibited Chinese agricultural produce worth Rs. 19 crore into India in two Ops",
+   "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2348933",
+   "published": "2026-12-13T04:30:41Z",
+   "source": "PIB",
+   "machines": [],
+   "subjects": [
+    "Economy",
+    "History"
+   ]
+  },
+  {
+   "id": "9c33cdcbe10d73f9",
+   "title": "Railway Minister Shri Ashwini Vaishnaw Felicitates Railway Personnel for Exemplary Work at the 71st Ati Vishisht Rail Seva Puraskar 2026 Ceremony in Jaipur",
+   "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2348885",
+   "published": "2026-12-13T04:30:41Z",
+   "source": "PIB",
+   "machines": [],
+   "subjects": [
+    "Economy"
+   ]
+  },
+  {
+   "id": "f7f23adcc5d634e7",
+   "title": "SAMVAAD: Union Textiles Minister Shri Giriraj Singh and Minister of State Shri Pabitra Margherita Interact with Shilp Didis, Women Artisans and Start-ups at The Kunj",
+   "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2348860",
+   "published": "2026-12-13T04:30:41Z",
+   "source": "PIB",
+   "machines": [],
+   "subjects": [
+    "History"
+   ]
+  },
+  {
+   "id": "53a1e115d7e6dd49",
+   "title": "On ratification by State Legislatures and after assent of Hon’ble President, the Constitution (One Hundred and Thirty-Second Amendment) Bill, 2026 becomes the Constitution(One Hundred and Seventh Amendment) Act, 2026",
+   "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2348852",
+   "published": "2026-12-13T04:30:41Z",
+   "source": "PIB",
+   "machines": [
+    "M05"
+   ],
+   "subjects": [
+    "Polity"
+   ]
+  },
+  {
+   "id": "ef226e2f26ada318",
+   "title": "Union Home Minister and Minister of Cooperation Shri Amit Shah lays the foundation stones for the establishment of Rayam and Sakri Cooperative Sugar Mills in Darbhanga, Bihar, and inaugurates and launches several development projects related to the cooperative sector",
+   "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2348851",
+   "published": "2026-12-13T04:30:41Z",
+   "source": "PIB",
+   "machines": [
+    "M23"
+   ],
+   "subjects": [
+    "Economy"
+   ]
+  },
+  {
+   "id": "724de7c65b4a5baf",
+   "title": "National Tribal Food Festival Begins in Ooty, Nilgiris",
+   "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2348842",
+   "published": "2026-12-13T04:30:41Z",
+   "source": "PIB",
+   "machines": [],
+   "subjects": [
+    "History"
+   ]
+  },
   {
    "id": "6a6f4fefb3147659",
    "title": "India hands over Five Elite Mithun Bulls to Bhutan to strengthen scientific breeding and livestock development",
@@ -1682,106 +1786,6 @@
    "title": "India Showcases Manufacturing Strength and Diverse Product Portfolio at 21st Lomé International Fair in Togo",
    "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2343460",
    "published": "2026-11-29T20:34:48Z",
-   "source": "PIB",
-   "machines": [],
-   "subjects": [
-    "Economy"
-   ]
-  },
-  {
-   "id": "e5c6e88ffab86088",
-   "title": "Prime Minister reiterates commitment to women’s empowerment, says Nari Shakti Vandan amendment is the need of the hour",
-   "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2343450",
-   "published": "2026-11-29T20:34:48Z",
-   "source": "PIB",
-   "machines": [],
-   "subjects": [
-    "Polity"
-   ]
-  },
-  {
-   "id": "0c17232f9ed72ada",
-   "title": "Indian Railways Approves Final Location Survey for Kakdwip-Gangasagar New Railway Line in West Bengal",
-   "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2343433",
-   "published": "2026-11-29T20:34:48Z",
-   "source": "PIB",
-   "machines": [],
-   "subjects": [
-    "Economy",
-    "Environment"
-   ]
-  },
-  {
-   "id": "e77d5c9dd9b5e20b",
-   "title": "Raksha Mantri addresses 15th Convocation of Defence Institute of Advanced Technology (DIAT), Pune",
-   "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2343412",
-   "published": "2026-11-29T20:34:48Z",
-   "source": "PIB",
-   "machines": [],
-   "subjects": [
-    "S&T"
-   ]
-  },
-  {
-   "id": "e9d0bae509a722d0",
-   "title": "EPFO Pavilion Wins Bronze Medal at India International Trade Fair 2026",
-   "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2343408",
-   "published": "2026-11-29T20:34:48Z",
-   "source": "PIB",
-   "machines": [],
-   "subjects": [
-    "Economy"
-   ]
-  },
-  {
-   "id": "01aba43bd32c78b7",
-   "title": "‘From BLOOM to Voice of Nature and Drums of India’: Cultural Performances Bring 57th IFFI Closing Ceremony to Life",
-   "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2343251",
-   "published": "2026-11-28T20:08:19Z",
-   "source": "PIB",
-   "machines": [],
-   "subjects": [
-    "History"
-   ]
-  },
-  {
-   "id": "baa541b41a371e8f",
-   "title": "Tiago Guedes’ ‘Aquí’ wins the Coveted Golden Peacock for Best Film at 57th IFFI",
-   "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2343233",
-   "published": "2026-11-28T20:08:19Z",
-   "source": "PIB",
-   "machines": [],
-   "subjects": [
-    "Economy"
-   ]
-  },
-  {
-   "id": "beb0ac2c4a14c836",
-   "title": "Argentine Film ‘The River Train’ Wins Silver Peacock - Special Jury Award",
-   "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2343222",
-   "published": "2026-11-28T20:08:19Z",
-   "source": "PIB",
-   "machines": [],
-   "subjects": [
-    "Environment"
-   ]
-  },
-  {
-   "id": "b80bca149650f9a9",
-   "title": "Silver Peacock for Best Debut Feature Film of a Director awarded to Bérenger Thouin for ‘The Golden Age’ at 57th IFFI",
-   "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2343204",
-   "published": "2026-11-28T20:08:19Z",
-   "source": "PIB",
-   "machines": [],
-   "subjects": [
-    "Economy"
-   ]
-  },
-  {
-   "id": "74df6721536c3769",
-   "title": "45th India International Trade Fair (IITF) 2026 Concludes At Bharat Mandapam New Delhi",
-   "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2343197",
-   "published": "2026-11-28T20:08:19Z",
    "source": "PIB",
    "machines": [],
    "subjects": [
