@@ -1,6 +1,6 @@
 {
  "schema": "zola-feed/1",
- "updated": "2026-12-13T04:30:41Z",
+ "updated": "2026-12-13T21:42:39Z",
  "exams": [
   {
    "id": "upsc-cse-pre-2027",
@@ -91,6 +91,129 @@
   }
  ],
  "inbox": [
+  {
+   "id": "0344fc39bb5fd261",
+   "title": "Update on Explosion at Chinakuri No. 3 Colliery in West Bengal",
+   "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2349197",
+   "published": "2026-12-13T21:42:39Z",
+   "source": "PIB",
+   "machines": [],
+   "subjects": [
+    "IR"
+   ]
+  },
+  {
+   "id": "eb215382a2fada02",
+   "title": "National Zoological Park organises 25th Sunday Bird Walk and Veterinary Students’ Outreach Programme to promote Biodiversity Conservation and Environmental Awareness",
+   "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2349179",
+   "published": "2026-12-13T21:42:39Z",
+   "source": "PIB",
+   "machines": [],
+   "subjects": [
+    "Environment"
+   ]
+  },
+  {
+   "id": "e8695e537b18c12f",
+   "title": "Tribal Food and Nutrition Security in Focus as National Tribal Food Festival Concludes in Ooty",
+   "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2349177",
+   "published": "2026-12-13T21:42:39Z",
+   "source": "PIB",
+   "machines": [],
+   "subjects": [
+    "History"
+   ]
+  },
+  {
+   "id": "ee93a0d6c085514a",
+   "title": "CHRYSANTHEMUM AND COLEUS SHOW-CUM-FLORITECH CONCLAVE 2026 AT CSIR-NBRI SHOWCASES SCIENTIFIC ACHIEVEMENTS IN FLORICULTURE; NITI AAYOG MEMBER DR. JORAM ANIYA RELEASES TWO NEW VARIETIES OF CHRYSANTHEMUM",
+   "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2349176",
+   "published": "2026-12-13T21:42:39Z",
+   "source": "PIB",
+   "machines": [],
+   "subjects": [
+    "History"
+   ]
+  },
+  {
+   "id": "92514efc57d31600",
+   "title": "Union Minister of State for Textiles Sh. Pabitra Margherita inaugurates ‘Crafted for the Future’ and ‘Kashi Revisited’ during National Handicrafts Week",
+   "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2349142",
+   "published": "2026-12-13T21:42:39Z",
+   "source": "PIB",
+   "machines": [],
+   "subjects": [
+    "History"
+   ]
+  },
+  {
+   "id": "ec7ee51b9fa21612",
+   "title": "CCRAS, in association with NCISM, launches PG-STAR Session 5.0 to strengthen postgraduate research in Ayurveda",
+   "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2349112",
+   "published": "2026-12-13T21:42:39Z",
+   "source": "PIB",
+   "machines": [],
+   "subjects": [
+    "S&T"
+   ]
+  },
+  {
+   "id": "51f84f244b7e5fbd",
+   "title": "CSIR-NIScPR, Marie Curie Alumni Association India Chapter, and INYAS Hosted One-Day Workshop on Research Excellence, Global Mobility, and Responsible Science",
+   "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2349080",
+   "published": "2026-12-13T21:42:39Z",
+   "source": "PIB",
+   "machines": [],
+   "subjects": [
+    "S&T"
+   ]
+  },
+  {
+   "id": "8d8aaefc7318a419",
+   "title": "Union Minister Shri Arjun Ram Meghwal welcomes the presidential assent to the Constitution (One Hundred and Seventh Amendment) Act, 2026, describing it as a historic milestone in women’s empowerment and political representation",
+   "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2349050",
+   "published": "2026-12-13T21:42:39Z",
+   "source": "PIB",
+   "machines": [
+    "M05"
+   ],
+   "subjects": [
+    "Polity"
+   ]
+  },
+  {
+   "id": "fa8a21199f9bc436",
+   "title": "Raksha Mantri & UP Chief Minister launch National Military Drone Technology Hub at IIT Kanpur with Rs 500 crore initial MoD funding",
+   "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2349045",
+   "published": "2026-12-13T21:42:39Z",
+   "source": "PIB",
+   "machines": [],
+   "subjects": [
+    "S&T"
+   ]
+  },
+  {
+   "id": "e6b826dd01c741fe",
+   "title": "India-Canada Joint Statement",
+   "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2349042",
+   "published": "2026-12-13T21:42:39Z",
+   "source": "PIB",
+   "machines": [],
+   "subjects": [
+    "IR"
+   ]
+  },
+  {
+   "id": "b3647104a65d7942",
+   "title": "Vice-President of India, Speaker, Lok Sabha and other Dignitaries pay Tribute to the Martyrs of Parliament Attack",
+   "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2349005",
+   "published": "2026-12-13T21:42:39Z",
+   "source": "PIB",
+   "machines": [],
+   "subjects": [
+    "Polity"
+   ]
+  },
   {
    "id": "9c4421d4ad31c8e0",
    "title": "Prime Minister meets with the Governor General of Canada",
@@ -1664,128 +1787,6 @@
    "title": "Prime Minister hails 7.9% GDP growth in Q2 FY 2026-27 as a testament to India’s soaring development trajectory, assures continued reform momentum",
    "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2343834",
    "published": "2026-12-01T02:12:24Z",
-   "source": "PIB",
-   "machines": [],
-   "subjects": [
-    "Economy"
-   ]
-  },
-  {
-   "id": "9784409ca289f146",
-   "title": "NHAI Tightens Bid Evaluation Framework for Abnormally Low Bids to Strengthen Quality of National Highway Projects",
-   "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2343802",
-   "published": "2026-12-01T02:12:24Z",
-   "source": "PIB",
-   "machines": [],
-   "subjects": [
-    "Economy"
-   ]
-  },
-  {
-   "id": "3eb9c15b3b9680db",
-   "title": "TRAI releases amendments to three regulations on interconnection matters",
-   "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2343801",
-   "published": "2026-12-01T02:12:24Z",
-   "source": "PIB",
-   "machines": [],
-   "subjects": [
-    "Polity"
-   ]
-  },
-  {
-   "id": "ca2d367a01751563",
-   "title": "Prime Minister shares an article highlighting that climate action must go hand in hand with climate justice",
-   "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2343709",
-   "published": "2026-11-30T08:28:23Z",
-   "source": "PIB",
-   "machines": [],
-   "subjects": [
-    "Environment"
-   ]
-  },
-  {
-   "id": "52f7bb32503ba576",
-   "title": "Department of Land Resources Showcases ‘Bharat Land Stack’ and Land Governance Reforms at OGC Connect iDays 2026 in Munich",
-   "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2343702",
-   "published": "2026-11-30T08:28:23Z",
-   "source": "PIB",
-   "machines": [],
-   "subjects": [
-    "Polity"
-   ]
-  },
-  {
-   "id": "a3619e6acba735f7",
-   "title": "PRESIDENT OF INDIA GRACES CONVOCATION CEREMONY OF MIZORAM UNIVERSITY AND THE CLOSING CEREMONY OF ITS SILVER JUBILEE CELEBRATIONS AT AIZAWL",
-   "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2343700",
-   "published": "2026-11-30T08:28:23Z",
-   "source": "PIB",
-   "machines": [],
-   "subjects": [
-    "Polity"
-   ]
-  },
-  {
-   "id": "e468867c3baff183",
-   "title": "Public Sector Banks (PSBs) continue to raise profitability with efficient risk management",
-   "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2343633",
-   "published": "2026-11-30T08:28:23Z",
-   "source": "PIB",
-   "machines": [],
-   "subjects": [
-    "Economy"
-   ]
-  },
-  {
-   "id": "6a5924f5fd863e03",
-   "title": "Prime Minister appeals to Members of Parliament across party lines to support greater representation for women as crucial sitting of Parliament commences",
-   "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2343628",
-   "published": "2026-11-30T08:28:23Z",
-   "source": "PIB",
-   "machines": [],
-   "subjects": [
-    "Polity"
-   ]
-  },
-  {
-   "id": "e28c9d95c45fde0e",
-   "title": "National Zoological Park organises 23rd Sunday Bird Walk to promote Citizen Science and Conservation Awareness; Records 44 Bird Species and Over 350 Birds",
-   "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2343549",
-   "published": "2026-11-29T20:34:48Z",
-   "source": "PIB",
-   "machines": [],
-   "subjects": [
-    "Environment",
-    "S&T"
-   ]
-  },
-  {
-   "id": "2f42489583f7b0d1",
-   "title": "On the Directions of Minister of Railways, Chairman & CEO, Railway Board Reviews Fog Season Preparedness of Zonal Railways and Divisions",
-   "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2343530",
-   "published": "2026-11-29T20:34:48Z",
-   "source": "PIB",
-   "machines": [],
-   "subjects": [
-    "Economy"
-   ]
-  },
-  {
-   "id": "39373f3d4244fe99",
-   "title": "CHARTERED ACCOUNTANTS ARE INDISPENSABLE PARTNERS IN FOSTERING FINANCIAL TRANSPARENCY, ACCOUNTABILITY AND PUBLIC TRUST: LOK SABHA SPEAKER",
-   "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2343516",
-   "published": "2026-11-29T20:34:48Z",
-   "source": "PIB",
-   "machines": [],
-   "subjects": [
-    "Polity"
-   ]
-  },
-  {
-   "id": "d5b0db3c3e136d79",
-   "title": "India Showcases Manufacturing Strength and Diverse Product Portfolio at 21st Lomé International Fair in Togo",
-   "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2343460",
-   "published": "2026-11-29T20:34:48Z",
    "source": "PIB",
    "machines": [],
    "subjects": [
