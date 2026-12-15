@@ -1,6 +1,6 @@
 {
  "schema": "zola-feed/1",
- "updated": "2026-12-14T14:12:46Z",
+ "updated": "2026-12-15T13:58:38Z",
  "exams": [
   {
    "id": "upsc-cse-pre-2027",
@@ -91,6 +91,95 @@
   }
  ],
  "inbox": [
+  {
+   "id": "ad2388470fb07bcd",
+   "title": "PRESIDENT OF INDIA TO VISIT TAMIL NADU, PUDUCHERRY AND TELANGANA FROM DECEMBER 16 TO 24",
+   "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2349982",
+   "published": "2026-12-15T13:58:38Z",
+   "source": "PIB",
+   "machines": [],
+   "subjects": [
+    "Polity"
+   ]
+  },
+  {
+   "id": "c44517e436b5a2d2",
+   "title": "CCI approves acquisition of certain shareholding of Tropical Agro System India (Private) Ltd. and JU Agri Sciences Pvt. Ltd. by Novo Holdings A/S and Agastya Capital India Growth Fund and other related transactions",
+   "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2349971",
+   "published": "2026-12-15T13:58:38Z",
+   "source": "PIB",
+   "machines": [],
+   "subjects": [
+    "S&T"
+   ]
+  },
+  {
+   "id": "97c1bd833b023183",
+   "title": "Indian Posts and Telecommunications Accounts and Finance Service (IP&TAFS) celebrates 52nd Foundation Day as Sanchar Lekha Divas, 2026",
+   "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2349960",
+   "published": "2026-12-15T13:58:38Z",
+   "source": "PIB",
+   "machines": [],
+   "subjects": [
+    "S&T"
+   ]
+  },
+  {
+   "id": "deebd08a1d394f64",
+   "title": "​​​​​​​Union Minister Shri Nitin Gadkari: Technology-driven mobility opening new avenues of employment and self-employment",
+   "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2349958",
+   "published": "2026-12-15T13:58:38Z",
+   "source": "PIB",
+   "machines": [],
+   "subjects": [
+    "Economy",
+    "S&T"
+   ]
+  },
+  {
+   "id": "b188859652e273d8",
+   "title": "National and Farmers' Interests Paramount Under PM Modi's Leadership; Farmers' Interests Fully Protected in Trade Deal: Shri Shivraj Singh Chouhan",
+   "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2349937",
+   "published": "2026-12-15T13:58:38Z",
+   "source": "PIB",
+   "machines": [],
+   "subjects": [
+    "Economy"
+   ]
+  },
+  {
+   "id": "2e0978e234e3902d",
+   "title": "India–Canada CEPA to Boost Financial Services Cooperation, Digital Payments and FinTech Collaboration",
+   "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2349907",
+   "published": "2026-12-15T13:58:38Z",
+   "source": "PIB",
+   "machines": [],
+   "subjects": [
+    "S&T"
+   ]
+  },
+  {
+   "id": "0d4f81fd10336431",
+   "title": "India and Qatar convene second meeting of Joint Task Force on Investment (JTFI) in New Delhi, today",
+   "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2349878",
+   "published": "2026-12-15T13:58:38Z",
+   "source": "PIB",
+   "machines": [],
+   "subjects": [
+    "Economy"
+   ]
+  },
+  {
+   "id": "da9b4e00b2d91734",
+   "title": "Indian Railways Approves Reopening of Melakallur Halt Station in Tamil Nadu",
+   "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2349862",
+   "published": "2026-12-15T13:58:38Z",
+   "source": "PIB",
+   "machines": [],
+   "subjects": [
+    "Economy"
+   ]
+  },
   {
    "id": "354287fa7390144d",
    "title": "Union Minister for Finance and Corporate Affairs Smt. Nirmala Sitharaman chairs Pre-Budget Consultation meeting with States and UTs (with Legislature), in New Delhi, today",
@@ -1701,95 +1790,6 @@
    "machines": [],
    "subjects": [
     "S&T"
-   ]
-  },
-  {
-   "id": "c3820fb49207184c",
-   "title": "Ministry of Panchayati Raj to launch Panchayat Advancement Index (PAI) 3.0 on 4th December in New Delhi",
-   "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2344928",
-   "published": "2026-12-03T07:28:58Z",
-   "source": "PIB",
-   "machines": [],
-   "subjects": [
-    "Polity"
-   ]
-  },
-  {
-   "id": "cd8c3c21d5b901f2",
-   "title": "MyGov Brings Young Space Enthusiasts Closer to India's Space Journey Through ISRO Visit",
-   "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2344917",
-   "published": "2026-12-03T07:28:58Z",
-   "source": "PIB",
-   "machines": [],
-   "subjects": [
-    "S&T"
-   ]
-  },
-  {
-   "id": "b5b5f50c9c377390",
-   "title": "Day 5 of Kashi Tamil Sangamam 5.0 - Third batch of delegates comprising media persons visits cultural landmarks in Varanasi",
-   "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2344906",
-   "published": "2026-12-03T07:28:58Z",
-   "source": "PIB",
-   "machines": [],
-   "subjects": [
-    "History"
-   ]
-  },
-  {
-   "id": "9948c14cfbcd46a0",
-   "title": "Ministry of MSME Bags Gold Medal at 45th IITF 2026",
-   "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2344876",
-   "published": "2026-12-03T07:28:58Z",
-   "source": "PIB",
-   "machines": [],
-   "subjects": [
-    "Economy"
-   ]
-  },
-  {
-   "id": "f642b20e94b4f9a8",
-   "title": "Prime Minister hails passage of landmark Bills in Lok Sabha; calls it fulfillment of aspirations pending for 30-40 years",
-   "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2344574",
-   "published": "2026-12-02T02:39:28Z",
-   "source": "PIB",
-   "machines": [],
-   "subjects": [
-    "Polity"
-   ]
-  },
-  {
-   "id": "f37fca20f48cdbbe",
-   "title": "PRESIDENT OF INDIA GRACES THE INAUGURAL CEREMONY OF 27TH HORNBILL FESTIVAL AT KISAMA, NAGALAND",
-   "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2344557",
-   "published": "2026-12-02T02:39:28Z",
-   "source": "PIB",
-   "machines": [],
-   "subjects": [
-    "Polity",
-    "History"
-   ]
-  },
-  {
-   "id": "a28727cfaf9e26e4",
-   "title": "CAQM's 144th Enforcement Task Force Meeting reviews Compliance Status and Enforcement Actions across NCR",
-   "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2344502",
-   "published": "2026-12-02T02:39:28Z",
-   "source": "PIB",
-   "machines": [],
-   "subjects": [
-    "Environment"
-   ]
-  },
-  {
-   "id": "7e178eac4d285ff1",
-   "title": "MoU signed between CICT and Kashi Tamil Sangam to promote Tamil language learning in Varanasi",
-   "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2344484",
-   "published": "2026-12-02T02:39:28Z",
-   "source": "PIB",
-   "machines": [],
-   "subjects": [
-    "IR"
    ]
   }
  ],
