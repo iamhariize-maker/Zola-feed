@@ -1,6 +1,6 @@
 {
  "schema": "zola-feed/1",
- "updated": "2026-12-15T13:58:38Z",
+ "updated": "2026-12-16T08:37:02Z",
  "exams": [
   {
    "id": "upsc-cse-pre-2027",
@@ -91,6 +91,129 @@
   }
  ],
  "inbox": [
+  {
+   "id": "f2a3eeff9965a31a",
+   "title": "Union Minister of State for Education, Shri Jayant Chaudhary, releases three important KVS Publications",
+   "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2350202",
+   "published": "2026-12-16T08:37:02Z",
+   "source": "PIB",
+   "machines": [],
+   "subjects": [
+    "Economy"
+   ]
+  },
+  {
+   "id": "938e41e416bd6b9b",
+   "title": "MeitY–STPI's IGNITE Centre in Dehradun Provides Ready-to-Use Incubation Space and Tech Labs to Industry 4.0 Startups",
+   "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2350161",
+   "published": "2026-12-16T08:37:02Z",
+   "source": "PIB",
+   "machines": [],
+   "subjects": [
+    "Economy",
+    "S&T"
+   ]
+  },
+  {
+   "id": "c6a6289954f925e1",
+   "title": "VB–G RAM G Act ushers in a new era of rural employment guarantee with 125 days of wage employment; 66.33 crore person-days generated since its commencement",
+   "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2350162",
+   "published": "2026-12-16T08:37:02Z",
+   "source": "PIB",
+   "machines": [],
+   "subjects": [
+    "Polity",
+    "Economy"
+   ]
+  },
+  {
+   "id": "576b172cbe38f543",
+   "title": "Prime Minister participates in Plenary Sessions on Day 2 of the G20 Leaders’ Summit in Miami",
+   "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2350136",
+   "published": "2026-12-16T08:37:02Z",
+   "source": "PIB",
+   "machines": [],
+   "subjects": [
+    "IR"
+   ]
+  },
+  {
+   "id": "e45d1669b329bea7",
+   "title": "English Translation of Prime Minister’s Remarks during the G20 Summit: Session 2-\"Energy Abundance\"",
+   "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2350134",
+   "published": "2026-12-16T08:37:02Z",
+   "source": "PIB",
+   "machines": [],
+   "subjects": [
+    "IR"
+   ]
+  },
+  {
+   "id": "25a434fd7e83d55b",
+   "title": "CAQM stresses stronger Accountability from Municipal Corporations & ULBs of Faridabad, Palwal and Nuh for Abatement of Air Pollution",
+   "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2350133",
+   "published": "2026-12-16T08:37:02Z",
+   "source": "PIB",
+   "machines": [],
+   "subjects": [
+    "Environment"
+   ]
+  },
+  {
+   "id": "ffcebc7cc5f182fd",
+   "title": "Joint Statement: ACITI Trilateral Meeting at Leaders' Level",
+   "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2350129",
+   "published": "2026-12-16T08:37:02Z",
+   "source": "PIB",
+   "machines": [],
+   "subjects": [
+    "IR"
+   ]
+  },
+  {
+   "id": "2b18d0c932c06bbd",
+   "title": "India Hosts First ACITI Leaders’ Summit in Miami",
+   "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2350125",
+   "published": "2026-12-16T08:37:02Z",
+   "source": "PIB",
+   "machines": [],
+   "subjects": [
+    "IR"
+   ]
+  },
+  {
+   "id": "8e2e0dc9fa635605",
+   "title": "Union Minister Sarbananda Sonowal Inaugurates Modern Sea Port Terminal at Swaraj Dweep, Boosting Island Connectivity & Tourism",
+   "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2350040",
+   "published": "2026-12-16T08:37:02Z",
+   "source": "PIB",
+   "machines": [],
+   "subjects": [
+    "Economy"
+   ]
+  },
+  {
+   "id": "845aed488ff8e752",
+   "title": "Indian Railways Arranges 22 Special Train Trips Across Key Routes to Facilitate Passengers",
+   "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2350023",
+   "published": "2026-12-16T08:37:02Z",
+   "source": "PIB",
+   "machines": [],
+   "subjects": [
+    "Economy"
+   ]
+  },
+  {
+   "id": "f645b810a2f30dc5",
+   "title": "IMD and Climate Trends hold media workshop on El Niño and India's weather risks",
+   "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2350014",
+   "published": "2026-12-16T08:37:02Z",
+   "source": "PIB",
+   "machines": [],
+   "subjects": [
+    "Environment"
+   ]
+  },
   {
    "id": "ad2388470fb07bcd",
    "title": "PRESIDENT OF INDIA TO VISIT TAMIL NADU, PUDUCHERRY AND TELANGANA FROM DECEMBER 16 TO 24",
@@ -1668,128 +1791,6 @@
    "machines": [],
    "subjects": [
     "Polity"
-   ]
-  },
-  {
-   "id": "6df22a1adfd6f879",
-   "title": "India Targets $1 Trillion in Exports in Current Financial Year: Union Minister of Commerce and Industry Shri Piyush Goyal",
-   "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2345368",
-   "published": "2026-12-04T07:57:42Z",
-   "source": "PIB",
-   "machines": [],
-   "subjects": [
-    "Economy"
-   ]
-  },
-  {
-   "id": "245c72ff735dd534",
-   "title": "Day 6 of Kashi Tamil Sangamam 5.0: Third batch of delegates, comprising Writers and Media Professionals from Tamil Nadu, visits historic and cultural sites in Varanasi and attends academic session at BHU",
-   "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2345356",
-   "published": "2026-12-04T07:57:42Z",
-   "source": "PIB",
-   "machines": [],
-   "subjects": [
-    "History"
-   ]
-  },
-  {
-   "id": "244e821d27261892",
-   "title": "MINISTRY OF CULTURE SIGNS MEMORANDUM OF UNDERSTANDING WITH SPOTIFY TO SUPPORT CLASSICAL AND FOLK ARTISTS",
-   "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2345329",
-   "published": "2026-12-04T07:57:42Z",
-   "source": "PIB",
-   "machines": [],
-   "subjects": [
-    "History"
-   ]
-  },
-  {
-   "id": "f9f395db97ffc948",
-   "title": "LOK SABHA RECORDS 180% PRODUCTIVITY DURING SECOND PART OF EIGHTH SESSION OF 18TH LOK SABHA: LOK SABHA SPEAKER",
-   "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2345322",
-   "published": "2026-12-04T07:57:42Z",
-   "source": "PIB",
-   "machines": [],
-   "subjects": [
-    "Polity"
-   ]
-  },
-  {
-   "id": "5856ec214fb5896d",
-   "title": "PRESIDENT OF INDIA PAYS FLORAL TRIBUTES TO DR RAJENDRA PRASAD ON HIS BIRTH ANNIVERSARY",
-   "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2345053",
-   "published": "2026-12-03T07:28:58Z",
-   "source": "PIB",
-   "machines": [],
-   "subjects": [
-    "Polity"
-   ]
-  },
-  {
-   "id": "8eb6701f3e1efd15",
-   "title": "2026 Edition of Technology Dialogue concludes with key takeaways for leveraging technological convergence",
-   "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2345031",
-   "published": "2026-12-03T07:28:58Z",
-   "source": "PIB",
-   "machines": [],
-   "subjects": [
-    "S&T"
-   ]
-  },
-  {
-   "id": "8a8e7f5b32b47668",
-   "title": "Visiting US Delegation Holds Discussions with India on Bilateral Trade Agreement (BTA) in New Delhi",
-   "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2345030",
-   "published": "2026-12-03T07:28:58Z",
-   "source": "PIB",
-   "machines": [],
-   "subjects": [
-    "Economy",
-    "IR"
-   ]
-  },
-  {
-   "id": "ce2edd81f04f3931",
-   "title": "Prime Minister Shri Narendra Modi addresses Rajya Sabha during the Special sitting of Parliament",
-   "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2345001",
-   "published": "2026-12-03T07:28:58Z",
-   "source": "PIB",
-   "machines": [],
-   "subjects": [
-    "Polity"
-   ]
-  },
-  {
-   "id": "39f4a2d935fdb4de",
-   "title": "English rendering of PM's remarks in the Rajya Sabha",
-   "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2344974",
-   "published": "2026-12-03T07:28:58Z",
-   "source": "PIB",
-   "machines": [],
-   "subjects": [
-    "Polity"
-   ]
-  },
-  {
-   "id": "26662528e783ed93",
-   "title": "AI-Powered ‘Samajik Sahayak’ to Bridge Language Barriers and Simplify Access to Social Welfare Schemes for Citizens",
-   "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2344945",
-   "published": "2026-12-03T07:28:58Z",
-   "source": "PIB",
-   "machines": [],
-   "subjects": [
-    "S&T"
-   ]
-  },
-  {
-   "id": "0a89dc6838b8e496",
-   "title": "Ministry of Finance organises one-day workshop on simplification and digitalisation of the KYC processes",
-   "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2344941",
-   "published": "2026-12-03T07:28:58Z",
-   "source": "PIB",
-   "machines": [],
-   "subjects": [
-    "S&T"
    ]
   }
  ],
