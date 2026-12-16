@@ -1,6 +1,6 @@
 {
  "schema": "zola-feed/1",
- "updated": "2026-12-16T08:37:02Z",
+ "updated": "2026-12-16T21:06:34Z",
  "exams": [
   {
    "id": "upsc-cse-pre-2027",
@@ -91,6 +91,120 @@
   }
  ],
  "inbox": [
+  {
+   "id": "f34ffcdd9fec5289",
+   "title": "Prime Minister meets with the President of the European Parliament",
+   "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2350726",
+   "published": "2026-12-16T21:06:34Z",
+   "source": "PIB",
+   "machines": [],
+   "subjects": [
+    "Polity"
+   ]
+  },
+  {
+   "id": "3fd1415cfbe7f6ba",
+   "title": "CSIR-CRRI Wins National Project Excellence Award 2026 for ECOFIX: Turning Steel-Industry Waste into a Pan-India Road-Repair Solution",
+   "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2350707",
+   "published": "2026-12-16T21:06:34Z",
+   "source": "PIB",
+   "machines": [],
+   "subjects": [
+    "Economy",
+    "Environment"
+   ]
+  },
+  {
+   "id": "46b672f4d200c4b6",
+   "title": "STRONG DEMOCRATIC INSTITUTIONS, STABLE POLICIES AND CONTINUOUS DIALOGUE STRENGTHEN INDIA’S INVESTMENT POTENTIAL: LOK SABHA SPEAKER",
+   "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2350701",
+   "published": "2026-12-16T21:06:34Z",
+   "source": "PIB",
+   "machines": [],
+   "subjects": [
+    "Polity",
+    "Economy"
+   ]
+  },
+  {
+   "id": "882aba887dd7103d",
+   "title": "Ministry of Food Processing Industries celebrates India's historic achievement of uplifting 50 crore citizens out of poverty",
+   "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2350667",
+   "published": "2026-12-16T21:06:34Z",
+   "source": "PIB",
+   "machines": [],
+   "subjects": [
+    "Economy"
+   ]
+  },
+  {
+   "id": "375a2fcdb33eaa84",
+   "title": "50 crore people rise above the poverty line, with extreme poverty declining to just 2.6%; the four departments under the Ministries of Agriculture & Farmers Welfare and Rural Development present historic figures at a workshop in Delhi",
+   "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2350631",
+   "published": "2026-12-16T21:06:34Z",
+   "source": "PIB",
+   "machines": [],
+   "subjects": [
+    "Economy",
+    "History"
+   ]
+  },
+  {
+   "id": "635424f5d155e37f",
+   "title": "50 crore people rise above the poverty line, with extreme poverty declining to just 2.6%; the four departments under the Ministries of Agriculture & Farmers Welfare and Rural Development present historic figures at a workshop in Delhi",
+   "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2350628",
+   "published": "2026-12-16T21:06:34Z",
+   "source": "PIB",
+   "machines": [],
+   "subjects": [
+    "Economy",
+    "History"
+   ]
+  },
+  {
+   "id": "c8fd07000fac4dfc",
+   "title": "Union Environment Minister acknowledges contributions of Ministry officials and Stakeholders in India's achievement of Lifting nearly 50 crore People out of Poverty",
+   "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2350597",
+   "published": "2026-12-16T21:06:34Z",
+   "source": "PIB",
+   "machines": [],
+   "subjects": [
+    "Environment"
+   ]
+  },
+  {
+   "id": "9997dfa655abf2d9",
+   "title": "India-Belgium Joint Statement on the visit of the Prime Minister of India to Belgium",
+   "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2350578",
+   "published": "2026-12-16T21:06:34Z",
+   "source": "PIB",
+   "machines": [],
+   "subjects": [
+    "IR"
+   ]
+  },
+  {
+   "id": "d2d4d24477cf8552",
+   "title": "High-Level Meeting at PMO Reviews Rescue and Relief Operations at Chinakuri No. 3 Mine of ECL",
+   "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2350573",
+   "published": "2026-12-16T21:06:34Z",
+   "source": "PIB",
+   "machines": [],
+   "subjects": [
+    "IR"
+   ]
+  },
+  {
+   "id": "ee3dcd6e090b1f1a",
+   "title": "Union Jal Shakti Minister Shri C R Patil Chairs 40th Annual General Meeting of NWDA Society and 26th Meeting of Special Committee for Interlinking of Rivers (SCILR) in New Delhi",
+   "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2350574",
+   "published": "2026-12-16T21:06:34Z",
+   "source": "PIB",
+   "machines": [],
+   "subjects": [
+    "Environment"
+   ]
+  },
   {
    "id": "f2a3eeff9965a31a",
    "title": "Union Minister of State for Education, Shri Jayant Chaudhary, releases three important KVS Publications",
@@ -1677,120 +1791,6 @@
    "machines": [],
    "subjects": [
     "Economy"
-   ]
-  },
-  {
-   "id": "8b01bfeea122c32f",
-   "title": "Ministry of Steel Organises Seminar on “Digitalization in Steel Sector” to Strengthen Startup-CPSE Collaboration",
-   "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2345683",
-   "published": "2026-12-04T20:53:20Z",
-   "source": "PIB",
-   "machines": [],
-   "subjects": [
-    "Economy",
-    "S&T"
-   ]
-  },
-  {
-   "id": "c4ea9ce0d9013a71",
-   "title": "India no longer an 'Assembling Nation'; Emerging as a Global Manufacturing Hub Driven by Indigenous Technologies and Innovation: Dr. Jitendra Singh at CII Advanced Manufacturing Summit 2026",
-   "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2345679",
-   "published": "2026-12-04T20:53:20Z",
-   "source": "PIB",
-   "machines": [],
-   "subjects": [
-    "Economy",
-    "S&T",
-    "IR"
-   ]
-  },
-  {
-   "id": "44c9ec987ac0f799",
-   "title": "PRESIDENT OF INDIA PAYS FLORAL TRIBUTES TO SHRI R. VENKATARAMAN ON HIS BIRTH ANNIVERSARY",
-   "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2345543",
-   "published": "2026-12-04T07:57:42Z",
-   "source": "PIB",
-   "machines": [],
-   "subjects": [
-    "Polity"
-   ]
-  },
-  {
-   "id": "ae03cd947f040837",
-   "title": "India’s Clean Energy Manufacturing: Strengthening the Domestic Supply Chain",
-   "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2345540",
-   "published": "2026-12-04T07:57:42Z",
-   "source": "PIB",
-   "machines": [],
-   "subjects": [
-    "Economy"
-   ]
-  },
-  {
-   "id": "476949a04ee4b3c8",
-   "title": "Union Environment Minister highlights India's Four-Year Journey of Project Cheetah on International Cheetah Day",
-   "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2345500",
-   "published": "2026-12-04T07:57:42Z",
-   "source": "PIB",
-   "machines": [],
-   "subjects": [
-    "Environment"
-   ]
-  },
-  {
-   "id": "ed9ad6f4ad0a0a26",
-   "title": "India Joins Multinational UNESCO Inscription on Henna, Taking Total Number of India’s Inscribed Intangible Cultural Heritage Elements to 17",
-   "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2345493",
-   "published": "2026-12-04T07:57:42Z",
-   "source": "PIB",
-   "machines": [],
-   "subjects": [
-    "History"
-   ]
-  },
-  {
-   "id": "5ccb19eb0182b4cf",
-   "title": "Prime Minister welcomes passage of bills related to women’s reservation in Rajya Sabha as a milestone towards a Viksit Bharat",
-   "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2345443",
-   "published": "2026-12-04T07:57:42Z",
-   "source": "PIB",
-   "machines": [],
-   "subjects": [
-    "Polity"
-   ]
-  },
-  {
-   "id": "cdfaecf9dd31165b",
-   "title": "National Inclusive Theatre Festival 2026 celebrates creativity, diversity and inclusion through the power of theatre",
-   "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2345414",
-   "published": "2026-12-04T07:57:42Z",
-   "source": "PIB",
-   "machines": [],
-   "subjects": [
-    "History"
-   ]
-  },
-  {
-   "id": "c1f281c00ddffa1d",
-   "title": "CSIR-CRRI Hosts One-Day Workshop in Amaravati on Road Infrastructure Development, Sustainable Technologies, and Road Safety",
-   "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2345398",
-   "published": "2026-12-04T07:57:42Z",
-   "source": "PIB",
-   "machines": [],
-   "subjects": [
-    "Economy",
-    "S&T"
-   ]
-  },
-  {
-   "id": "ef75d3270756e7c6",
-   "title": "“Parliamentary passage of landmark Women’s Reservation Bill marks Historic Milestone for India:” Sarbananda Sonowal",
-   "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2345375",
-   "published": "2026-12-04T07:57:42Z",
-   "source": "PIB",
-   "machines": [],
-   "subjects": [
-    "Polity"
    ]
   }
  ],
