@@ -1,6 +1,6 @@
 {
  "schema": "zola-feed/1",
- "updated": "2026-12-16T21:06:34Z",
+ "updated": "2026-12-17T13:10:47Z",
  "exams": [
   {
    "id": "upsc-cse-pre-2027",
@@ -91,6 +91,119 @@
   }
  ],
  "inbox": [
+  {
+   "id": "4d24aed5d3f7614d",
+   "title": "Year End Review 2026: Ministry of Culture",
+   "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2351088",
+   "published": "2026-12-17T13:10:47Z",
+   "source": "PIB",
+   "machines": [],
+   "subjects": [
+    "History"
+   ]
+  },
+  {
+   "id": "daf28850b10b86ec",
+   "title": "India and European Union Free Trade Agreement Signed",
+   "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2351082",
+   "published": "2026-12-17T13:10:47Z",
+   "source": "PIB",
+   "machines": [],
+   "subjects": [
+    "Economy"
+   ]
+  },
+  {
+   "id": "d7086d9879883f38",
+   "title": "APEDA Facilitates First-Ever Export of 5 MT of GI-Tagged Tulaipanji Rice and 8 MT of Gobindabhog Rice from West Bengal to USA",
+   "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2351065",
+   "published": "2026-12-17T13:10:47Z",
+   "source": "PIB",
+   "machines": [],
+   "subjects": [
+    "Economy",
+    "IR"
+   ]
+  },
+  {
+   "id": "05adc652c41391cb",
+   "title": "​​​​​​​Union Minister for Railways Shri Ashwini Vaishnaw and Minister of State Shri Jitendra Singh Flag Off Third Pair of Vande Bharat Services on Jammu Tawi-Srinagar Route",
+   "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2351047",
+   "published": "2026-12-17T13:10:47Z",
+   "source": "PIB",
+   "machines": [],
+   "subjects": [
+    "Economy"
+   ]
+  },
+  {
+   "id": "7684888d86d92807",
+   "title": "Department of Biotechnology (DBT) Year End Review 2026",
+   "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2351048",
+   "published": "2026-12-17T13:10:47Z",
+   "source": "PIB",
+   "machines": [],
+   "subjects": [
+    "S&T"
+   ]
+  },
+  {
+   "id": "16610f1745f9cf3a",
+   "title": "PRESIDENT OF INDIA graces the state-level launch of ‘Value-based Society for Golden Era of Tamil Nadu’, an initiative of the Brahma Kumaris, at Chennai",
+   "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2351041",
+   "published": "2026-12-17T13:10:47Z",
+   "source": "PIB",
+   "machines": [],
+   "subjects": [
+    "Polity",
+    "Economy"
+   ]
+  },
+  {
+   "id": "38aa3788ccfdb3ef",
+   "title": "NITI Aayog releases Quantum Risk Assessment Framework to strengthen India’s digital trust and quantum resilience",
+   "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2351031",
+   "published": "2026-12-17T13:10:47Z",
+   "source": "PIB",
+   "machines": [],
+   "subjects": [
+    "S&T"
+   ]
+  },
+  {
+   "id": "473d9da95ab26310",
+   "title": "Ministry of Tribal Affairs to organize Rani Durgavati Mahila Sammelan on 18th December 2026 at Bharat Mandapam, New Delhi",
+   "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2351019",
+   "published": "2026-12-17T13:10:47Z",
+   "source": "PIB",
+   "machines": [],
+   "subjects": [
+    "History"
+   ]
+  },
+  {
+   "id": "e4dec75b66e9aa1f",
+   "title": "Union Minister of Communications Shri Jyotiraditya M. Scindia to review preparations of Telecom Manufacturing Zone ahead of Bhumi Pujan ceremony",
+   "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2350972",
+   "published": "2026-12-17T13:10:47Z",
+   "source": "PIB",
+   "machines": [],
+   "subjects": [
+    "Economy",
+    "S&T"
+   ]
+  },
+  {
+   "id": "f7fb77f5883e57a3",
+   "title": "Dr. Jitendra Singh, Hon’ble Minister of State for Personnel, Public Grievances and Pensions, to inaugurate National event on Good Governance Practices on 18th December, 2026.",
+   "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2350967",
+   "published": "2026-12-17T13:10:47Z",
+   "source": "PIB",
+   "machines": [],
+   "subjects": [
+    "Polity"
+   ]
+  },
   {
    "id": "f34ffcdd9fec5289",
    "title": "Prime Minister meets with the President of the European Parliament",
@@ -1673,120 +1786,6 @@
    "title": "Shram Samvad: District Level Capacity-Building Session on Labour Codes & Pradhan Mantri Viksit Bharat Rozgar Yojana in Pune",
    "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2345941",
    "published": "2026-12-05T07:52:01Z",
-   "source": "PIB",
-   "machines": [],
-   "subjects": [
-    "Economy"
-   ]
-  },
-  {
-   "id": "c50d1b043bbf049e",
-   "title": "INDIAN AIR FORCE CONDUCTS EIGHT INDUSTRY OUTREACH EVENT AT LUCKNOW",
-   "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2345940",
-   "published": "2026-12-05T07:52:01Z",
-   "source": "PIB",
-   "machines": [],
-   "subjects": [
-    "Economy"
-   ]
-  },
-  {
-   "id": "4333043743168fb0",
-   "title": "MNRE Celebrates Third Edition of Annual Cultural Festival ‘Navonmesh 2026’",
-   "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2345918",
-   "published": "2026-12-05T07:52:01Z",
-   "source": "PIB",
-   "machines": [],
-   "subjects": [
-    "History"
-   ]
-  },
-  {
-   "id": "ade50d4e0d991cd2",
-   "title": "AgriStack - Building Digital Public Infrastructure for Indian Agriculture",
-   "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2345904",
-   "published": "2026-12-05T07:52:01Z",
-   "source": "PIB",
-   "machines": [],
-   "subjects": [
-    "Economy",
-    "S&T",
-    "History"
-   ]
-  },
-  {
-   "id": "2c5f7f9f5e86bb24",
-   "title": "CSIR-NIScPR Organised National Workshop on Technology Readiness Assessment and Capacity Building",
-   "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2345892",
-   "published": "2026-12-04T20:53:20Z",
-   "source": "PIB",
-   "machines": [],
-   "subjects": [
-    "S&T"
-   ]
-  },
-  {
-   "id": "8f9ce78c93592bc6",
-   "title": "Prime Minister offers prayers at Tirumala temple",
-   "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2345891",
-   "published": "2026-12-04T20:53:20Z",
-   "source": "PIB",
-   "machines": [],
-   "subjects": [
-    "History"
-   ]
-  },
-  {
-   "id": "92c3e33ad0bc7f62",
-   "title": "NUCLEAR SCIENCE FOR AGRICULTURAL PROSPERITY: 7 NEW ADVANCED CROP VARIETIES NOTIFIED, TAKING BARC'S CONTRIBUTION TO 79 VARIETIES",
-   "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2345879",
-   "published": "2026-12-04T20:53:20Z",
-   "source": "PIB",
-   "machines": [],
-   "subjects": [
-    "Economy",
-    "S&T",
-    "History"
-   ]
-  },
-  {
-   "id": "b4ade5b8da31b867",
-   "title": "Panchayat Advancement Index (PAI) 3.0 launched; to drive Evidence-Based Rural Development",
-   "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2345856",
-   "published": "2026-12-04T20:53:20Z",
-   "source": "PIB",
-   "machines": [],
-   "subjects": [
-    "Polity"
-   ]
-  },
-  {
-   "id": "6550aff735a17a29",
-   "title": "Union Minister Smt. Raksha Khadse Highlights Growing Potential of eSports and Emerging Career Opportunities for Youth at Hornbill eSports Festival Season 3 in Nagaland",
-   "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2345839",
-   "published": "2026-12-04T20:53:20Z",
-   "source": "PIB",
-   "machines": [],
-   "subjects": [
-    "History"
-   ]
-  },
-  {
-   "id": "afd1294e09b46b34",
-   "title": "Government Integrates Senior Citizens Welfare Portal with SAMAVESH to Strengthen Digital Access to Elderly Welfare Services",
-   "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2345800",
-   "published": "2026-12-04T20:53:20Z",
-   "source": "PIB",
-   "machines": [],
-   "subjects": [
-    "S&T"
-   ]
-  },
-  {
-   "id": "7ca4fc402caf7941",
-   "title": "Raksha Mantri invites senior leadership of friendly countries and global industry representatives to participate in Aero India 2027; calls for co-creation, co-production and resilient partnerships for a secure & peaceful world",
-   "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2345802",
-   "published": "2026-12-04T20:53:20Z",
    "source": "PIB",
    "machines": [],
    "subjects": [
