@@ -1,6 +1,6 @@
 {
  "schema": "zola-feed/1",
- "updated": "2026-12-17T13:10:47Z",
+ "updated": "2026-12-17T22:07:57Z",
  "exams": [
   {
    "id": "upsc-cse-pre-2027",
@@ -91,6 +91,76 @@
   }
  ],
  "inbox": [
+  {
+   "id": "01d50b1863f2eaee",
+   "title": "Bharatiya Tatrakshak Inducts Second Indigenous Pollution Control Vessel ‘Samudra Prachet’",
+   "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2351198",
+   "published": "2026-12-17T22:07:57Z",
+   "source": "PIB",
+   "machines": [],
+   "subjects": [
+    "Environment"
+   ]
+  },
+  {
+   "id": "f2c33c826f0f575d",
+   "title": "Department of Economic Affairs, Ministry of Finance, releases Framework of India’s Climate Finance Taxonomy",
+   "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2351143",
+   "published": "2026-12-17T22:07:57Z",
+   "source": "PIB",
+   "machines": [],
+   "subjects": [
+    "Economy",
+    "Environment"
+   ]
+  },
+  {
+   "id": "c9c04fc3d74872ab",
+   "title": "Union Minister of Jal Shakti Shri C. R. Paatil chairs Virtual Conference with States and UTs to review progress on Departmental Summit on Water",
+   "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2351133",
+   "published": "2026-12-17T22:07:57Z",
+   "source": "PIB",
+   "machines": [],
+   "subjects": [
+    "IR"
+   ]
+  },
+  {
+   "id": "16f4c6f58e5b00a2",
+   "title": "Union Minister of Textiles Shri Giriraj Singh inaugurates first meeting of Coordination Committee for Export Promotion Councils in New Delhi",
+   "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2351131",
+   "published": "2026-12-17T22:07:57Z",
+   "source": "PIB",
+   "machines": [],
+   "subjects": [
+    "Economy",
+    "History"
+   ]
+  },
+  {
+   "id": "45c11381b6cf1f53",
+   "title": "Science & Technology Initiatives made Immense Contribution to Lifting 50 Crore Indians Out of Poverty; PM Modi’s Vision Transforms India’s Fight Against Poverty: Dr. Jitendra Singh",
+   "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2351116",
+   "published": "2026-12-17T22:07:57Z",
+   "source": "PIB",
+   "machines": [],
+   "subjects": [
+    "S&T"
+   ]
+  },
+  {
+   "id": "93313d618f19cd20",
+   "title": "Union Home Minister and Minister of Cooperation Shri Amit Shah inaugurates the renovated headquarters of NAFED in New Delhi and performs Bhoomi Pujan and lays foundation stones of three cooperative projects in Delhi, Gujarat and Haryana",
+   "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2351093",
+   "published": "2026-12-17T22:07:57Z",
+   "source": "PIB",
+   "machines": [
+    "M23"
+   ],
+   "subjects": [
+    "Economy"
+   ]
+  },
   {
    "id": "4d24aed5d3f7614d",
    "title": "Year End Review 2026: Ministry of Culture",
@@ -1724,72 +1794,6 @@
    "machines": [],
    "subjects": [
     "S&T"
-   ]
-  },
-  {
-   "id": "23eff0b0ed9cb6bc",
-   "title": "Prime Minister Shri Narendra Modi addresses a gathering during inauguration of Welspun's home textile unit in Kutch, Gujarat",
-   "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2345962",
-   "published": "2026-12-05T20:32:30Z",
-   "source": "PIB",
-   "machines": [],
-   "subjects": [
-    "History"
-   ]
-  },
-  {
-   "id": "2333deb7c1bcf997",
-   "title": "Vice-President graces 74th Annual Convocation of Panjab University; calls upon graduates to contribute to Viksit Bharat",
-   "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2345957",
-   "published": "2026-12-05T20:32:30Z",
-   "source": "PIB",
-   "machines": [],
-   "subjects": [
-    "Polity"
-   ]
-  },
-  {
-   "id": "46be54d12eb655c4",
-   "title": "Ministry of Labour & Employment to Celebrate Contribution of Key Stakeholders in India’s Historic Milestone of Uplifting 50 Crore Citizens Out of Poverty",
-   "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2345958",
-   "published": "2026-12-05T20:32:30Z",
-   "source": "PIB",
-   "machines": [],
-   "subjects": [
-    "Economy"
-   ]
-  },
-  {
-   "id": "cc0923c374b67ea3",
-   "title": "English rendering of PM’s address at the inauguration of Welspun's home textile unit in Kutch, Gujarat via video conferencing",
-   "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2345956",
-   "published": "2026-12-05T20:32:30Z",
-   "source": "PIB",
-   "machines": [],
-   "subjects": [
-    "History"
-   ]
-  },
-  {
-   "id": "b6e8ca2b6ee3838f",
-   "title": "Indian Railways Records 140.63 MT Freight Loading in November 2026, Up 3.63% Over November 2025",
-   "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2345945",
-   "published": "2026-12-05T07:52:01Z",
-   "source": "PIB",
-   "machines": [],
-   "subjects": [
-    "Economy"
-   ]
-  },
-  {
-   "id": "82efd147d9e2f638",
-   "title": "Shram Samvad: District Level Capacity-Building Session on Labour Codes & Pradhan Mantri Viksit Bharat Rozgar Yojana in Pune",
-   "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2345941",
-   "published": "2026-12-05T07:52:01Z",
-   "source": "PIB",
-   "machines": [],
-   "subjects": [
-    "Economy"
    ]
   }
  ],
