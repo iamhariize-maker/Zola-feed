@@ -1,6 +1,6 @@
 {
  "schema": "zola-feed/1",
- "updated": "2026-12-18T12:50:58Z",
+ "updated": "2026-12-18T22:01:31Z",
  "exams": [
   {
    "id": "upsc-cse-pre-2027",
@@ -91,6 +91,120 @@
   }
  ],
  "inbox": [
+  {
+   "id": "ef19c932ded0e3ef",
+   "title": "Japan commits Official Development Assistance (ODA) of Rs. 6,624.22 crore to India for Delhi Mass Rapid Transport System Project (Phase 5A) (I)",
+   "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2351689",
+   "published": "2026-12-18T22:01:31Z",
+   "source": "PIB",
+   "machines": [],
+   "subjects": [
+    "IR"
+   ]
+  },
+  {
+   "id": "ea2b49306708d758",
+   "title": "IndiaAI Mission and IIT Delhi Host Special Address by Dr. Vishal Sikka on “Building Trusted and Purposeful AI for a Billion Entrepreneurs”",
+   "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2351684",
+   "published": "2026-12-18T22:01:31Z",
+   "source": "PIB",
+   "machines": [],
+   "subjects": [
+    "S&T"
+   ]
+  },
+  {
+   "id": "0421080c4139a40c",
+   "title": "DGGI Coimbatore Zonal Unit seizes 115 tons of agricultural grade urea (AGU) in a major crack down on diversion of subsidised urea to cattle feed manufacturers",
+   "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2351683",
+   "published": "2026-12-18T22:01:31Z",
+   "source": "PIB",
+   "machines": [],
+   "subjects": [
+    "Economy",
+    "History"
+   ]
+  },
+  {
+   "id": "8f3ab47c9b42beab",
+   "title": "DRI seizes nearly 67,000 kg subsidised urea in Mizoram suspected for diversion for unauthorised export to Myanmar",
+   "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2351682",
+   "published": "2026-12-18T22:01:31Z",
+   "source": "PIB",
+   "machines": [],
+   "subjects": [
+    "Economy",
+    "IR"
+   ]
+  },
+  {
+   "id": "5b0252ad2f24759f",
+   "title": "INDIA MUST MOVE FROM 'PHARMACY OF THE WORLD' TO GLOBAL PHARMA POWERHOUSE BY 2047 WITH ZERO COMPROMISE ON QUALITY: LOK SABHA SPEAKER",
+   "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2351668",
+   "published": "2026-12-18T22:01:31Z",
+   "source": "PIB",
+   "machines": [],
+   "subjects": [
+    "Polity"
+   ]
+  },
+  {
+   "id": "80c93d113b88236e",
+   "title": "Vice-President Interacts with Students of IIT Madras at Uprashtrapati Bhavan",
+   "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2351626",
+   "published": "2026-12-18T22:01:31Z",
+   "source": "PIB",
+   "machines": [],
+   "subjects": [
+    "Polity"
+   ]
+  },
+  {
+   "id": "e36e794b3d892754",
+   "title": "IWAI and Jammu & Kashmir Government Review Progress of River Cruise Tourism and Srinagar Water Metro Project",
+   "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2351624",
+   "published": "2026-12-18T22:01:31Z",
+   "source": "PIB",
+   "machines": [],
+   "subjects": [
+    "Environment"
+   ]
+  },
+  {
+   "id": "b918f292033ca247",
+   "title": "A big gift for farmers of Uttar Pradesh and Chhattisgarh: Union Minister Shri Shivraj Singh Chouhan approves procurement of over 3 lakh metric tonnes of pulses and oilseeds at MSP",
+   "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2351620",
+   "published": "2026-12-18T22:01:31Z",
+   "source": "PIB",
+   "machines": [
+    "M16"
+   ],
+   "subjects": [
+    "Economy"
+   ]
+  },
+  {
+   "id": "7de8bf9d948240ad",
+   "title": "Employment News Launches New Website, Marks 50 Years of Connecting Youth with Government Job Opportunities",
+   "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2351593",
+   "published": "2026-12-18T22:01:31Z",
+   "source": "PIB",
+   "machines": [],
+   "subjects": [
+    "Economy"
+   ]
+  },
+  {
+   "id": "d4ada37510361dfd",
+   "title": "Research and Evidence-Based Medicine Key to Strengthening Ayurveda’s Global Credibility: Vaidya Rajesh Kotecha",
+   "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2351581",
+   "published": "2026-12-18T22:01:31Z",
+   "source": "PIB",
+   "machines": [],
+   "subjects": [
+    "S&T"
+   ]
+  },
   {
    "id": "66713f8889c3e935",
    "title": "PRESIDENT OF INDIA GRACES 31ST CONVOCATION CEREMONY OF PONDICHERRY UNIVERSITY",
@@ -1683,118 +1797,6 @@
    "machines": [],
    "subjects": [
     "Economy"
-   ]
-  },
-  {
-   "id": "80b44fec912e1a1f",
-   "title": "Commerce and Industry Minister Shri Piyush Goyal Urges IIFT Graduates to Leverage Global Trade Expertise to Strengthen India's Trade Engagement",
-   "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2346799",
-   "published": "2026-12-08T02:03:37Z",
-   "source": "PIB",
-   "machines": [],
-   "subjects": [
-    "Economy"
-   ]
-  },
-  {
-   "id": "058978fa02e0c38f",
-   "title": "Ministry of Labour & Employment celebrates India’s historic achievement of uplifting nearly 50 crore citizens out of poverty",
-   "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2346789",
-   "published": "2026-12-08T02:03:37Z",
-   "source": "PIB",
-   "machines": [],
-   "subjects": [
-    "Economy"
-   ]
-  },
-  {
-   "id": "2101446ca2e51caa",
-   "title": "Seven Mines Auctioned on Day 1 of 16th Round of Commercial Coal Mine Auction",
-   "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2346758",
-   "published": "2026-12-08T02:03:37Z",
-   "source": "PIB",
-   "machines": [],
-   "subjects": [
-    "Economy"
-   ]
-  },
-  {
-   "id": "f23ca973745f9f5f",
-   "title": "CSIR-CRRI signs MoUs with GVMC and VMRDA to bring national road science to Visakhapatnam",
-   "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2346746",
-   "published": "2026-12-08T02:03:37Z",
-   "source": "PIB",
-   "machines": [],
-   "subjects": [
-    "S&T"
-   ]
-  },
-  {
-   "id": "edea308d8c526526",
-   "title": "Vice-President Releases ‘Dhamma-Chakra Ki Virasat’, a Compilation of Parliamentary Speeches by Shri Jagdambika Pal",
-   "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2346715",
-   "published": "2026-12-08T02:03:37Z",
-   "source": "PIB",
-   "machines": [],
-   "subjects": [
-    "Polity"
-   ]
-  },
-  {
-   "id": "23ef3e76b18f339b",
-   "title": "Raksha Mantri inaugurates Missile Technology Start-up Village ‘SRIJAN’ in Hyderabad to promote indigenous innovation and industry participation in defence research & manufacturing",
-   "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2346487",
-   "published": "2026-12-07T08:19:31Z",
-   "source": "PIB",
-   "machines": [],
-   "subjects": [
-    "Economy",
-    "S&T"
-   ]
-  },
-  {
-   "id": "e8e2a6e936430be8",
-   "title": "National Handicrafts Awards: Recognising excellence and celebrating India’s rich Craft Heritage",
-   "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2346426",
-   "published": "2026-12-07T08:19:31Z",
-   "source": "PIB",
-   "machines": [],
-   "subjects": [
-    "History"
-   ]
-  },
-  {
-   "id": "db3e4e647986f769",
-   "title": "Prime Minister recalls recitation of Thiruppugazh by Diya during his visit to Arulmigu Subramaniyaswamy Temple; conveys best wishes for her future endeavours",
-   "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2346424",
-   "published": "2026-12-07T08:19:31Z",
-   "source": "PIB",
-   "machines": [],
-   "subjects": [
-    "History"
-   ]
-  },
-  {
-   "id": "6ba1280b79052c86",
-   "title": "Prime Minister offers prayers at Arulmigu Subramaniyaswamy Temple, Thirupparankundram; hails the eternal flame of Bhakti and India’s civilisational glory",
-   "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2346352",
-   "published": "2026-12-06T20:34:49Z",
-   "source": "PIB",
-   "machines": [],
-   "subjects": [
-    "History"
-   ]
-  },
-  {
-   "id": "2d9392b0a6a36a81",
-   "title": "Day 9 of Kashi Tamil Sangamam 5.0: Batch 4 delegates comprising farmers and agriculture students visit spiritual sites in Prayagraj",
-   "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2346293",
-   "published": "2026-12-06T20:34:49Z",
-   "source": "PIB",
-   "machines": [],
-   "subjects": [
-    "Economy",
-    "History"
    ]
   }
  ],
