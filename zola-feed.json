@@ -1,6 +1,6 @@
 {
  "schema": "zola-feed/1",
- "updated": "2026-12-17T22:07:57Z",
+ "updated": "2026-12-18T05:27:53Z",
  "exams": [
   {
    "id": "upsc-cse-pre-2027",
@@ -91,6 +91,50 @@
   }
  ],
  "inbox": [
+  {
+   "id": "1e41e7ad72855934",
+   "title": "ICAR- achieves another Genomic Milestone",
+   "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2351253",
+   "published": "2026-12-18T05:27:53Z",
+   "source": "PIB",
+   "machines": [],
+   "subjects": [
+    "S&T"
+   ]
+  },
+  {
+   "id": "61b4b3f2994253c8",
+   "title": "Prime Minister highlights economic growth and vast opportunities for youth from three trade deals concluded this week",
+   "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2351248",
+   "published": "2026-12-18T05:27:53Z",
+   "source": "PIB",
+   "machines": [],
+   "subjects": [
+    "Economy"
+   ]
+  },
+  {
+   "id": "e3fcab99f4daa7d2",
+   "title": "Immediately upon return from four nation visit, PM chairs high-level meeting at airport to review ongoing rescue and recovery operations at Chinakuri No. 3 Mine of Eastern Coalfields Limited in Asansol",
+   "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2351247",
+   "published": "2026-12-18T05:27:53Z",
+   "source": "PIB",
+   "machines": [],
+   "subjects": [
+    "IR"
+   ]
+  },
+  {
+   "id": "ba0e9f9987d3feaa",
+   "title": "Union Minister Shri Manohar Lal attends Bhutan’s 119th National Day celebrations at the Royal Bhutanese Embassy in New Delhi",
+   "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2351246",
+   "published": "2026-12-18T05:27:53Z",
+   "source": "PIB",
+   "machines": [],
+   "subjects": [
+    "IR"
+   ]
+  },
   {
    "id": "01d50b1863f2eaee",
    "title": "Bharatiya Tatrakshak Inducts Second Indigenous Pollution Control Vessel ‘Samudra Prachet’",
@@ -1749,51 +1793,6 @@
    "subjects": [
     "Economy",
     "History"
-   ]
-  },
-  {
-   "id": "10ff18f982f0cdf0",
-   "title": "Union Minister of State Smt. Raksha Khadse Underscores Importance of Promoting Emerging Sports at Hornbill Grand Slam Pickleball Championship in Kohima",
-   "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2346067",
-   "published": "2026-12-05T20:32:30Z",
-   "source": "PIB",
-   "machines": [],
-   "subjects": [
-    "Economy"
-   ]
-  },
-  {
-   "id": "3461d3e9ca71159f",
-   "title": "GLOBAL PEACE IS POSSIBLE ONLY THROUGH A CHANGE IN THE THOUGHTS AND CONDUCT OF EVERY INDIVIDUAL: LOK SABHA SPEAKER",
-   "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2346048",
-   "published": "2026-12-05T20:32:30Z",
-   "source": "PIB",
-   "machines": [],
-   "subjects": [
-    "Polity"
-   ]
-  },
-  {
-   "id": "fab43c396f24684c",
-   "title": "Union Agriculture Minister Shri Shivraj Singh Chouhan launches initiative to develop One Lakh ‘Soil Health Entrepreneurs’ on World Soil Day 2026 in Vidisha",
-   "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2346017",
-   "published": "2026-12-05T20:32:30Z",
-   "source": "PIB",
-   "machines": [],
-   "subjects": [
-    "Economy",
-    "History"
-   ]
-  },
-  {
-   "id": "14accffe01ac4466",
-   "title": "Dr Jitendra Singh launches 23, in addition to earlier 23, Undergraduate 'Quantum' teaching laboratories in institutions across India;",
-   "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2346002",
-   "published": "2026-12-05T20:32:30Z",
-   "source": "PIB",
-   "machines": [],
-   "subjects": [
-    "S&T"
    ]
   }
  ],
