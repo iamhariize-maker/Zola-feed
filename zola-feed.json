@@ -1,6 +1,6 @@
 {
  "schema": "zola-feed/1",
- "updated": "2026-12-18T05:27:53Z",
+ "updated": "2026-12-18T12:50:58Z",
  "exams": [
   {
    "id": "upsc-cse-pre-2027",
@@ -91,6 +91,109 @@
   }
  ],
  "inbox": [
+  {
+   "id": "66713f8889c3e935",
+   "title": "PRESIDENT OF INDIA GRACES 31ST CONVOCATION CEREMONY OF PONDICHERRY UNIVERSITY",
+   "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2351546",
+   "published": "2026-12-18T12:50:58Z",
+   "source": "PIB",
+   "machines": [],
+   "subjects": [
+    "Polity"
+   ]
+  },
+  {
+   "id": "9644440b701ba1a2",
+   "title": "Ministry of Tourism signs MoU with Amazon to promote India as a Global Tourism and Cinematic Destination",
+   "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2351540",
+   "published": "2026-12-18T12:50:58Z",
+   "source": "PIB",
+   "machines": [],
+   "subjects": [
+    "IR"
+   ]
+  },
+  {
+   "id": "95f8b46393cd384c",
+   "title": "PRESIDENT OF INDIA graces the third edition of the Auroville Literature Festival at Auroville",
+   "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2351522",
+   "published": "2026-12-18T12:50:58Z",
+   "source": "PIB",
+   "machines": [],
+   "subjects": [
+    "Polity",
+    "History"
+   ]
+  },
+  {
+   "id": "f6deb4d6dd40b860",
+   "title": "Curtain Raiser for 12th India International Science Festival (IISF 2026) held at JNCASR, Bengaluru",
+   "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2351482",
+   "published": "2026-12-18T12:50:58Z",
+   "source": "PIB",
+   "machines": [],
+   "subjects": [
+    "S&T",
+    "History"
+   ]
+  },
+  {
+   "id": "f11c8176949a6808",
+   "title": "PM Surya Ghar Muft Bijli Yojana: New applications paused, MNRE taking steps to remove stagnant applications to provide space for applicants",
+   "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2351419",
+   "published": "2026-12-18T12:50:58Z",
+   "source": "PIB",
+   "machines": [],
+   "subjects": [
+    "S&T"
+   ]
+  },
+  {
+   "id": "b5a101065af039fe",
+   "title": "Union Minister of Communications Shri Jyotiraditya M. Scindia reviews preparations of Telecom Manufacturing Zone in Gwalior ahead of Bhumi Pujan ceremony",
+   "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2351418",
+   "published": "2026-12-18T12:50:58Z",
+   "source": "PIB",
+   "machines": [],
+   "subjects": [
+    "Economy",
+    "S&T"
+   ]
+  },
+  {
+   "id": "d3d5dce185f5bdb4",
+   "title": "Healing Traditions, Stronger Communities: 2nd Capacity Building Programme for Tribal Healers under JANHIT Begins in Bhubaneswar",
+   "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2351416",
+   "published": "2026-12-18T12:50:58Z",
+   "source": "PIB",
+   "machines": [],
+   "subjects": [
+    "History"
+   ]
+  },
+  {
+   "id": "c93edd1669fbb4f8",
+   "title": "Good Governance Is Not Just Disposal of Grievances, But Addressing Citizens’ Actual Aspirations; India Moves Towards Citizen-Centric Administration: Dr. Jitendra Singh",
+   "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2351413",
+   "published": "2026-12-18T12:50:58Z",
+   "source": "PIB",
+   "machines": [],
+   "subjects": [
+    "Polity"
+   ]
+  },
+  {
+   "id": "264c160522b9db8d",
+   "title": "‘India First’ propels farmers onto the global stage: Union Agriculture Minister Shri Shivraj Singh Chouhan on PM Modi's historic visit",
+   "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2351385",
+   "published": "2026-12-18T12:50:58Z",
+   "source": "PIB",
+   "machines": [],
+   "subjects": [
+    "Economy",
+    "History"
+   ]
+  },
   {
    "id": "1e41e7ad72855934",
    "title": "ICAR- achieves another Genomic Milestone",
@@ -1687,107 +1790,6 @@
    "title": "Day 9 of Kashi Tamil Sangamam 5.0: Batch 4 delegates comprising farmers and agriculture students visit spiritual sites in Prayagraj",
    "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2346293",
    "published": "2026-12-06T20:34:49Z",
-   "source": "PIB",
-   "machines": [],
-   "subjects": [
-    "Economy",
-    "History"
-   ]
-  },
-  {
-   "id": "92ac7d221a0e7662",
-   "title": "Union Minister of Textiles Shri Giriraj Singh visits Bharat Tex 2027 Pavilion at International Textile Machinery Exhibition (ITME) 2026",
-   "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2346260",
-   "published": "2026-12-06T20:34:49Z",
-   "source": "PIB",
-   "machines": [],
-   "subjects": [
-    "History"
-   ]
-  },
-  {
-   "id": "948dfc9b44019ea8",
-   "title": "CHARACTER BUILDING IS FOUNDATION OF NATION BUILDING: LOK SABHA SPEAKER",
-   "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2346243",
-   "published": "2026-12-06T20:34:49Z",
-   "source": "PIB",
-   "machines": [],
-   "subjects": [
-    "Polity"
-   ]
-  },
-  {
-   "id": "ca4fe888f0d9c027",
-   "title": "From Industrial Waste to World-Class Infrastructure: CSIR-CRRI Honoured with ET Infra Leadership Award 2026",
-   "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2346204",
-   "published": "2026-12-06T20:34:49Z",
-   "source": "PIB",
-   "machines": [],
-   "subjects": [
-    "Economy",
-    "Environment"
-   ]
-  },
-  {
-   "id": "b3d9f5f15bb765c8",
-   "title": "Central Bureau of Narcotics (CBN) Rajasthan Unit seizes 1.5 kg hydroponic weed (ganja) and 50 LSD blots in two separate operations involving international parcels received from Thailand and France",
-   "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2346203",
-   "published": "2026-12-06T20:34:49Z",
-   "source": "PIB",
-   "machines": [],
-   "subjects": [
-    "IR"
-   ]
-  },
-  {
-   "id": "122fb5113b678b30",
-   "title": "President, Vice President and Lok Sabha Speaker pay floral tributes to Babasaheb Dr. B. R. Ambedkar on his 71st Mahaparinirvan Diwas.",
-   "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2346180",
-   "published": "2026-12-06T07:38:24Z",
-   "source": "PIB",
-   "machines": [],
-   "subjects": [
-    "Polity"
-   ]
-  },
-  {
-   "id": "02e67c5c53eaf92b",
-   "title": "APEDA Facilitates First-Ever Export of Organic Certified Chamomile Dried Flowers from Chhattisgarh to Germany",
-   "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2346167",
-   "published": "2026-12-06T07:38:24Z",
-   "source": "PIB",
-   "machines": [],
-   "subjects": [
-    "Economy"
-   ]
-  },
-  {
-   "id": "07a8ad1143d30b9a",
-   "title": "PRESIDENT, VICE PRESIDENT AND LOK SABHA SPEAKER PAY FLORAL TRIBUTES TO BABASAHEB DR. B. R. AMBEDKAR ON HIS 71ST MAHAPARINIRVAN DIWAS",
-   "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2346153",
-   "published": "2026-12-06T07:38:24Z",
-   "source": "PIB",
-   "machines": [],
-   "subjects": [
-    "Polity"
-   ]
-  },
-  {
-   "id": "ab1b9c07ec2e3c89",
-   "title": "Ministry of Petroleum and Natural Gas celebrates India’s landmark progress in uplifting nearly 50 crore people out of poverty and the recent advancement in women empowerment",
-   "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2346081",
-   "published": "2026-12-05T20:32:30Z",
-   "source": "PIB",
-   "machines": [],
-   "subjects": [
-    "Economy"
-   ]
-  },
-  {
-   "id": "21306de3b25cc50d",
-   "title": "Day 8 of Kashi Tamil Sangamam 5.0: 4th batch of delegates from Tamil Nadu, representing agriculture and allied sectors, visits several cultural landmarks in Varanasi",
-   "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2346071",
-   "published": "2026-12-05T20:32:30Z",
    "source": "PIB",
    "machines": [],
    "subjects": [
