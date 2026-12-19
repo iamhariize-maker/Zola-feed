@@ -1,6 +1,6 @@
 {
  "schema": "zola-feed/1",
- "updated": "2026-12-19T12:14:56Z",
+ "updated": "2026-12-19T17:11:39Z",
  "exams": [
   {
    "id": "upsc-cse-pre-2027",
@@ -91,6 +91,28 @@
   }
  ],
  "inbox": [
+  {
+   "id": "7245c33600f12127",
+   "title": "IHM Lucknow organises event to promote the culinary heritage of Varanasi",
+   "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2351999",
+   "published": "2026-12-19T17:11:39Z",
+   "source": "PIB",
+   "machines": [],
+   "subjects": [
+    "History"
+   ]
+  },
+  {
+   "id": "314c6daf4835a490",
+   "title": "SCIENTIFIC PROGRESS AND ETHICAL RESPONSIBILITY SHOULD ADVANCE TOGETHER: LOK SABHA SPEAKER",
+   "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2351986",
+   "published": "2026-12-19T17:11:39Z",
+   "source": "PIB",
+   "machines": [],
+   "subjects": [
+    "Polity"
+   ]
+  },
   {
    "id": "d45f5e19754b0152",
    "title": "Vice-President Shri C. P. Radhakrishnan Hosts Christmas Luncheon at Uprashtrapati Bhavan; Extends Christmas Greetings",
@@ -1769,29 +1791,6 @@
    "subjects": [
     "Polity",
     "History"
-   ]
-  },
-  {
-   "id": "9fdcb37a4f2c5caa",
-   "title": "Cabinet approves National Policy for Heritage Public-Private Partnerships to transform India's heritage landscape",
-   "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2347434",
-   "published": "2026-12-09T11:29:11Z",
-   "source": "PIB",
-   "machines": [],
-   "subjects": [
-    "Polity",
-    "History"
-   ]
-  },
-  {
-   "id": "2663abacab65b615",
-   "title": "Cabinet approves Sagarmala 2.0 with a total outlay of Rs.8,872 crore for the period of 10 years (FY 2026-27 to FY 2035-36)",
-   "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2347432",
-   "published": "2026-12-09T11:29:11Z",
-   "source": "PIB",
-   "machines": [],
-   "subjects": [
-    "Polity"
    ]
   }
  ],
