@@ -1,6 +1,6 @@
 {
  "schema": "zola-feed/1",
- "updated": "2026-12-20T05:06:12Z",
+ "updated": "2026-12-20T12:23:28Z",
  "exams": [
   {
    "id": "upsc-cse-pre-2027",
@@ -91,6 +91,51 @@
   }
  ],
  "inbox": [
+  {
+   "id": "846d4b460a2ab125",
+   "title": "Meeting with Leaders of All Political Parties in Parliament held today, the 20th December 2026",
+   "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2352096",
+   "published": "2026-12-20T12:23:28Z",
+   "source": "PIB",
+   "machines": [],
+   "subjects": [
+    "Polity"
+   ]
+  },
+  {
+   "id": "7d8ce3771f63633b",
+   "title": "India Moving from ‘Pharmacy of World’ to ‘Global Pharma Powerhouse’ ; Pharmaceutical Industry Must Partner in Next-Generation Healthcare Innovations: Dr. Jitendra Singh",
+   "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2352088",
+   "published": "2026-12-20T12:23:28Z",
+   "source": "PIB",
+   "machines": [],
+   "subjects": [
+    "Economy",
+    "S&T"
+   ]
+  },
+  {
+   "id": "581c2fbb35a36006",
+   "title": "NBA disburses Rs. 13.97 Crore under Access and Benefit-Sharing Mechanism for Biodiversity Conservation and Community Welfare",
+   "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2352047",
+   "published": "2026-12-20T12:23:28Z",
+   "source": "PIB",
+   "machines": [],
+   "subjects": [
+    "Environment"
+   ]
+  },
+  {
+   "id": "a4e8f041804d0ae7",
+   "title": "National Symposium on NAKSHA Concludes with Focus on Expanding Coverage to 1,000 ULBs and Strengthening Urban Land Governance based on the learnings gained during the symposium",
+   "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2352043",
+   "published": "2026-12-20T12:23:28Z",
+   "source": "PIB",
+   "machines": [],
+   "subjects": [
+    "Polity"
+   ]
+  },
   {
    "id": "05a769ef0ddce87e",
    "title": "Prime Minister extends greetings to citizens on Gita Jayanti",
@@ -1738,57 +1783,6 @@
    "machines": [],
    "subjects": [
     "History"
-   ]
-  },
-  {
-   "id": "c94dc92382d5604c",
-   "title": "Union Minister for Law and Justice Shri Arjun Ram Meghwal addresses the 13th Meeting of SCO Ministers of Justice via Video Conferencing",
-   "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2347475",
-   "published": "2026-12-09T11:29:11Z",
-   "source": "PIB",
-   "machines": [],
-   "subjects": [
-    "IR"
-   ]
-  },
-  {
-   "id": "c34c9af3f48bdedc",
-   "title": "Cabinet approves Minimum Support Price (MSP) for Copra for 2027 Season",
-   "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2347450",
-   "published": "2026-12-09T11:29:11Z",
-   "source": "PIB",
-   "machines": [
-    "M16"
-   ],
-   "subjects": [
-    "Polity",
-    "Economy"
-   ]
-  },
-  {
-   "id": "19a6e5c01a3822a1",
-   "title": "Cabinet approves Minimum Support Price (MSP) for Copra for 2027 Season",
-   "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2347448",
-   "published": "2026-12-09T11:29:11Z",
-   "source": "PIB",
-   "machines": [
-    "M16"
-   ],
-   "subjects": [
-    "Polity",
-    "Economy"
-   ]
-  },
-  {
-   "id": "fc6f3f94d1d6ad27",
-   "title": "Cabinet approves one multitracking project covering 03 Districts across the States of West Bengal and Jharkhand, increasing the existing network of Indian Railways by about 59 Kms",
-   "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2347444",
-   "published": "2026-12-09T11:29:11Z",
-   "source": "PIB",
-   "machines": [],
-   "subjects": [
-    "Polity",
-    "Economy"
    ]
   }
  ],
