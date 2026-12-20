@@ -1,6 +1,6 @@
 {
  "schema": "zola-feed/1",
- "updated": "2026-12-19T17:11:39Z",
+ "updated": "2026-12-20T05:06:12Z",
  "exams": [
   {
    "id": "upsc-cse-pre-2027",
@@ -91,6 +91,28 @@
   }
  ],
  "inbox": [
+  {
+   "id": "05a769ef0ddce87e",
+   "title": "Prime Minister extends greetings to citizens on Gita Jayanti",
+   "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2352020",
+   "published": "2026-12-20T05:06:12Z",
+   "source": "PIB",
+   "machines": [],
+   "subjects": [
+    "History"
+   ]
+  },
+  {
+   "id": "cfc359ae044092a6",
+   "title": "Raksha Mantri to hold bilateral talks with his Egyptian counterpart in New Delhi",
+   "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2352018",
+   "published": "2026-12-20T05:06:12Z",
+   "source": "PIB",
+   "machines": [],
+   "subjects": [
+    "IR"
+   ]
+  },
   {
    "id": "7245c33600f12127",
    "title": "IHM Lucknow organises event to promote the culinary heritage of Varanasi",
@@ -1767,30 +1789,6 @@
    "subjects": [
     "Polity",
     "Economy"
-   ]
-  },
-  {
-   "id": "b77c0e3cd614b3de",
-   "title": "Cabinet approves one multitracking project covering 03 Districts across the States of West Bengal and Jharkhand, increasing the existing network of Indian Railways by about 59 Kms",
-   "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2347441",
-   "published": "2026-12-09T11:29:11Z",
-   "source": "PIB",
-   "machines": [],
-   "subjects": [
-    "Polity",
-    "Economy"
-   ]
-  },
-  {
-   "id": "6b3e82015161193a",
-   "title": "Cabinet approves National Policy for Heritage Public-Private Partnerships to transform India's heritage landscape",
-   "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2347436",
-   "published": "2026-12-09T11:29:11Z",
-   "source": "PIB",
-   "machines": [],
-   "subjects": [
-    "Polity",
-    "History"
    ]
   }
  ],
