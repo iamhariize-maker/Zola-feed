@@ -1,6 +1,6 @@
 {
  "schema": "zola-feed/1",
- "updated": "2026-12-20T12:23:28Z",
+ "updated": "2026-12-20T21:38:56Z",
  "exams": [
   {
    "id": "upsc-cse-pre-2027",
@@ -91,6 +91,50 @@
   }
  ],
  "inbox": [
+  {
+   "id": "fbb20d5c82a24d4a",
+   "title": "Prime Minister highlights global opportunities opened up by three recent trade agreements",
+   "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2352188",
+   "published": "2026-12-20T21:38:56Z",
+   "source": "PIB",
+   "machines": [],
+   "subjects": [
+    "Economy"
+   ]
+  },
+  {
+   "id": "4309c94c647e9bc7",
+   "title": "EDUCATION MUST REACH EVERY CHILD, NOT REMAIN LIMITED BY GEOGRAPHY OR ECONOMIC CIRCUMSTANCES: LOK SABHA SPEAKER",
+   "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2352158",
+   "published": "2026-12-20T21:38:56Z",
+   "source": "PIB",
+   "machines": [],
+   "subjects": [
+    "Polity"
+   ]
+  },
+  {
+   "id": "d64beed96da32f5d",
+   "title": "NZP Organises 26th Sunday Bird Walk to Promote Wildlife Conservation Awareness and Nature Education;",
+   "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2352138",
+   "published": "2026-12-20T21:38:56Z",
+   "source": "PIB",
+   "machines": [],
+   "subjects": [
+    "Environment"
+   ]
+  },
+  {
+   "id": "fe4cf27999019044",
+   "title": "Annual General Body Meeting of Indian Forest Service Association – Central Unit Held in New Delhi",
+   "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2352119",
+   "published": "2026-12-20T21:38:56Z",
+   "source": "PIB",
+   "machines": [],
+   "subjects": [
+    "Environment"
+   ]
+  },
   {
    "id": "846d4b460a2ab125",
    "title": "Meeting with Leaders of All Political Parties in Parliament held today, the 20th December 2026",
@@ -1739,51 +1783,6 @@
     "M16"
    ],
    "subjects": []
-  },
-  {
-   "id": "cd4db0fdd871201d",
-   "title": "CSIR-NIScPR signed MoUs with North East Centre for Technology Application and Reach, Assam Science Technology and Environment Council and Tezpur University to strengthen Science Communication and Policy Research initiatives in Northeast India",
-   "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2347513",
-   "published": "2026-12-09T11:29:11Z",
-   "source": "PIB",
-   "machines": [],
-   "subjects": [
-    "Environment",
-    "S&T"
-   ]
-  },
-  {
-   "id": "a58474a9a92d32f6",
-   "title": "Lokpal of India commemorates International Anti-Corruption Day through engagement with youth",
-   "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2347509",
-   "published": "2026-12-09T11:29:11Z",
-   "source": "PIB",
-   "machines": [],
-   "subjects": [
-    "Polity"
-   ]
-  },
-  {
-   "id": "1826b498703de129",
-   "title": "Union Cabinet approves the continuation of Central Sector Schemes of the Ministry of DoNER during the 16th FC Cycle (FY 2026-27 to FY 2030-31)",
-   "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2347512",
-   "published": "2026-12-09T11:29:11Z",
-   "source": "PIB",
-   "machines": [],
-   "subjects": [
-    "Polity"
-   ]
-  },
-  {
-   "id": "e8439ffa573d3550",
-   "title": "Ancient flower fossil from Gujarat amber reveals new clues to evolution of flowering plants",
-   "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2347506",
-   "published": "2026-12-09T11:29:11Z",
-   "source": "PIB",
-   "machines": [],
-   "subjects": [
-    "History"
-   ]
   }
  ],
  "notices": [],
