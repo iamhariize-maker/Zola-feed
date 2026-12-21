@@ -1,6 +1,6 @@
 {
  "schema": "zola-feed/1",
- "updated": "2026-12-20T21:38:56Z",
+ "updated": "2026-12-21T15:29:13Z",
  "exams": [
   {
    "id": "upsc-cse-pre-2027",
@@ -91,6 +91,130 @@
   }
  ],
  "inbox": [
+  {
+   "id": "92fd91f383b01212",
+   "title": "Raksha Mantri holds bilateral talks with his Egyptian counterpart to further bolster multifaceted defence partnership",
+   "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2352669",
+   "published": "2026-12-21T15:29:13Z",
+   "source": "PIB",
+   "machines": [],
+   "subjects": [
+    "IR"
+   ]
+  },
+  {
+   "id": "02c5a9db3569d641",
+   "title": "PRESIDENT OF INDIA inaugurates the third edition of Udyan Utsav 2027 at Rashtrapati Nilayam",
+   "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2352667",
+   "published": "2026-12-21T15:29:13Z",
+   "source": "PIB",
+   "machines": [],
+   "subjects": [
+    "Polity"
+   ]
+  },
+  {
+   "id": "887349d811363ca7",
+   "title": "Union Home Minister and Minister of Cooperation Shri Amit Shah addresses the Golden Jubilee celebrations of Shri Swaminarayan Gurukul, Memnagar, Gujarat through video conferencing",
+   "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2352664",
+   "published": "2026-12-21T15:29:13Z",
+   "source": "PIB",
+   "machines": [],
+   "subjects": [
+    "Economy"
+   ]
+  },
+  {
+   "id": "f07526bfc8917847",
+   "title": "PRESIDENT OF INDIA GRACES SECOND CONVOCATION CEREMONY OF THE ENGLISH AND FOREIGN LANGUAGES UNIVERSITY AT HYDERABAD",
+   "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2352637",
+   "published": "2026-12-21T15:29:13Z",
+   "source": "PIB",
+   "machines": [],
+   "subjects": [
+    "Polity",
+    "IR"
+   ]
+  },
+  {
+   "id": "35e41814455d548f",
+   "title": "2026 Witnessed the Modi Government's 'Reform Express' covering New Milestones, Transforming Governance Through Technology, Citizen-Centric Reforms and Social Empowerment, says Dr Jitendra Singh in a year-end press briefing on achievements of Ministry of Personnel",
+   "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2352592",
+   "published": "2026-12-21T15:29:13Z",
+   "source": "PIB",
+   "machines": [],
+   "subjects": [
+    "Polity",
+    "S&T"
+   ]
+  },
+  {
+   "id": "5d187a86bc039ec9",
+   "title": "Secretary, Ministry of Tourism, Shri Bhuvnesh Kumar releases report on ‘AI for Tourism: Supporting India’s Inbound Travel Economy’",
+   "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2352566",
+   "published": "2026-12-21T15:29:13Z",
+   "source": "PIB",
+   "machines": [],
+   "subjects": [
+    "S&T"
+   ]
+  },
+  {
+   "id": "5fbd4d442167571f",
+   "title": "World Meditation Day 2026 Celebrated at Central Council for Research in Yoga & Naturopathy",
+   "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2352549",
+   "published": "2026-12-21T15:29:13Z",
+   "source": "PIB",
+   "machines": [],
+   "subjects": [
+    "S&T"
+   ]
+  },
+  {
+   "id": "9c6cad0d564a65c1",
+   "title": "IWAI Reviews Progress of Narmada River Cruise Circuit Connecting Statue of Oneness with Statue of Unity",
+   "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2352536",
+   "published": "2026-12-21T15:29:13Z",
+   "source": "PIB",
+   "machines": [],
+   "subjects": [
+    "Environment"
+   ]
+  },
+  {
+   "id": "37ee38db4fd4d5de",
+   "title": "Shri Jyotiraditya M. Scindia Addresses Press Conference on Telecom Manufacturing Zone at Sanchar Bhawan ahead of the Bhoomi Poojan Ceremony on 24th December in Gwalior",
+   "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2352525",
+   "published": "2026-12-21T15:29:13Z",
+   "source": "PIB",
+   "machines": [],
+   "subjects": [
+    "Economy",
+    "S&T"
+   ]
+  },
+  {
+   "id": "1411dc888f0537b6",
+   "title": "Mysuru City Corporation Leads Initiative for Respectful Disposal of Religious Pictures, Combining Faith with Environmental Responsibility",
+   "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2352518",
+   "published": "2026-12-21T15:29:13Z",
+   "source": "PIB",
+   "machines": [],
+   "subjects": [
+    "Environment"
+   ]
+  },
+  {
+   "id": "ad5d54bfb0a8da69",
+   "title": "PROGRESS OF NAMAMI GANGE AND TREATMENT OF POLLUTED RIVER STRETCHES",
+   "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2352516",
+   "published": "2026-12-21T15:29:13Z",
+   "source": "PIB",
+   "machines": [],
+   "subjects": [
+    "Environment"
+   ]
+  },
   {
    "id": "fbb20d5c82a24d4a",
    "title": "Prime Minister highlights global opportunities opened up by three recent trade agreements",
@@ -1656,133 +1780,6 @@
    "subjects": [
     "Economy"
    ]
-  },
-  {
-   "id": "34be4c478b2a6bc0",
-   "title": "Ministry of Panchayati Raj Holds Second Regional Workshop in Kolkata to Facilitate Effective Implementation of 16th Finance Commission Recommendations for Rural Local Bodies",
-   "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2347886",
-   "published": "2026-12-10T22:51:02Z",
-   "source": "PIB",
-   "machines": [
-    "M17"
-   ],
-   "subjects": [
-    "Polity"
-   ]
-  },
-  {
-   "id": "d23d0c68497a440d",
-   "title": "LOK SABHA SPEAKER CALLS FOR COLLECTIVE EFFORTS TO BRING HEALTHCARE AND DIGNITY TO THE MOST DEPRIVED",
-   "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2347742",
-   "published": "2026-12-10T03:08:08Z",
-   "source": "PIB",
-   "machines": [],
-   "subjects": [
-    "Polity"
-   ]
-  },
-  {
-   "id": "c29ecf9ff6d1ff7c",
-   "title": "Day 12 of Kashi Tamil Sangamam 5.0: 6th batch of delegates, comprising women from Tamil Nadu, visits historic and cultural sites in Varanasi",
-   "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2347720",
-   "published": "2026-12-10T03:08:08Z",
-   "source": "PIB",
-   "machines": [],
-   "subjects": [
-    "History"
-   ]
-  },
-  {
-   "id": "91040b9119f9a5d2",
-   "title": "Department of Telecommunications to Celebrate Telecommunications’ Contribution to India’s Historic Milestone of Lifting Nearly 50 Crore Citizens Out of Poverty; Union Minister of Communications Shri Jyotiraditya M. Scindia to host a special programme at his residence",
-   "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2347706",
-   "published": "2026-12-10T03:08:08Z",
-   "source": "PIB",
-   "machines": [],
-   "subjects": [
-    "S&T"
-   ]
-  },
-  {
-   "id": "56ad3b443e6aab0a",
-   "title": "Union Minister of Textiles Shri Giriraj Singh graces Navkalpana – National Designers’ Conclave 2026",
-   "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2347703",
-   "published": "2026-12-10T03:08:08Z",
-   "source": "PIB",
-   "machines": [],
-   "subjects": [
-    "History"
-   ]
-  },
-  {
-   "id": "95b64bce66aae18b",
-   "title": "National Policy for Heritage Public-Private Partnerships",
-   "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2347694",
-   "published": "2026-12-10T03:08:08Z",
-   "source": "PIB",
-   "machines": [],
-   "subjects": [
-    "History"
-   ]
-  },
-  {
-   "id": "a6a6fc5c92bfd9a8",
-   "title": "Cabinet approves India-Myanmar Coastal Shipping Agreement to Strengthen Maritime Connectivity & Trade",
-   "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2347690",
-   "published": "2026-12-10T03:08:08Z",
-   "source": "PIB",
-   "machines": [],
-   "subjects": [
-    "Polity",
-    "Economy",
-    "IR"
-   ]
-  },
-  {
-   "id": "834ac309d8cf6e1b",
-   "title": "Technology Advisory Group deliberates on strengthening India’s Neurotechnology ecosystem",
-   "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2347687",
-   "published": "2026-12-10T03:08:08Z",
-   "source": "PIB",
-   "machines": [],
-   "subjects": [
-    "S&T"
-   ]
-  },
-  {
-   "id": "3597a0dce293274b",
-   "title": "Union Minister Shri Shivraj Singh Chouhan Meets Delegation of Arecanut Farmers from Karnataka; Directs Officials to Curb Illegal Smuggling and Protect Farmers' Interests",
-   "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2347670",
-   "published": "2026-12-10T03:08:08Z",
-   "source": "PIB",
-   "machines": [],
-   "subjects": [
-    "Economy"
-   ]
-  },
-  {
-   "id": "8f60b1e53b8240d6",
-   "title": "National Rainfed Area Authority (NRAA) and Department of Agriculture & Farmers’ Empowerment, Government of Odisha, Hold Joint Meeting for Finalisation of National Technical Guidelines (NTG) for Science-Led Watershed Planning and Management and Collaboration on Watershed Works in Odisha",
-   "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2347672",
-   "published": "2026-12-10T03:08:08Z",
-   "source": "PIB",
-   "machines": [],
-   "subjects": [
-    "Economy",
-    "S&T",
-    "History"
-   ]
-  },
-  {
-   "id": "580ed411fcd77171",
-   "title": "Minimum Support Price for Copra 2027",
-   "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2347655",
-   "published": "2026-12-10T03:08:08Z",
-   "source": "PIB",
-   "machines": [
-    "M16"
-   ],
-   "subjects": []
   }
  ],
  "notices": [],
