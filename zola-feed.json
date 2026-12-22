@@ -1,6 +1,6 @@
 {
  "schema": "zola-feed/1",
- "updated": "2026-12-22T14:06:45Z",
+ "updated": "2026-12-22T23:10:10Z",
  "exams": [
   {
    "id": "upsc-cse-pre-2027",
@@ -91,6 +91,74 @@
   }
  ],
  "inbox": [
+  {
+   "id": "d10885fe784cbe48",
+   "title": "Union Agriculture Minister Shri Shivraj Singh Chouhan conducts monthly review of the Indian Council of Agricultural Research in New Delhi",
+   "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2353557",
+   "published": "2026-12-22T23:10:10Z",
+   "source": "PIB",
+   "machines": [],
+   "subjects": [
+    "Economy",
+    "S&T",
+    "History"
+   ]
+  },
+  {
+   "id": "950f35c31e3e34c9",
+   "title": "A Daughter's Victory can Transform Society’s Outlook, President Droupadi Murmu says at Khelo India Youth Games 2026 Closing Ceremony",
+   "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2353520",
+   "published": "2026-12-22T23:10:10Z",
+   "source": "PIB",
+   "machines": [],
+   "subjects": [
+    "Polity"
+   ]
+  },
+  {
+   "id": "bc240db15ba9b9ae",
+   "title": "Safety Remains Paramount for Coal Companies; Availability of Funds is not a Constraint",
+   "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2353494",
+   "published": "2026-12-22T23:10:10Z",
+   "source": "PIB",
+   "machines": [],
+   "subjects": [
+    "Economy"
+   ]
+  },
+  {
+   "id": "883496c69ed370fe",
+   "title": "PRESIDENT OF INDIA GRACES THE CLOSING CEREMONY OF KHELO INDIA YOUTH GAMES",
+   "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2353451",
+   "published": "2026-12-22T23:10:10Z",
+   "source": "PIB",
+   "machines": [],
+   "subjects": [
+    "Polity"
+   ]
+  },
+  {
+   "id": "7acef69b022f900c",
+   "title": "SCHEME TO ENCOURAGE STEEL INDUSTRIES",
+   "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2353426",
+   "published": "2026-12-22T23:10:10Z",
+   "source": "PIB",
+   "machines": [],
+   "subjects": [
+    "Economy"
+   ]
+  },
+  {
+   "id": "60583b57e50a8283",
+   "title": "Shri Vivek Aggarwal, Secretary, Ministry of Culture, inaugurates ‘Van Gogh and Dutch Masters: Visions of Clouds and Trees’ exhibition at NGMA, New Delhi",
+   "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2353414",
+   "published": "2026-12-22T23:10:10Z",
+   "source": "PIB",
+   "machines": [],
+   "subjects": [
+    "History"
+   ]
+  },
   {
    "id": "caea01f0d5030a2e",
    "title": "Advanced manufacturing breakthrough can increase energy density and storage capacity of Lithium-Ion batteries",
@@ -1711,74 +1779,6 @@
    "source": "PIB",
    "machines": [],
    "subjects": [
-    "S&T"
-   ]
-  },
-  {
-   "id": "3fa53a8f12e83e21",
-   "title": "CAQM reviews Winter Action Plan implementation in Ghaziabad and Hapur; Calls for Measurable Progress in Pollution Control",
-   "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2348556",
-   "published": "2026-12-11T15:11:34Z",
-   "source": "PIB",
-   "machines": [],
-   "subjects": [
-    "Environment"
-   ]
-  },
-  {
-   "id": "d422fb9ed2c43e09",
-   "title": "INDIAN ARMY SHOWCASES SOLDIER-DRIVEN INNOVATIONS AT ‘INNO-YODDHA 2026-27’",
-   "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2348524",
-   "published": "2026-12-11T15:11:34Z",
-   "source": "PIB",
-   "machines": [],
-   "subjects": [
-    "S&T"
-   ]
-  },
-  {
-   "id": "15ba11d70bbf9f4d",
-   "title": "India and Saudi Arabia Hold Bilateral Meeting to Strengthen Cooperation in Haj Management",
-   "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2348493",
-   "published": "2026-12-11T15:11:34Z",
-   "source": "PIB",
-   "machines": [],
-   "subjects": [
-    "IR"
-   ]
-  },
-  {
-   "id": "80004c5b560fd915",
-   "title": "Vice-President felicitates Dr. Gunaseelan Rajan for landmark contribution to oral and maxillofacial surgery",
-   "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2348464",
-   "published": "2026-12-11T15:11:34Z",
-   "source": "PIB",
-   "machines": [],
-   "subjects": [
-    "Polity"
-   ]
-  },
-  {
-   "id": "b4b82bd993c79a12",
-   "title": "President of India Smt. Droupadi Murmu Confers Shilp Guru and National Handicrafts Awards for the year 2025",
-   "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2348461",
-   "published": "2026-12-11T15:11:34Z",
-   "source": "PIB",
-   "machines": [],
-   "subjects": [
-    "Polity",
-    "History"
-   ]
-  },
-  {
-   "id": "61c06c660627db71",
-   "title": "Department of Administrative Reforms and Public Grievances (DARPG) organises 23rd National e-Governance Webinar on Government Process Re-engineering for Digital Transformation",
-   "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2348424",
-   "published": "2026-12-11T15:11:34Z",
-   "source": "PIB",
-   "machines": [],
-   "subjects": [
-    "Polity",
     "S&T"
    ]
   }
