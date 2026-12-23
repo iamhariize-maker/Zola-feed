@@ -1,6 +1,6 @@
 {
  "schema": "zola-feed/1",
- "updated": "2026-12-23T13:53:10Z",
+ "updated": "2026-12-23T22:59:48Z",
  "exams": [
   {
    "id": "upsc-cse-pre-2027",
@@ -91,6 +91,39 @@
   }
  ],
  "inbox": [
+  {
+   "id": "a0b0bd6bb4b36198",
+   "title": "India Deploys 43 Indigenous Supercomputers with Computing Capacity of 100 Petaflops Under National Supercomputing Mission",
+   "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2354311",
+   "published": "2026-12-23T22:59:48Z",
+   "source": "PIB",
+   "machines": [],
+   "subjects": [
+    "S&T"
+   ]
+  },
+  {
+   "id": "c24aef940576af77",
+   "title": "DPDP Act, 2023 Mandates Verifiable Parental Consent Before Processing Children's Personal Data",
+   "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2354304",
+   "published": "2026-12-23T22:59:48Z",
+   "source": "PIB",
+   "machines": [],
+   "subjects": [
+    "Polity"
+   ]
+  },
+  {
+   "id": "988a202d7d1204d1",
+   "title": "NHRC, India takes cognizance of a complaint alleging negligence by ECL and DGMS resulting in the deaths of 42 coal mine workers in a mine in Bardhaman district, West Bengal",
+   "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2354225",
+   "published": "2026-12-23T22:59:48Z",
+   "source": "PIB",
+   "machines": [],
+   "subjects": [
+    "Economy"
+   ]
+  },
   {
    "id": "421c5137b58eaf9a",
    "title": "In a First, Union Agriculture Minister Shivraj Singh Chouhan Gives Farmer from Andhra Pradesh His Chair, Honours Him with Turban on National Farmers’ Day",
@@ -1740,39 +1773,6 @@
    "title": "Vice-President of India, Speaker, Lok Sabha and other Dignitaries pay Tribute to the Martyrs of Parliament Attack",
    "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2349005",
    "published": "2026-12-13T21:42:39Z",
-   "source": "PIB",
-   "machines": [],
-   "subjects": [
-    "Polity"
-   ]
-  },
-  {
-   "id": "9c4421d4ad31c8e0",
-   "title": "Prime Minister meets with the Governor General of Canada",
-   "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2348958",
-   "published": "2026-12-13T04:30:41Z",
-   "source": "PIB",
-   "machines": [],
-   "subjects": [
-    "Polity"
-   ]
-  },
-  {
-   "id": "3b329185e349b0b9",
-   "title": "Joint Statement on the conclusion of negotiations for the Canada-India Comprehensive Economic Partnership Agreement",
-   "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2348952",
-   "published": "2026-12-13T04:30:41Z",
-   "source": "PIB",
-   "machines": [],
-   "subjects": [
-    "IR"
-   ]
-  },
-  {
-   "id": "fd0d5b74f589765b",
-   "title": "Vice-President participates in concluding ceremony of 350th Shaheedi Year of Sri Guru Tegh Bahadur Sahib Ji at Red Fort, pays homage to the great Guru",
-   "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2348934",
-   "published": "2026-12-13T04:30:41Z",
    "source": "PIB",
    "machines": [],
    "subjects": [
