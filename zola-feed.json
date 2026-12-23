@@ -1,6 +1,6 @@
 {
  "schema": "zola-feed/1",
- "updated": "2026-12-22T23:10:10Z",
+ "updated": "2026-12-23T06:04:44Z",
  "exams": [
   {
    "id": "upsc-cse-pre-2027",
@@ -91,6 +91,62 @@
   }
  ],
  "inbox": [
+  {
+   "id": "bbfbf0ae0b00e0b7",
+   "title": "Ministry of Heavy Industries (MHI) notified the Scheme to Promote Manufacturing of Electric Passenger Cars in India (SPMEPCI)",
+   "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2353605",
+   "published": "2026-12-23T06:04:44Z",
+   "source": "PIB",
+   "machines": [],
+   "subjects": [
+    "Economy"
+   ]
+  },
+  {
+   "id": "4a540c7d9c1c135a",
+   "title": "PLI-Auto was approved by the Government with a budgetary outlay of Rs.25,938 crore for enhancing India’s manufacturing capabilities for Advanced Automotive Products (AAT)",
+   "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2353604",
+   "published": "2026-12-23T06:04:44Z",
+   "source": "PIB",
+   "machines": [],
+   "subjects": [
+    "Economy"
+   ]
+  },
+  {
+   "id": "3d9a6f60b2d2e6d9",
+   "title": "Shram Samvad “District Level Capacity Building and Awareness Programme” on Labour Codes held at Ghaziabad, Uttar Pradesh, on 22 December",
+   "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2353598",
+   "published": "2026-12-23T06:04:44Z",
+   "source": "PIB",
+   "machines": [],
+   "subjects": [
+    "Economy"
+   ]
+  },
+  {
+   "id": "e42ddcdcc1fa12c0",
+   "title": "Chief Labour Commissioner (Central) engages with Central Public Works Department to strengthen implementation of Labour Codes and enhance labour compliance",
+   "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2353595",
+   "published": "2026-12-23T06:04:44Z",
+   "source": "PIB",
+   "machines": [],
+   "subjects": [
+    "Economy"
+   ]
+  },
+  {
+   "id": "1a40b618995d684e",
+   "title": "Prime Minister extends Kisan Diwas greetings to citizens; shares a Sanskrit Subhashitam paying reverence to Mother Earth, the sustainer of agriculture and life",
+   "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2353594",
+   "published": "2026-12-23T06:04:44Z",
+   "source": "PIB",
+   "machines": [],
+   "subjects": [
+    "Economy",
+    "History"
+   ]
+  },
   {
    "id": "d10885fe784cbe48",
    "title": "Union Agriculture Minister Shri Shivraj Singh Chouhan conducts monthly review of the Indian Council of Agricultural Research in New Delhi",
@@ -1723,63 +1779,6 @@
    "machines": [],
    "subjects": [
     "IR"
-   ]
-  },
-  {
-   "id": "13a844cdc3964727",
-   "title": "DRI seizes nearly 10 kg foreign-origin gold in capsules and gold bars forms in two separate cases at Chennai airport; 13 held",
-   "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2348643",
-   "published": "2026-12-12T09:38:23Z",
-   "source": "PIB",
-   "machines": [],
-   "subjects": [
-    "Economy",
-    "IR"
-   ]
-  },
-  {
-   "id": "fde868e730cf081b",
-   "title": "DRI seizes 4.95 kg 24-carat gold in eight capsules and two additional wax pouches at Mumbai",
-   "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2348644",
-   "published": "2026-12-12T09:38:23Z",
-   "source": "PIB",
-   "machines": [],
-   "subjects": [
-    "Economy"
-   ]
-  },
-  {
-   "id": "05824d2a0187b916",
-   "title": "DRI seizes 48 foreign-origin gold bars of 5.6 kg at IGI Airport; two arrested",
-   "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2348640",
-   "published": "2026-12-12T09:38:23Z",
-   "source": "PIB",
-   "machines": [],
-   "subjects": [
-    "Economy",
-    "IR"
-   ]
-  },
-  {
-   "id": "14eac0cb740d92c4",
-   "title": "DRI seizes 3.5 kg gold in wax form at Mumbai; four arrested",
-   "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2348641",
-   "published": "2026-12-12T09:38:23Z",
-   "source": "PIB",
-   "machines": [],
-   "subjects": [
-    "Economy"
-   ]
-  },
-  {
-   "id": "3702a3f57a49e67f",
-   "title": "Union Home Minister and Minister of Cooperation Shri Amit Shah says, drug cartels have no space to hide now",
-   "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2348566",
-   "published": "2026-12-11T15:11:34Z",
-   "source": "PIB",
-   "machines": [],
-   "subjects": [
-    "S&T"
    ]
   }
  ],
