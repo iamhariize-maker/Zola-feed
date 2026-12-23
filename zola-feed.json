@@ -1,6 +1,6 @@
 {
  "schema": "zola-feed/1",
- "updated": "2026-12-23T06:04:44Z",
+ "updated": "2026-12-23T13:53:10Z",
  "exams": [
   {
    "id": "upsc-cse-pre-2027",
@@ -91,6 +91,86 @@
   }
  ],
  "inbox": [
+  {
+   "id": "421c5137b58eaf9a",
+   "title": "In a First, Union Agriculture Minister Shivraj Singh Chouhan Gives Farmer from Andhra Pradesh His Chair, Honours Him with Turban on National Farmers’ Day",
+   "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2354125",
+   "published": "2026-12-23T13:53:10Z",
+   "source": "PIB",
+   "machines": [],
+   "subjects": [
+    "Economy",
+    "History"
+   ]
+  },
+  {
+   "id": "3565f8ec16f4cc14",
+   "title": "PREVENTION OF CYBERCRIME AND ONLINE HARASSMENT AGAINST WOMEN",
+   "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2354053",
+   "published": "2026-12-23T13:53:10Z",
+   "source": "PIB",
+   "machines": [],
+   "subjects": [
+    "S&T"
+   ]
+  },
+  {
+   "id": "c8246489d0a9de45",
+   "title": "IMPLEMENTATION OF THE DISASTER MANAGEMENT (AMENDMENT) ACT, 2025",
+   "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2354051",
+   "published": "2026-12-23T13:53:10Z",
+   "source": "PIB",
+   "machines": [],
+   "subjects": [
+    "Polity",
+    "Environment"
+   ]
+  },
+  {
+   "id": "e47bc3dadbc6dce1",
+   "title": "NITI Aayog Releases Institutional Research Translation Score (IRTS) Report to Strengthen Research Translation and Innovation Ecosystem in India",
+   "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2354050",
+   "published": "2026-12-23T13:53:10Z",
+   "source": "PIB",
+   "machines": [],
+   "subjects": [
+    "S&T"
+   ]
+  },
+  {
+   "id": "70890c83c005c6a4",
+   "title": "Cybercrime complaints related to fraudulent digital money lending applications",
+   "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2354044",
+   "published": "2026-12-23T13:53:10Z",
+   "source": "PIB",
+   "machines": [],
+   "subjects": [
+    "S&T"
+   ]
+  },
+  {
+   "id": "fdf78f0ad995b4cc",
+   "title": "Secretary-General of Muslim World League meets Vice-President of India",
+   "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2353987",
+   "published": "2026-12-23T13:53:10Z",
+   "source": "PIB",
+   "machines": [],
+   "subjects": [
+    "Polity"
+   ]
+  },
+  {
+   "id": "8a8e33babb21f81f",
+   "title": "Union Home Minister Shri Amit Shah to Grace Bhoomipoojan Ceremony of Asia’s First Telecom Manufacturing Zone in Gwalior on 24 December 2026",
+   "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2353961",
+   "published": "2026-12-23T13:53:10Z",
+   "source": "PIB",
+   "machines": [],
+   "subjects": [
+    "Economy",
+    "S&T"
+   ]
+  },
   {
    "id": "bbfbf0ae0b00e0b7",
    "title": "Ministry of Heavy Industries (MHI) notified the Scheme to Promote Manufacturing of Electric Passenger Cars in India (SPMEPCI)",
@@ -1697,88 +1777,6 @@
    "machines": [],
    "subjects": [
     "Polity"
-   ]
-  },
-  {
-   "id": "0a2c0d84d1785bd1",
-   "title": "DRI busts major rackets involving smuggling of prohibited Chinese agricultural produce worth Rs. 19 crore into India in two Ops",
-   "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2348933",
-   "published": "2026-12-13T04:30:41Z",
-   "source": "PIB",
-   "machines": [],
-   "subjects": [
-    "Economy",
-    "History"
-   ]
-  },
-  {
-   "id": "9c33cdcbe10d73f9",
-   "title": "Railway Minister Shri Ashwini Vaishnaw Felicitates Railway Personnel for Exemplary Work at the 71st Ati Vishisht Rail Seva Puraskar 2026 Ceremony in Jaipur",
-   "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2348885",
-   "published": "2026-12-13T04:30:41Z",
-   "source": "PIB",
-   "machines": [],
-   "subjects": [
-    "Economy"
-   ]
-  },
-  {
-   "id": "f7f23adcc5d634e7",
-   "title": "SAMVAAD: Union Textiles Minister Shri Giriraj Singh and Minister of State Shri Pabitra Margherita Interact with Shilp Didis, Women Artisans and Start-ups at The Kunj",
-   "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2348860",
-   "published": "2026-12-13T04:30:41Z",
-   "source": "PIB",
-   "machines": [],
-   "subjects": [
-    "History"
-   ]
-  },
-  {
-   "id": "53a1e115d7e6dd49",
-   "title": "On ratification by State Legislatures and after assent of Hon’ble President, the Constitution (One Hundred and Thirty-Second Amendment) Bill, 2026 becomes the Constitution(One Hundred and Seventh Amendment) Act, 2026",
-   "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2348852",
-   "published": "2026-12-13T04:30:41Z",
-   "source": "PIB",
-   "machines": [
-    "M05"
-   ],
-   "subjects": [
-    "Polity"
-   ]
-  },
-  {
-   "id": "ef226e2f26ada318",
-   "title": "Union Home Minister and Minister of Cooperation Shri Amit Shah lays the foundation stones for the establishment of Rayam and Sakri Cooperative Sugar Mills in Darbhanga, Bihar, and inaugurates and launches several development projects related to the cooperative sector",
-   "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2348851",
-   "published": "2026-12-13T04:30:41Z",
-   "source": "PIB",
-   "machines": [
-    "M23"
-   ],
-   "subjects": [
-    "Economy"
-   ]
-  },
-  {
-   "id": "724de7c65b4a5baf",
-   "title": "National Tribal Food Festival Begins in Ooty, Nilgiris",
-   "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2348842",
-   "published": "2026-12-13T04:30:41Z",
-   "source": "PIB",
-   "machines": [],
-   "subjects": [
-    "History"
-   ]
-  },
-  {
-   "id": "6a6f4fefb3147659",
-   "title": "India hands over Five Elite Mithun Bulls to Bhutan to strengthen scientific breeding and livestock development",
-   "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2348685",
-   "published": "2026-12-12T09:38:23Z",
-   "source": "PIB",
-   "machines": [],
-   "subjects": [
-    "IR"
    ]
   }
  ],
