@@ -1,6 +1,6 @@
 {
  "schema": "zola-feed/1",
- "updated": "2026-12-23T22:59:48Z",
+ "updated": "2026-12-24T06:10:23Z",
  "exams": [
   {
    "id": "upsc-cse-pre-2027",
@@ -91,6 +91,50 @@
   }
  ],
  "inbox": [
+  {
+   "id": "aaea68addddcb6ca",
+   "title": "Government Strengthens India’s Data Centre Ecosystem Through Infrastructure Status, State Policies and Tax Incentives; National Cloud Infrastructure Ensures Secure Storage of Government Data Within India",
+   "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2354362",
+   "published": "2026-12-24T06:10:23Z",
+   "source": "PIB",
+   "machines": [],
+   "subjects": [
+    "Economy"
+   ]
+  },
+  {
+   "id": "ffa0b6e5c0b5eed4",
+   "title": "MeitY Receives 13 Applications for Registration as Consent Managers; Online Portal Launched to Enable Citizens to Manage and Withdraw Data Consent through a Unified Digital Platform",
+   "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2354360",
+   "published": "2026-12-24T06:10:23Z",
+   "source": "PIB",
+   "machines": [],
+   "subjects": [
+    "S&T"
+   ]
+  },
+  {
+   "id": "c5e3d3dfa7faf1fc",
+   "title": "IndiaAI Mission Establishes 244 Data and AI Labs Across 23 States/UTs, with 27 Labs Already Operational at NIELIT Centres to Build AI-Ready Talent",
+   "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2354358",
+   "published": "2026-12-24T06:10:23Z",
+   "source": "PIB",
+   "machines": [],
+   "subjects": [
+    "S&T"
+   ]
+  },
+  {
+   "id": "f9616dccfdba31b4",
+   "title": "Coal Stocks at Thermal Power Plants Rise to 25.87 MT as Coal Supply to the Power Sector Touches 512 Rakes per Day",
+   "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2354347",
+   "published": "2026-12-24T06:10:23Z",
+   "source": "PIB",
+   "machines": [],
+   "subjects": [
+    "Economy"
+   ]
+  },
   {
    "id": "a0b0bd6bb4b36198",
    "title": "India Deploys 43 Indigenous Supercomputers with Computing Capacity of 100 Petaflops Under National Supercomputing Mission",
@@ -1731,52 +1775,6 @@
    "machines": [],
    "subjects": [
     "S&T"
-   ]
-  },
-  {
-   "id": "8d8aaefc7318a419",
-   "title": "Union Minister Shri Arjun Ram Meghwal welcomes the presidential assent to the Constitution (One Hundred and Seventh Amendment) Act, 2026, describing it as a historic milestone in women’s empowerment and political representation",
-   "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2349050",
-   "published": "2026-12-13T21:42:39Z",
-   "source": "PIB",
-   "machines": [
-    "M05"
-   ],
-   "subjects": [
-    "Polity"
-   ]
-  },
-  {
-   "id": "fa8a21199f9bc436",
-   "title": "Raksha Mantri & UP Chief Minister launch National Military Drone Technology Hub at IIT Kanpur with Rs 500 crore initial MoD funding",
-   "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2349045",
-   "published": "2026-12-13T21:42:39Z",
-   "source": "PIB",
-   "machines": [],
-   "subjects": [
-    "S&T"
-   ]
-  },
-  {
-   "id": "e6b826dd01c741fe",
-   "title": "India-Canada Joint Statement",
-   "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2349042",
-   "published": "2026-12-13T21:42:39Z",
-   "source": "PIB",
-   "machines": [],
-   "subjects": [
-    "IR"
-   ]
-  },
-  {
-   "id": "b3647104a65d7942",
-   "title": "Vice-President of India, Speaker, Lok Sabha and other Dignitaries pay Tribute to the Martyrs of Parliament Attack",
-   "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2349005",
-   "published": "2026-12-13T21:42:39Z",
-   "source": "PIB",
-   "machines": [],
-   "subjects": [
-    "Polity"
    ]
   }
  ],
